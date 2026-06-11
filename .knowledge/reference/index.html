@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConfServ — Knowledge Base</title>
+  <style>
+    :root { --bg:#0c0e12; --surface:#151820; --border:#252a3a; --accent:#5b8def; --text:#e2e8f0; --muted:#8892a8; --green:#34d399; }
+    [data-theme="light"] { --bg:#f5f7fa; --surface:#fff; --border:#dde1e8; --accent:#3b6fd4; --text:#1a202c; --muted:#4a5568; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; min-height: 100vh; }
+    header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 1.25rem 1.5rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+    header h1 { font-size: 1.25rem; font-weight: 700; }
+    header h1 span { color: var(--accent); font-weight: 500; font-size: .9rem; margin-left: .5rem; }
+    .logo { width: 40px; height: 40px; border-radius: 10px; background: linear-gradient(135deg, var(--accent), #a78bfa); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 14px; }
+    .header-right { margin-left: auto; display: flex; align-items: center; gap: .5rem; }
+    .badge { font-size: .65rem; padding: .2rem .5rem; border-radius: 999px; background: rgba(52,211,153,.15); color: var(--green); font-weight: 600; }
+    select { background: var(--surface); border: 1px solid var(--border); color: var(--text); padding: .35rem .6rem; border-radius: 6px; font-size: .8rem; }
+    main { max-width: 1100px; margin: 0 auto; padding: 1.75rem 1.25rem; }
+    .intro { font-size: .88rem; color: var(--muted); margin-bottom: 1.5rem; max-width: 720px; }
+    .section-title { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 1.75rem 0 .65rem; font-weight: 700; }
+    .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+    a.card { display: block; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.1rem; text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; }
+    a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    a.card h2 { font-size: .95rem; margin-bottom: .35rem; color: var(--accent); }
+    a.card p { font-size: .8rem; color: var(--muted); }
+    a.card code { font-size: .72rem; background: var(--bg); padding: .1rem .35rem; border-radius: 4px; }
+    ul.tree { font-size: .82rem; color: var(--muted); margin: .5rem 0 0 1.1rem; }
+    ul.tree li { margin: .2rem 0; }
+    footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: .75rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">CS</div>
+    <div>
+      <h1>ConfServ <span>Knowledge Base</span></h1>
+    </div>
+    <div class="header-right">
+      <span class="badge">Recovered + pruned</span>
+      <select onchange="document.documentElement.setAttribute('data-theme', this.value)">
+        <option value="dark">Dark</option>
+        <option value="light">Light</option>
+      </select>
+    </div>
+  </header>
+  <main>
+    <p class="intro">
+      Knowledge base path: <code>backend.highgate_conference_services/.knowledge/</code> (single copy in the monorepo). Important material from recovery is merged under <strong>.knowledge</strong> using the classic layout below.
+      Flattened <strong>node_modules</strong> (~58k files) and <strong>git</strong> loose objects / packs were <strong>not</strong> kept; they were removed from <code>C:\confserv\_organized</code> after merge.
+      Some folders still contain npm README noise in <code>reference/markdown-recovered</code> - you can delete obvious <code>README_*.md</code> duplicates later.
+    </p>
+
+    <p class="section-title">Start here</p>
+    <div class="grid">
+      <a class="card" href="README.md">
+        <h2>README.md</h2>
+        <p>Architecture, APIs, env vars, team, backend/frontend structure.</p>
+      </a>
+      <a class="card" href="sessions/prabudeva/2026-04-09_mvp-v1-bulletproof-build/session-notes.md">
+        <h2>MVP bulletproof build</h2>
+        <p>SDLC plan, tasks, integration notes.</p>
+      </a>
+      <a class="card" href="RESTORE.md">
+        <h2>RESTORE.md</h2>
+        <p>If something is still missing, recovery options and history.</p>
+      </a>
+      <a class="card" href="../README.md">
+        <h2>Repo root README</h2>
+        <p><code>frontend/</code>, <code>backend/</code>, <code>scripts/</code>.</p>
+      </a>
+    </div>
+
+    <p class="section-title">Classic folders (after merge)</p>
+    <div class="grid">
+      <a class="card" href="meetings/transcripts/">
+        <h2>meetings/transcripts</h2>
+        <p><code>.vtt</code> meeting transcripts from recovery.</p>
+      </a>
+      <a class="card" href="dashboards/">
+        <h2>dashboards</h2>
+        <p>HTML dashboards and tools (open folder in Explorer or serve locally).</p>
+      </a>
+      <a class="card" href="planning/">
+        <h2>planning</h2>
+        <p>Planning HTML copies (subset of dashboards by name match).</p>
+      </a>
+      <a class="card" href="archive/api-discovery/">
+        <h2>archive/api-discovery</h2>
+        <p>NIHRM / Delphi discovery JSON.</p>
+      </a>
+      <a class="card" href="reference/beo-samples/">
+        <h2>reference/beo-samples</h2>
+        <p>PDF, Word, Excel BEO samples.</p>
+      </a>
+      <a class="card" href="reference/markdown-recovered/">
+        <h2>reference/markdown-recovered</h2>
+        <p>All recovered <code>.md</code> — curate into <code>sessions/&lt;your-username&gt;/</code> over time.</p>
+      </a>
+      <a class="card" href="sessions/README.md">
+        <h2>sessions / per-developer</h2>
+        <p>Read <code>README</code> first. Dated work goes under <code>sessions/&lt;username&gt;/</code> (e.g. <code>prabudeva/</code>) so merges do not conflict.</p>
+      </a>
+      <a class="card" href="design/layout-options/">
+        <h2>design/layout-options</h2>
+        <p>Layout prototypes (empty until you copy layout HTML here).</p>
+      </a>
+    </div>
+
+    <p class="section-title">Reference &amp; archive (supporting)</p>
+    <ul class="tree">
+      <li><code>reference/python-fragments</code>, <code>tsx-fragments</code>, <code>jsx-fragments</code> - snippets only, not full repos</li>
+      <li><code>reference/database-snapshots</code> - sqlite/sql if present</li>
+      <li><code>archive/config-snapshots</code>, <code>json-misc</code>, <code>text-misc</code>, <code>zips</code> - misc recovery</li>
+      <li><code>archive/no-extension-misc</code> - leftover git-style names; safe to review and delete</li>
+    </ul>
+
+    <footer>
+      Merge script: <code>scripts/merge-recovered-knowledge.ps1</code> &middot;
+      First-pass organizer: <code>scripts/organize-confserv-dump.ps1</code>
+    </footer>
+  </main>
+</body>
+</html>

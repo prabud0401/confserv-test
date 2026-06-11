@@ -1,0 +1,277 @@
+--- page 1 ---
+ 
+«nihrm_BEO_Status__
+c»«nihrm__IsRevisedL
+abel__c » 
+«nihrm__LastRevisedDateLocal__
+c» 
+  
+ 
+«nihrm__Booking__r.nihrm__Location__r.nih », 
+«nihrm__Booking__r.nihrm__Location__r.nih », 
+«nihrm__Booking__r.nihrm__Location__r.nih »  
+«nihrm__Booking__r.nihrm__Location__r.nih » 
+Phone: «nihrm__Booking__r.nihrm__Location__r.nih » 
+Banquet Event Order  BEO # : «nihrm__Number__c » 
+ Page 1 of 3 
+Date Printed: 04/24/2026  
+ 
+ 
+ 
+ 
+ 
+Client’s Signature   Date     Hotel Representative’s Signature  Date        
+Page 1 of 3 
+Date Printed: 04/24/2026   
+ 
+«TableStart:RootObject»  
+Post As:  «nihrm__Booking__r.Name»  Event Date:  «nihrm__BookingDocumentEventDate__c»  
+Account:  «nihrm__Booking__r.nihrm__Account__r.Name»  Contact:  «nihrm__Booking__r.nihrm__BookingContact_»  
+Address:  «nihrm__Booking__r.nihrm__BookingContact_»  
+«nihrm__Booking__r.nihrm__BookingContact_»  
+«nihrm__Booking__r.nihrm__BookingContact_»  
+«nihrm__Booking__r.nihrm__BookingContact_»  
+«nihrm__Booking__r.nihrm__BookingContact_»  Phone:  «nihrm__Booking__r.nihrm__BookingContact_»  
+Email:  «nihrm__Booking__r.nihrm__BookingContact_»  
+On-Site Contact:  «nihrm__Booking__r.nihrm__OnsiteContact__»  
+On-Site Mobile:  «nihrm__Booking__r.nihrm__OnsiteContact__»  
+Master Account #:  «nihrm__Booking__r.nisc_Master_Acct__c»  Booked By:  «nihrm__Booking__r.nihrm__OwningUser__r.N»  
+Payment Method:  «nihrm__Booking__r.nisc_Billing_Method__c»  Service Manager:  «nihrm__Booking__r.nihrm__ServiceManager_»  
+Tax Exempt:  «nihrm__Booking__r.nihrm__IsTaxExempt__c»  Revenue Type:  «Booking:RevenueType»  
+ 
+Event Time  Function  Room  Setup  Gtd Set Rental  
+«TableStart:nihrm__BeoBooki
+ngEvents__r»  
+«nihrm__StartTime12Hour__c
+» - 
+«nihrm__EndTime12Hour__c»  «Name»  «nihrm__FunctionRoom__r.N
+ame»  «nihrm__FunctionR
+oomSetupName__c
+» «nihr
+m__
+Guar
+ante
+edAt
+tend
+ance
+__c»  «nihr
+m__
+Set_
+_c» «nihrm__Func
+tionRoomRent
+al__c» «Table
+End:nihrm__B
+eoBookingEve
+nts__r»  
+ 
+«Hint:RT.nihrm__Booking__r.nihrm__Locatio»  
+  Setup  
+«TableStart:Hint:BeoSec(Setup).nihrm__Beo»  
+«nihrm__EventClassificationName__c»  | 
+«nihrm__FunctionRoom__r.Name»  | 
+«nihrm__StartTime12Hour__c»  - 
+«nihrm__EndTime12Hour__c»  
+«TableStart:Hint:BeoSec(Setup).nihrm__Beo»  
+ 
+«Nihrm__ActualQuantity__c» «Nihrm__ActualQuantityBreakdo
+wn__c»  «nihrm__ServingUnit__c»  «Name»  
+«Hint:RT.nihrm__RichDescription__c»  
+«TableStart:Hint:BeoSec(Setup).nihrm__Beo»  
+@ «nihrm__UnitPrice__c»  «nihrm__SoldByUnit__c»  
+ 
+«nihrm__ActualQuantity__c» «Nihrm__ActualQuantityBreakdo
+wn__c»  «nihrm__ServingUnit__c»  «Name»   
+«Hint:RT.nihrm__RichDescription__c»   
+@ «nihrm__UnitPrice__c»   «nihrm__SoldByUnit__c»  
+«TableEnd:Hint:BeoSec(Setup).nihrm__BeoBo»  
+ 
+«TableEnd:Hint:BeoSec(Setup).nihrm__BeoBo»  
+«TableStart:Hint:BeoSec(Setup).nihrm__Beo»  
+ 
+«nihrm__ (ActualQuantity )__c» «Nihrm__ActualQuantityBreakd
+own__c»  «nihrm__ServingUnit__c»  «Name»   
+«Hint:RT.nihrm__RichDescription__c»   
+@ «nihrm__UnitPrice__c»  «nihrm__SoldByUnit__c»  
+«TableEnd:Hint:BeoSec(Setup).nihrm__BeoBo»  Menu  
+«TableStart:Hint:BeoSec(Food).nihrm__BeoB»  
+«nihrm__EventClassificationName__c»  | 
+«nihrm__FunctionRoom__r.Name»  | 
+«nihrm__StartTime12Hour__c»  - 
+«nihrm__EndTime12Hour__c»  
+«TableStart:Hint:BeoSec(Food).nihrm__BeoB»  
+ 
+«Name»  
+«Hint:RT.nihrm__RichDescription__c»  
+«nihrm__ActualQuantity__c» «Nihrm__ActualQuantityBreakdo
+wn__c» «nihrm__ServingUnit__c» @«nihrm__UnitPrice__c» «ni
+hrm__SoldByUnit__c»  
+«TableStart:Hint:BeoSec(Food).nihrm__BeoB»  
+«Name»  
+«Hint:RT.nihrm__RichDescription__c»  
+«TableEnd:Hint:BeoSec(Food).nihrm__BeoBoo»  
+«TableEnd:Hint:BeoSec(Food).nihrm__BeoBoo»   
+«TableStart:Hint:BeoSec(Food).nihrm__BeoB»  
+ 
+«Name»  
+«Hint:RT.nihrm__RichDescription__c»  
+«nihrm__ActualQuantity__c» «Nihrm__ActualQuantityBreakdo
+wn__c» «nihrm__ServingUnit__c» «nihrm__UnitPrice__c» «nihr
+m__SoldByUnit__c»  
+«TableEnd:Hint:BeoSec(Food).nihrm__BeoBoo»  
+ 
+«TableEnd:Hint:BeoSec(Food).nihrm__BeoBoo»  
+ 
+--- page 2 ---
+ 
+«nihrm_BEO_Status__
+c»«nihrm__IsRevisedL
+abel__c » 
+«nihrm__LastRevisedDateLocal__
+c» 
+  
+ 
+«nihrm__Booking__r.nihrm__Location__r.nih », 
+«nihrm__Booking__r.nihrm__Location__r.nih », 
+«nihrm__Booking__r.nihrm__Location__r.nih »  
+«nihrm__Booking__r.nihrm__Location__r.nih » 
+Phone: «nihrm__Booking__r.nihrm__Location__r.nih » 
+Banquet Event Order  BEO # : «nihrm__Number__c » 
+ Page 2 of 3 
+Date Printed: 04/24/2026  
+ 
+ 
+ 
+ 
+ 
+Client’s Signature   Date     Hotel Representative’s Signature  Date        
+Page 2 of 3 
+Date Printed: 04/24/2026   
+ 
+ 
+«TableEnd:Hint:BeoSec(Setup).nihrm__BeoBo»   
+Audio Visual  
+«TableStart:Hint:BeoSec(AudioVisual).nihr»  
+«nihrm__EventClassificationName__c»  | 
+«nihrm__FunctionRoom__r.Name»  | 
+«nihrm__StartTime12Hour__c»  - 
+«nihrm__EndTime12Hour__c»  
+«TableStart:Hint:BeoSec(AudioVisual).nihr»  
+ 
+«Name»  
+«Hint:RT.nihrm__RichDescription__c»  
+«TableStart:Hint:BeoSec(AudioVisual).nihr»  
+«Nihrm__ActualQuantity__c» «Nihrm__ActualQuantityBreakdo
+wn__c»  «nihrm__ServingUnit__c»  @ «nihrm__UnitPrice__c»   
+«nihrm__SoldByUnit__c»  
+ 
+«Name»   
+«Hint:RT.nihrm__RichDescription__c»   
+«TableEnd:Hint:BeoSec(AudioVisual).nihrm_»  
+«nihrm__ActualQuantity__c» «Nihrm__ActualQuantityBreakdo
+wn__c»  «nihrm__ServingUnit__c»  @ «nihrm__UnitPrice__c»  
+«nihrm__SoldByUnit__c»  
+«TableEnd:Hint:BeoSec(AudioVisual).nihrm_»  
+«TableStart:Hint:BeoSec(AudioVisual).nihr»  
+ 
+«Name»   
+«Hint:RT.nihrm__RichDescription__c»  
+«nihrm__ActualQuantity__c» «Nihrm__ActualQuantityBreakdo
+wn__c»  «nihrm__ServingUnit__c»  @ «nihrm__UnitPrice__c»  
+«nihrm__SoldByUnit__c»  
+«TableEnd:Hint:BeoSec(AudioVisual).nihrm_»  
+«TableEnd:Hint:BeoSec(AudioVisual).nihrm_»  
+ 
+Additional Notes  
+«TableStart:Hint:BeoSec(Additional).nihrm»  
+«nihrm__EventClassificationName__c»  | 
+«nihrm__FunctionRoom__r.Name»  | 
+«nihrm__StartTime12Hour__c»  - 
+«nihrm__EndTime12Hour__c»  
+«TableStart:Hint:BeoSec(Additional).nihrm»  
+ 
+«Name»  
+«Hint:RT.nihrm__RichDescription__c»  
+«TableStart:Hint:BeoSec(Additional).nihrm»  Beverage  
+«TableStart:Hint:BeoSec(Beverage).nihrm__»  
+«nihrm__EventClassificationName__c»  | 
+«nihrm__FunctionRoom__r.Name»  | 
+«nihrm__StartTime12Hour__c»  - 
+«nihrm__EndTime12Hour__c»  
+«TableStart:Hint:BeoSec(Beverage).nihrm__»  
+ 
+«Name»  
+«Hint:RT.nihrm__RichDescription__c»  
+«TableStart:Hint:BeoSec(Beverage).nihrm__»  
+«Nihrm__ActualQuantity__c»  
+«Nihrm__ActualQuantityBreakdown__c» «nihrm__ServingUnit
+__c» @ «nihrm__UnitPrice__c»  «nihrm__SoldByUnit__c»  
+ 
+«Name»  
+«Hint:RT.nihrm__RichDescription__c»   
+«TableEnd:Hint:BeoSec(Beverage).nihrm__Be»  
+«nihrm__ActualQuantity__c» «Nihrm__ActualQuantityBreakdo
+wn__c»  «nihrm__ServingUnit__c»  @ «nihrm__UnitPrice__c»  
+«nihrm__SoldByUnit__c»  
+«TableEnd:Hint:BeoSec(Beverage).nihrm__Be»  
+«TableStart:Hint:BeoSec(Beverage).nihrm__»  
+ 
+«Name»  
+«Hint:RT.nihrm__RichDescription__c»  
+«nihrm__ActualQuantity__c» «Nihrm__ActualQuantityBreakdo
+wn__c»  «nihrm__ServingUnit__c»  @ «nihrm__UnitPrice__c»  
+«nihrm__SoldByUnit__c»  
+«TableEnd:Hint:BeoSec(Beverage).nihrm__Be»  
+ 
+«TableEnd:Hint:BeoSec(Beverage).nihrm__Be»  
+ 
+ 
+ 
+--- page 3 ---
+ 
+«nihrm_BEO_Status__
+c»«nihrm__IsRevisedL
+abel__c » 
+«nihrm__LastRevisedDateLocal__
+c» 
+  
+ 
+«nihrm__Booking__r.nihrm__Location__r.nih », 
+«nihrm__Booking__r.nihrm__Location__r.nih », 
+«nihrm__Booking__r.nihrm__Location__r.nih »  
+«nihrm__Booking__r.nihrm__Location__r.nih » 
+Phone: «nihrm__Booking__r.nihrm__Location__r.nih » 
+Banquet Event Order  BEO # : «nihrm__Number__c » 
+ Page 3 of 3 
+Date Printed: 04/24/2026  
+ 
+ 
+ 
+ 
+ 
+Client’s Signature   Date     Hotel Representative’s Signature  Date        
+Page 3 of 3 
+Date Printed: 04/24/2026   
+ 
+«nihrm__ActualQuantity__c» «Nihrm__ActualQuantityBreakdo
+wn__c»  «nihrm__ServingUnit__c»  @ «nihrm__UnitPrice__c»  
+«nihrm__SoldByUnit__c»  
+ 
+«Name»   
+«Hint:RT.nihrm__RichDescription__c»   
+«TableEnd:Hint:BeoSec(Additional).nihrm__»  
+«nihrm__ActualQuantity__c» «Nihrm__ActualQuantityBreakdo
+wn__c»  «nihrm__ServingUnit__c»  @ «nihrm__UnitPrice__c»  
+«nihrm__SoldByUnit__c»  
+«TableEnd:Hint:BeoSec(Additional).nihrm__»  
+«TableStart:Hint:BeoSec(Additional).nihrm»  
+ 
+«Name»   
+«Hint:RT.nihrm__RichDescription__c»   
+«nihrm__ActualQuantity__c» «Nihrm__ActualQuantityBreakdo
+wn__c»  «nihrm__ServingUnit__c»  @ «nihrm__UnitPrice__c»  
+«nihrm__SoldByUnit__c»  
+«TableEnd:Hint:BeoSec(Additional).nihrm__»  
+«TableEnd:Hint:BeoSec(Additional).nihrm__»  
+ 
+«Hint:RT.nihrm__Booking__r.nihrm__Locatio»  
+«TableEnd:RootObject»  

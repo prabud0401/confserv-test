@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Build
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# BlueOcean: prevent cross-repo contamination
+/backend/
+/frontend/
+/standards/
+/transcripts/
+/prototype/
+/documents/
+/instructions.md
+/todo.md
+/.opencode/
+
+# Test files
+test-files/
+
+# API contract docs (local reference only)
+*_API_CONTRACT.md

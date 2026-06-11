@@ -1,0 +1,39 @@
+ConfServ — System flow (NON-TECHNICAL; for stakeholder flow diagrams)
+=====================================================================
+
+Audience: Hotels, planners, product — no code names needed on the diagram.
+
+WHAT THIS SYSTEM DOES
+---------------------
+Conference Services orchestrates banquet event orders (“BEOs”) end to end: from the hotel
+capturing planner needs, through approvals and setup details, to recording the booking in
+sales systems and communicating with planners.
+
+PLAIN-LANGUAGE FLOW
+-------------------
+1. Information arrives — often as email or uploads — with event details for a planner’s meeting or banquet.
+
+2. The hotel/service team assigns and tracks ONE order for that engagement. Under that umbrella there can be
+several event instances (sessions, receptions, breakfasts) depending on complexity.
+
+3. Staff and planners use a secure web app to confirm menus, AV, setups, approvals, and documents.
+Guests are not ordering food through this unless you explicitly expose a planner-facing flow;
+the focus is staff + planner coordination.
+
+4. When ready, finalized information is reflected in downstream systems (hotel sales/CRM tooling)
+so finance and ops see the same booking reality.
+
+5. Notifications and portals keep planners updated without juggling email threads alone.
+
+WHAT TO DRAW
+------------
+Simple left-to-right storyboard:
+“Inquiry / documents in” → “One order captures the whole planner engagement”
+→ “Details and approvals in the portal” → “Synced to booking/sales records” → “Operational delivery”.
+
+Actors to label neatly: Planner, Hotel conference team, Automated processing (summarize as single box unless you need transparency), Sales/Booking system-of-record.
+
+TONE FOR DIAGRAM NOTES
+----------------------
+Explain that statuses like “waiting on client” mean the hotel is blocked on planner input —
+not software failure.

@@ -1,0 +1,1538 @@
+WEBVTT
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/5-0
+00:00:07.137 --> 00:00:12.577
+<v Barath R. Bangalore>Is it more or sort of party bench of
+venue?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/8-0
+00:00:21.777 --> 00:00:22.137
+<v Hassan Muhammad>Okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/9-0
+00:00:24.377 --> 00:00:26.537
+<v Hassan Muhammad>I want to see.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/11-0
+00:00:28.257 --> 00:00:28.897
+<v Sasindu Sandakalum>I will.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/10-0
+00:00:28.417 --> 00:00:28.657
+<v Hassan Muhammad>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/12-0
+00:00:30.017 --> 00:00:31.777
+<v Hassan Muhammad>Hello, hello, everyone.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/13-0
+00:00:32.657 --> 00:00:33.857
+<v Barath R. Bangalore>Hey everyone, good afternoon.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/14-0
+00:00:35.137 --> 00:00:35.217
+<v Barath R. Bangalore>The.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/15-0
+00:00:35.697 --> 00:00:36.377
+<v Hassan Muhammad>Afternoon.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/21-0
+00:01:03.977 --> 00:01:04.897
+<v Barath R. Bangalore>Reading in Prabudeva.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/22-0
+00:01:10.657 --> 00:01:12.897
+<v Sasindu Sandakalum>Yes, but what is the...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/23-0
+00:01:18.137 --> 00:01:21.217
+<v Barath R. Bangalore>I think he said he has some major rains
+or something, right, issues.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/24-0
+00:01:22.417 --> 00:01:22.897
+<v Sasindu Sandakalum>Yep.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/25-0
+00:01:23.777 --> 00:01:23.937
+<v Barath R. Bangalore>Mm.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/26-0
+00:01:24.097 --> 00:01:25.137
+<v Sasindu Sandakalum>So, Hassan.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/28-0
+00:01:26.497 --> 00:01:29.457
+<v Sasindu Sandakalum>Any updates related to the extraction
+process?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/29-0
+00:01:31.377 --> 00:01:35.809
+<v Hassan Muhammad>Yes,
+I worked on that RM agent and it's done.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/29-1
+00:01:35.809 --> 00:01:42.167
+<v Hassan Muhammad>And I also generated a JSON output file
+for the car and boom pop.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/29-2
+00:01:42.167 --> 00:01:48.332
+<v Hassan Muhammad>And it is saved in my code.
+But I have the code view right now.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/29-3
+00:01:48.332 --> 00:01:49.777
+<v Hassan Muhammad>I can show you.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/30-0
+00:01:56.737 --> 00:01:57.217
+<v Hassan Muhammad>Can I?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/31-0
+00:01:58.017 --> 00:01:58.337
+<v Sasindu Sandakalum>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/32-0
+00:01:59.457 --> 00:01:59.737
+<v Hassan Muhammad>Okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/37-0
+00:02:12.977 --> 00:02:15.777
+<v Hassan Muhammad>OK, so I have this.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/39-0
+00:02:16.977 --> 00:02:21.697
+<v Hassan Muhammad>All right,
+so this is a code that I created.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/40-0
+00:02:22.857 --> 00:02:24.657
+<v Hassan Muhammad>for the RM agent.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/41-0
+00:02:25.697 --> 00:02:32.817
+<v Hassan Muhammad>And I directly build it in a new branch,
+which is RM agent Hassan.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/42-0
+00:02:33.777 --> 00:02:34.497
+<v Hassan Muhammad>So...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/43-0
+00:02:35.577 --> 00:02:36.257
+<v Hassan Muhammad>First of all, I...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/44-0
+00:02:37.777 --> 00:02:43.492
+<v Hassan Muhammad>I ran this agent for the customer files
+of Boom Baum and Garber,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/44-1
+00:02:43.492 --> 00:02:46.657
+<v Hassan Muhammad>and here's the whole output of JSON.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/45-0
+00:02:47.537 --> 00:02:53.057
+<v Hassan Muhammad>for the Delphi fields available and map
+using the customer input files.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/46-0
+00:02:54.497 --> 00:02:55.617
+<v Hassan Muhammad>I'll just close it.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/47-0
+00:02:56.697 --> 00:02:58.257
+<v Hassan Muhammad>You can take a good look.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/49-0
+00:03:00.097 --> 00:03:01.617
+<v Hassan Muhammad>So these are the four files.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/48-0
+00:03:00.577 --> 00:03:01.457
+<v Sasindu Sandakalum>It, it.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/50-0
+00:03:03.657 --> 00:03:11.245
+<v Sasindu Sandakalum>Did you validate it with the given PDF
+whether all the required fields are</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/50-1
+00:03:11.245 --> 00:03:12.257
+<v Sasindu Sandakalum>extracted?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/51-0
+00:03:12.897 --> 00:03:16.807
+<v Hassan Muhammad>Yeah, yeah, actually,
+probably they provided me the Excel sheet</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/51-1
+00:03:16.807 --> 00:03:20.106
+<v Hassan Muhammad>with all the required fields of Delphi.
+This morning,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/51-2
+00:03:20.106 --> 00:03:22.977
+<v Hassan Muhammad>he shared in the in the group,
+so I used that.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/53-0
+00:03:29.857 --> 00:03:33.457
+<v Sasindu Sandakalum>Can you show that PDF you feed for this?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/52-0
+00:03:30.177 --> 00:03:30.897
+<v Hassan Muhammad>So it had.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/54-0
+00:03:34.737 --> 00:03:37.057
+<v Hassan Muhammad>Uh, PDF, okay, yeah, sure, boom, pop.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/55-0
+00:03:38.977 --> 00:03:39.537
+<v Sasindu Sandakalum>Yes.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/56-0
+00:03:42.897 --> 00:03:48.646
+<v Hassan Muhammad>So I normally feed the PDFs,
+but it feed all the files.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/56-1
+00:03:48.646 --> 00:03:51.417
+<v Hassan Muhammad>So if you come to this PDF.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/58-0
+00:04:00.577 --> 00:04:07.139
+<v Sasindu Sandakalum>So before you test it,
+did you manually get the attributes</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/58-1
+00:04:07.139 --> 00:04:09.697
+<v Sasindu Sandakalum>related to this PDF and</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/59-0
+00:04:12.297 --> 00:04:18.737
+<v Sasindu Sandakalum>check with this output whether it is
+provide all these details or not.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/60-0
+00:04:19.857 --> 00:04:24.417
+<v Hassan Muhammad>No, no, not yet.
+I actually just feed the customer files</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/60-1
+00:04:24.417 --> 00:04:28.817
+<v Hassan Muhammad>right now to get the JSON output to
+cross-check later.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/62-0
+00:04:31.057 --> 00:04:35.512
+<v Sasindu Sandakalum>OK,
+then you need to do some validation and</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/61-0
+00:04:35.137 --> 00:04:37.257
+<v Hassan Muhammad>Yeah, actually, I need to uh...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/62-1
+00:04:35.512 --> 00:04:37.537
+<v Sasindu Sandakalum>there it is working.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/63-0
+00:04:38.377 --> 00:04:43.196
+<v Hassan Muhammad>First, cross-check all these things.
+I told you that it was taking time</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/63-1
+00:04:43.196 --> 00:04:48.885
+<v Hassan Muhammad>because of the thing that was going on at
+my area. Yeah, so that's why it was a bit,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/63-2
+00:04:48.885 --> 00:04:53.168
+<v Hassan Muhammad>a bit late, bit slow,
+but I have generated the JSON output that</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/63-3
+00:04:53.168 --> 00:04:56.448
+<v Hassan Muhammad>was required for Delphi,
+going to Delphi fields.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/63-4
+00:04:56.448 --> 00:04:58.857
+<v Hassan Muhammad>I need to cross-check with this PDF.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/64-0
+00:04:58.977 --> 00:05:02.577
+<v Hassan Muhammad>to confirm if it's the correct in the
+correct order.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/65-0
+00:05:03.937 --> 00:05:07.890
+<v Hassan Muhammad>But we have the like all the Delphi
+endpoints in JSON.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/65-1
+00:05:07.890 --> 00:05:13.569
+<v Hassan Muhammad>For suppose we have the booking event
+name, giddy up, and boom, boom, context.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/65-2
+00:05:13.569 --> 00:05:18.097
+<v Hassan Muhammad>So these are all the values extracted
+from the customer input.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/66-0
+00:05:18.977 --> 00:05:25.375
+<v Hassan Muhammad>We can actually just confirm them using
+the PDF, but yeah,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/66-1
+00:05:25.375 --> 00:05:28.737
+<v Hassan Muhammad>these are in the correct order.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/67-0
+00:05:30.817 --> 00:05:36.257
+<v Sasindu Sandakalum>Okay,
+then when you able to do this validation.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/68-0
+00:05:37.617 --> 00:05:39.937
+<v Hassan Muhammad>Yeah,
+I was doing it today after the meeting.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/69-0
+00:05:41.057 --> 00:05:41.377
+<v Sasindu Sandakalum>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/72-0
+00:05:43.697 --> 00:05:49.239
+<v Sasindu Sandakalum>So you told that Prabudeva gave you the
+Excel sheet.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/70-0
+00:05:47.457 --> 00:05:48.817
+<v Hassan Muhammad>Yes, I have it.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/72-1
+00:05:49.239 --> 00:05:55.617
+<v Sasindu Sandakalum>Have you feed these columns details
+through the database or?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/71-0
+00:05:54.337 --> 00:05:54.897
+<v Hassan Muhammad>Actually.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/74-0
+00:05:57.297 --> 00:06:01.637
+<v Hassan Muhammad>Not the database, actually,
+I feed the feed the excel to this RM</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/74-1
+00:06:01.637 --> 00:06:05.843
+<v Hassan Muhammad>agent because it was, it was, yeah,
+it was on the final agent,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/73-0
+00:06:03.457 --> 00:06:04.057
+<v Sasindu Sandakalum>Directly.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/74-2
+00:06:05.843 --> 00:06:08.847
+<v Hassan Muhammad>it was just we were we were a POC,
+so I was,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/74-3
+00:06:08.847 --> 00:06:14.054
+<v Hassan Muhammad>I will I say I give the location of the
+file where the that mapping sheet was</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/74-4
+00:06:14.054 --> 00:06:16.257
+<v Hassan Muhammad>saved, and I asked LLM to use it.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/75-0
+00:06:16.737 --> 00:06:21.311
+<v Hassan Muhammad>to actually generate a JSON, sorry,
+to build the RM model,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/75-1
+00:06:21.311 --> 00:06:27.512
+<v Hassan Muhammad>where it can use that mapping sheet to
+fetch the Delphi available Delphi fields</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/75-2
+00:06:27.512 --> 00:06:33.559
+<v Hassan Muhammad>and endpoints attributes exactly as they
+are, and extract the customer input,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/75-3
+00:06:33.559 --> 00:06:36.737
+<v Hassan Muhammad>which was unstructured and structured it.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/76-0
+00:06:37.217 --> 00:06:41.031
+<v Hassan Muhammad>Point to Delphi fields,
+so it came up with it,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/76-1
+00:06:41.031 --> 00:06:47.441
+<v Hassan Muhammad>gave it generate JSON with with this
+format where we have the Delphi endpoints</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/76-2
+00:06:47.441 --> 00:06:48.577
+<v Hassan Muhammad>and the value.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/80-0
+00:06:49.617 --> 00:06:54.003
+<v Sasindu Sandakalum>Right,
+so now the next step is you need to</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/77-0
+00:06:53.697 --> 00:06:54.017
+<v Hassan Muhammad>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/80-1
+00:06:54.003 --> 00:07:02.163
+<v Sasindu Sandakalum>create that database to save the details
+that Prabudeva provide you with. Then,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/78-0
+00:06:57.137 --> 00:06:57.537
+<v Hassan Muhammad>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/80-2
+00:07:02.163 --> 00:07:05.937
+<v Sasindu Sandakalum>through that database, you need to...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/79-0
+00:07:04.217 --> 00:07:04.577
+<v Hassan Muhammad>Carla.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/81-0
+00:07:08.177 --> 00:07:15.756
+<v Sasindu Sandakalum>take these values to do that extraction
+and after that this JSON need to be saved</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/81-1
+00:07:15.756 --> 00:07:17.697
+<v Sasindu Sandakalum>in the database also.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/83-0
+00:07:18.337 --> 00:07:21.060
+<v Hassan Muhammad>OK,
+so we're gonna be like the process will</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/83-1
+00:07:21.060 --> 00:07:23.968
+<v Hassan Muhammad>be same;
+we just need to take it to the to the</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/83-2
+00:07:23.968 --> 00:07:26.257
+<v Hassan Muhammad>database level, set up the local one.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/82-0
+00:07:25.537 --> 00:07:27.017
+<v Sasindu Sandakalum>Yeah, yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/84-0
+00:07:27.857 --> 00:07:28.337
+<v Hassan Muhammad>Okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/85-0
+00:07:31.377 --> 00:07:35.514
+<v Hassan Muhammad>Okay, Sasindu,
+I will I will connect with you too after</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/85-1
+00:07:35.514 --> 00:07:40.907
+<v Hassan Muhammad>after a few time and to work on it and
+cross check all the values first,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/85-2
+00:07:40.907 --> 00:07:46.226
+<v Hassan Muhammad>then I'll just have a call with you about
+the code, the code structure,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/85-3
+00:07:46.226 --> 00:07:47.777
+<v Hassan Muhammad>and the output, okay?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/86-0
+00:07:52.577 --> 00:07:52.977
+<v Hassan Muhammad>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/87-0
+00:07:52.657 --> 00:07:55.937
+<v Sasindu Sandakalum>Could you please show that folder?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/88-0
+00:07:58.577 --> 00:07:59.057
+<v Hassan Muhammad>Sorry.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/89-0
+00:08:00.177 --> 00:08:01.697
+<v Sasindu Sandakalum>The folder you are working.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/90-0
+00:08:02.977 --> 00:08:05.943
+<v Hassan Muhammad>Yeah, okay.
+So this is a folder I'm working with.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/90-1
+00:08:05.943 --> 00:08:06.417
+<v Hassan Muhammad>Both of.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/91-0
+00:08:06.097 --> 00:08:08.097
+<v Sasindu Sandakalum>No, no, in the code, please.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/92-0
+00:08:10.097 --> 00:08:11.177
+<v Hassan Muhammad>The code base, OK.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/93-0
+00:08:14.017 --> 00:08:15.297
+<v Hassan Muhammad>This is a folder.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/95-0
+00:08:16.977 --> 00:08:19.817
+<v Sasindu Sandakalum>No, open through that cursor.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/94-0
+00:08:17.297 --> 00:08:17.857
+<v Hassan Muhammad>This one.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/96-0
+00:08:21.137 --> 00:08:21.457
+<v Hassan Muhammad>Okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/99-0
+00:08:32.657 --> 00:08:33.937
+<v Hassan Muhammad>Open the codebase folder.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/100-0
+00:08:34.937 --> 00:08:37.457
+<v Sasindu Sandakalum>No, no, now you have already open, no?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/101-0
+00:08:38.297 --> 00:08:38.537
+<v Hassan Muhammad>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/102-0
+00:08:38.337 --> 00:08:39.937
+<v Sasindu Sandakalum>Show me that folder you're working.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/103-0
+00:08:41.137 --> 00:08:44.897
+<v Hassan Muhammad>I'm working this folder, backend,
+and mainly this component.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/104-0
+00:08:45.697 --> 00:08:46.177
+<v Sasindu Sandakalum>Mhm.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/105-0
+00:08:48.417 --> 00:08:49.297
+<v Sasindu Sandakalum>Okay, right.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/107-0
+00:08:50.177 --> 00:08:55.931
+<v Sasindu Sandakalum>Then only to refactor, right?
+It's already the proper structure we are</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/106-0
+00:08:53.057 --> 00:08:53.697
+<v Hassan Muhammad>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/109-0
+00:08:55.777 --> 00:08:58.778
+<v Hassan Muhammad>Yeah, actually,
+probably probably asked me to separate</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/107-1
+00:08:55.931 --> 00:08:56.417
+<v Sasindu Sandakalum>right.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/109-1
+00:08:58.778 --> 00:09:02.925
+<v Hassan Muhammad>these components with the components of
+the code, so I kept them separated,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/109-2
+00:09:02.925 --> 00:09:07.235
+<v Hassan Muhammad>so there's no changes in the earlier code
+which was done on this on the on the</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/109-3
+00:09:07.235 --> 00:09:07.617
+<v Hassan Muhammad>branch.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/108-0
+00:09:09.137 --> 00:09:09.657
+<v Sasindu Sandakalum>Okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/110-0
+00:09:13.057 --> 00:09:17.937
+<v Kasun Wimaladarma>Sasindu, this should go to backend code,
+do our third Automation repository.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/111-0
+00:09:19.697 --> 00:09:24.817
+<v Sasindu Sandakalum>This will be a backend folder, yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/112-0
+00:09:26.897 --> 00:09:28.874
+<v Hassan Muhammad>Um,
+this is this is not supposed to be this</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/112-1
+00:09:28.874 --> 00:09:30.177
+<v Hassan Muhammad>is supposed to be automation.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/113-0
+00:09:34.337 --> 00:09:36.257
+<v Kasun Wimaladarma>Yeah, yeah, I'm just trying to understand,
+like...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/114-0
+00:09:37.417 --> 00:09:39.137
+<v Kasun Wimaladarma>When we receive a trigger.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/115-0
+00:09:42.337 --> 00:09:44.457
+<v Kasun Wimaladarma>Oh yeah, still we can do in backend.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/116-0
+00:09:46.497 --> 00:09:52.637
+<v Hassan Muhammad>I have a question, Sasindu,
+that right now when we upload an agenda</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/116-1
+00:09:52.637 --> 00:09:58.957
+<v Hassan Muhammad>or file in this by the UI,
+it was extracting using the GPT LLM, okay?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/116-2
+00:09:58.957 --> 00:10:05.457
+<v Hassan Muhammad>But right now we are depending on RM.
+So are we doing the same process?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/117-0
+00:10:05.697 --> 00:10:10.924
+<v Hassan Muhammad>But it is following the RM right now,
+or are we using the same GPT LLM to</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/117-1
+00:10:10.924 --> 00:10:12.337
+<v Hassan Muhammad>extract the details?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/120-0
+00:10:14.657 --> 00:10:24.402
+<v Sasindu Sandakalum>RM is a method and the core model will be
+GPTO or any other models that RLM mean</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/118-0
+00:10:23.377 --> 00:10:23.617
+<v Hassan Muhammad>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/120-1
+00:10:24.402 --> 00:10:30.657
+<v Sasindu Sandakalum>agentic system which created using that
+models. So.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/119-0
+00:10:30.097 --> 00:10:30.817
+<v Hassan Muhammad>Yeah, okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/126-0
+00:10:32.177 --> 00:10:40.292
+<v Sasindu Sandakalum>Without RL, if you provide these data,
+these PDF and Excel Sheets or these kind</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/122-0
+00:10:37.457 --> 00:10:37.697
+<v Hassan Muhammad>All.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/123-0
+00:10:39.377 --> 00:10:39.857
+<v Hassan Muhammad>What?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/126-1
+00:10:40.292 --> 00:10:45.262
+<v Sasindu Sandakalum>of documents,
+some of or most of data may be not</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/124-0
+00:10:41.697 --> 00:10:42.177
+<v Hassan Muhammad>Ohh.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/126-2
+00:10:45.262 --> 00:10:50.537
+<v Sasindu Sandakalum>correctly extracted and system may be
+hallucinated.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/125-0
+00:10:48.097 --> 00:10:48.217
+<v Hassan Muhammad>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/127-0
+00:10:50.657 --> 00:10:54.817
+<v Sasindu Sandakalum>Then, given the wrong values,
+that's why we are using RM.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/128-0
+00:10:55.537 --> 00:10:57.297
+<v Hassan Muhammad>So it does the reasoning, right?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/129-0
+00:10:58.177 --> 00:10:58.497
+<v Hassan Muhammad>Hey.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/133-0
+00:10:59.377 --> 00:11:04.629
+<v Sasindu Sandakalum>It's not a one agent.
+It will create many agents for the each</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/130-0
+00:11:03.977 --> 00:11:04.417
+<v Hassan Muhammad>Elmore.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/133-1
+00:11:04.629 --> 00:11:09.457
+<v Sasindu Sandakalum>criterias and they will be doing that
+extraction because</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/131-0
+00:11:06.017 --> 00:11:06.577
+<v Hassan Muhammad>Okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/132-0
+00:11:10.497 --> 00:11:10.897
+<v Hassan Muhammad>That.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/138-0
+00:11:11.857 --> 00:11:19.469
+<v Sasindu Sandakalum>These are unstructured and customer to
+customer that value may send with a</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/134-0
+00:11:12.097 --> 00:11:12.337
+<v Hassan Muhammad>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/135-0
+00:11:14.737 --> 00:11:14.977
+<v Hassan Muhammad>Oh.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/138-1
+00:11:19.469 --> 00:11:26.168
+<v Sasindu Sandakalum>different structured way.
+So there need to be a different kind of</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/138-2
+00:11:26.168 --> 00:11:32.257
+<v Sasindu Sandakalum>thinking patterns to these agents to
+extract these details.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/136-0
+00:11:29.057 --> 00:11:29.857
+<v Hassan Muhammad>Yeah, yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/139-0
+00:11:32.417 --> 00:11:33.937
+<v Sasindu Sandakalum>That's why we are using this.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/137-0
+00:11:32.897 --> 00:11:33.457
+<v Hassan Muhammad>Okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/140-0
+00:11:34.897 --> 00:11:36.817
+<v Hassan Muhammad>Okay, okay, okay, Kasun. Thank you.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/142-0
+00:11:39.057 --> 00:11:43.950
+<v Kasun Wimaladarma>Shouldn't we do this as jobs, Sasindu?
+What if we need to run this parallelly?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/142-1
+00:11:43.950 --> 00:11:46.737
+<v Kasun Wimaladarma>Of course, we will have to in future,
+right?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/141-0
+00:11:46.177 --> 00:11:46.417
+<v Sasindu Sandakalum>But.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/143-0
+00:11:47.697 --> 00:11:48.417
+<v Sasindu Sandakalum>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/144-0
+00:11:49.657 --> 00:11:59.622
+<v Sasindu Sandakalum>We can use Django M2, sorry,
+Django Q2 workers inside the system.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/144-1
+00:11:59.622 --> 00:12:05.057
+<v Sasindu Sandakalum>Then easier we can do it parallelly.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/145-0
+00:12:06.097 --> 00:12:15.597
+<v Sasindu Sandakalum>These workers work in parallel wave and
+it's not affect to the normal user when</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/145-1
+00:12:15.597 --> 00:12:21.891
+<v Sasindu Sandakalum>they click it.
+It's showing that success message and</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/145-2
+00:12:21.891 --> 00:12:25.097
+<v Sasindu Sandakalum>silently these agents work.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/146-0
+00:12:25.737 --> 00:12:33.484
+<v Sasindu Sandakalum>inside the workers and update the
+database. And after database update,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/146-1
+00:12:33.484 --> 00:12:41.122
+<v Sasindu Sandakalum>we can create Django signals.
+So signal will be sent message to front</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/146-2
+00:12:41.122 --> 00:12:44.177
+<v Sasindu Sandakalum>end, then front end will be.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/147-0
+00:12:44.737 --> 00:12:47.137
+<v Sasindu Sandakalum>reflected with the new values.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/149-0
+00:12:49.417 --> 00:12:52.864
+<v Kasun Wimaladarma>Yeah,
+I'm just thinking about the resources.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/149-1
+00:12:52.864 --> 00:12:55.697
+<v Kasun Wimaladarma>How much resources will this consume?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/148-0
+00:12:56.177 --> 00:12:56.897
+<v Sasindu Sandakalum>We can.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/150-0
+00:12:58.657 --> 00:13:01.537
+<v Sasindu Sandakalum>We can limit the workers.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/151-0
+00:13:04.257 --> 00:13:14.000
+<v Sasindu Sandakalum>If they want this in a higher limit,
+then we, I mean, 10 requests per minute.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/151-1
+00:13:14.000 --> 00:13:23.617
+<v Sasindu Sandakalum>If they want more than five requests per
+minute, then we need to extend our.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/152-0
+00:13:23.857 --> 00:13:29.868
+<v Sasindu Sandakalum>resources. Otherwise, no need to accept.
+Now,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/152-1
+00:13:29.868 --> 00:13:35.617
+<v Sasindu Sandakalum>how much RM we hope to provide this
+system?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/154-0
+00:13:40.657 --> 00:13:43.617
+<v Kasun Wimaladarma>No idea yet, it is better until like...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/153-0
+00:13:41.137 --> 00:13:41.457
+<v Hassan Muhammad>RM.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/156-0
+00:13:44.497 --> 00:13:49.377
+<v Kasun Wimaladarma>Lower is better because this is going to
+run 24/7.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/158-0
+00:13:51.217 --> 00:13:52.177
+<v Hassan Muhammad>Can we?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/157-0
+00:13:51.697 --> 00:13:51.937
+<v Kasun Wimaladarma>Right.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/159-0
+00:13:51.697 --> 00:13:52.257
+<v Sasindu Sandakalum>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/161-0
+00:13:53.697 --> 00:13:57.532
+<v Hassan Muhammad>Can we,
+can we right now we integrate it directly</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/161-1
+00:13:57.532 --> 00:14:02.058
+<v Hassan Muhammad>into the concept project?
+Can we do this that created as a</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/161-2
+00:14:02.058 --> 00:14:05.663
+<v Hassan Muhammad>standalone service and deployed on
+Kubernetes?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/161-3
+00:14:05.663 --> 00:14:11.876
+<v Hassan Muhammad>There's there's gonna be load there and
+workers there, so because it would like,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/161-4
+00:14:11.876 --> 00:14:14.177
+<v Hassan Muhammad>as you guys said, it would be.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/163-0
+00:14:14.377 --> 00:14:18.922
+<v Hassan Muhammad>planning 24-7.
+So can we do it as a standalone project</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/163-1
+00:14:18.922 --> 00:14:23.137
+<v Hassan Muhammad>and deploy it and expose a third-party
+API to use?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/162-0
+00:14:20.257 --> 00:14:20.657
+<v Sasindu Sandakalum>It.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/164-0
+00:14:24.097 --> 00:14:28.097
+<v Sasindu Sandakalum>Yes, but it come with some trade-offs.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/165-0
+00:14:30.177 --> 00:14:32.417
+<v Sasindu Sandakalum>We can run the Kubernetes job.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/166-0
+00:14:33.457 --> 00:14:38.338
+<v Sasindu Sandakalum>And Kubernetes job will update the
+database,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/166-1
+00:14:38.338 --> 00:14:44.737
+<v Sasindu Sandakalum>and that database update is not seen by
+the Django system.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/167-0
+00:14:46.657 --> 00:14:51.904
+<v Sasindu Sandakalum>So we should have a method to pass that
+signal to the Django system,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/167-1
+00:14:51.904 --> 00:14:56.315
+<v Sasindu Sandakalum>then system will be,
+back end will be send that signal to</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/167-2
+00:14:56.315 --> 00:15:00.041
+<v Sasindu Sandakalum>front end,
+then only front end reflect that data</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/167-3
+00:15:00.041 --> 00:15:00.497
+<v Sasindu Sandakalum>again.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/169-0
+00:15:01.937 --> 00:15:05.457
+<v Kasun Wimaladarma>In the back end,
+we will need to have some APIs open.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/168-0
+00:15:02.097 --> 00:15:02.977
+<v Sasindu Sandakalum>So...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/171-0
+00:15:06.417 --> 00:15:08.497
+<v Kasun Wimaladarma>To have a job to hit while running.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/170-0
+00:15:06.657 --> 00:15:06.977
+<v Sasindu Sandakalum>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/172-0
+00:15:10.577 --> 00:15:13.937
+<v Hassan Muhammad>OK, for the Django Project.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/173-0
+00:15:15.577 --> 00:15:19.712
+<v Hassan Muhammad>Can we, like,
+can we do this like that we updated the</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/173-1
+00:15:19.712 --> 00:15:25.377
+<v Hassan Muhammad>database on a scheduled purposes,
+like every hour or every 30 minutes or?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/174-0
+00:15:26.537 --> 00:15:27.457
+<v Hassan Muhammad>or something like that.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/175-0
+00:15:28.577 --> 00:15:36.657
+<v Sasindu Sandakalum>Then our client need to wait until next
+30 second or some time.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/176-0
+00:15:36.417 --> 00:15:38.097
+<v Hassan Muhammad>Ohh yeah, yeah, yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/177-0
+00:15:36.737 --> 00:15:39.338
+<v Kasun Wimaladarma>No, no,
+it should it should immediately update</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/177-1
+00:15:39.338 --> 00:15:42.657
+<v Kasun Wimaladarma>like it should be hitting the AP while
+while it is running.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/180-0
+00:15:43.537 --> 00:15:46.337
+<v Kasun Wimaladarma>hitting the backend API and updating the
+status.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/178-0
+00:15:43.937 --> 00:15:44.257
+<v Sasindu Sandakalum>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/179-0
+00:15:43.937 --> 00:15:45.617
+<v Hassan Muhammad>Yeah, yeah, okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/181-0
+00:15:47.097 --> 00:15:50.017
+<v Hassan Muhammad>Yeah, yeah, okay, okay, okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/183-0
+00:15:49.377 --> 00:15:53.526
+<v Sasindu Sandakalum>Then, Kasun,
+we need to use that webhook method we use</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/182-0
+00:15:50.817 --> 00:15:51.057
+<v Kasun Wimaladarma>So.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/183-1
+00:15:53.526 --> 00:15:57.297
+<v Sasindu Sandakalum>that in the production line first version,
+right?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/186-0
+00:15:58.897 --> 00:16:04.097
+<v Sasindu Sandakalum>And we need to isolate that to the
+Kubernetes job.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/184-0
+00:15:59.137 --> 00:15:59.257
+<v Hassan Muhammad>The.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/185-0
+00:15:59.457 --> 00:15:59.857
+<v Kasun Wimaladarma>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/187-0
+00:16:05.377 --> 00:16:06.417
+<v Sasindu Sandakalum>At the same page.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/188-0
+00:16:09.217 --> 00:16:09.697
+<v Kasun Wimaladarma>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/189-0
+00:16:10.737 --> 00:16:15.537
+<v Kasun Wimaladarma>Do what you are doing right now, Hassan,
+just finish it off.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/190-0
+00:16:16.417 --> 00:16:21.057
+<v Kasun Wimaladarma>Okay, then we will externalize this.
+I don't think...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/191-0
+00:16:22.577 --> 00:16:26.257
+<v Kasun Wimaladarma>Getting this out into a different
+repository,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/191-1
+00:16:26.257 --> 00:16:29.617
+<v Kasun Wimaladarma>will it be a difficult task if it is late?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/192-0
+00:16:34.177 --> 00:16:39.579
+<v Hassan Muhammad>Right now, it is in the same repository,
+just a different branch,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/192-1
+00:16:39.579 --> 00:16:43.345
+<v Hassan Muhammad>which is my branch, yeah, a new branch.
+Yeah,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/192-2
+00:16:43.345 --> 00:16:49.893
+<v Hassan Muhammad>I'm just gonna push the code right now,
+which which has been completed for now,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/192-3
+00:16:49.893 --> 00:16:51.857
+<v Hassan Muhammad>but Sasindu asked me to.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/193-0
+00:16:51.977 --> 00:16:56.848
+<v Hassan Muhammad>Move the local the local files to to to
+the database level,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/193-1
+00:16:56.848 --> 00:17:03.343
+<v Hassan Muhammad>so I'll move to that and then push the
+code again to update the repository. So,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/193-2
+00:17:03.343 --> 00:17:07.808
+<v Hassan Muhammad>the next step,
+I think the next steps are the database</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/193-3
+00:17:07.808 --> 00:17:11.217
+<v Hassan Muhammad>thing for now, then once I'm done, I'll...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/197-0
+00:17:10.817 --> 00:17:16.648
+<v Kasun Wimaladarma>What I'm saying is if this is going to be
+a job, external job, okay, this code,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/194-0
+00:17:11.377 --> 00:17:11.777
+<v Hassan Muhammad>Of.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/195-0
+00:17:16.417 --> 00:17:16.817
+<v Hassan Muhammad>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/197-1
+00:17:16.648 --> 00:17:21.240
+<v Kasun Wimaladarma>which is for extraction,
+need to go to a different repository,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/197-2
+00:17:21.240 --> 00:17:26.269
+<v Kasun Wimaladarma>not in the backend repository.
+That is how we do in sales project as</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/196-0
+00:17:23.057 --> 00:17:23.417
+<v Sasindu Sandakalum>Support.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/197-3
+00:17:26.269 --> 00:17:29.257
+<v Kasun Wimaladarma>well, sales project, engineering project.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/198-0
+00:17:29.377 --> 00:17:31.457
+<v Kasun Wimaladarma>done pretty much all other budgets.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/201-0
+00:17:33.697 --> 00:17:37.608
+<v Kasun Wimaladarma>There are three repositories per project,
+backend, front end,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/199-0
+00:17:33.937 --> 00:17:34.657
+<v Hassan Muhammad>Okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/201-1
+00:17:37.608 --> 00:17:40.257
+<v Kasun Wimaladarma>and one more repository, yeah, Automation.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/200-0
+00:17:38.017 --> 00:17:38.737
+<v Hassan Muhammad>Automation.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/203-0
+00:17:40.897 --> 00:17:44.774
+<v Hassan Muhammad>So, OK,
+so you want you want me to push it into a</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/202-0
+00:17:41.457 --> 00:17:42.017
+<v Kasun Wimaladarma>Correct.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/203-1
+00:17:44.774 --> 00:17:45.937
+<v Hassan Muhammad>new repository?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/204-0
+00:17:47.217 --> 00:17:50.203
+<v Kasun Wimaladarma>No,
+I'm asking if you continue to do what you</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/204-1
+00:17:50.203 --> 00:17:54.097
+<v Kasun Wimaladarma>are doing and later do that,
+will that be a difficult task?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/205-0
+00:17:54.097 --> 00:17:56.657
+<v Hassan Muhammad>No, no, no, it won't be, it won't be,
+it won't be.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/206-0
+00:17:58.257 --> 00:17:58.817
+<v Kasun Wimaladarma>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/207-0
+00:17:59.057 --> 00:18:03.569
+<v Hassan Muhammad>Let's just do that.
+I'll create it as a separate component.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/207-1
+00:18:03.569 --> 00:18:07.705
+<v Hassan Muhammad>So when I have to push it into a
+different repository,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/207-2
+00:18:07.705 --> 00:18:10.337
+<v Hassan Muhammad>I'll just push the whole component.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/209-0
+00:18:12.097 --> 00:18:14.737
+<v Sasindu Sandakalum>Yes,
+that's the method you need to use that.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/208-0
+00:18:13.257 --> 00:18:13.617
+<v Kasun Wimaladarma>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/212-0
+00:18:16.417 --> 00:18:23.536
+<v Sasindu Sandakalum>Django single throne method then you get
+yeah single throne method and this method</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/210-0
+00:18:19.377 --> 00:18:20.337
+<v Hassan Muhammad>Single Blue method.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/211-0
+00:18:22.017 --> 00:18:22.497
+<v Hassan Muhammad>Okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/212-1
+00:18:23.536 --> 00:18:30.311
+<v Sasindu Sandakalum>you can use it in anywhere it's like a
+plug and play and you want you can take</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/212-2
+00:18:30.311 --> 00:18:35.457
+<v Sasindu Sandakalum>that port out and send save it in the
+different repository.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/213-0
+00:18:35.857 --> 00:18:40.345
+<v Sasindu Sandakalum>And, in future,
+we can use it for the also,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/213-1
+00:18:40.345 --> 00:18:44.017
+<v Sasindu Sandakalum>so even it is in the same code base.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/214-0
+00:18:44.937 --> 00:18:50.250
+<v Sasindu Sandakalum>When you create in it,
+make it modularize anytime it need to be</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/214-1
+00:18:50.250 --> 00:18:55.230
+<v Sasindu Sandakalum>take out from this,
+and we just only need to create our API</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/214-2
+00:18:55.230 --> 00:18:59.297
+<v Sasindu Sandakalum>endpoint to communicate with the
+Kubernetes job.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/215-0
+00:19:00.337 --> 00:19:02.977
+<v Hassan Muhammad>Okay, okay, okay, understood.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/216-0
+00:19:04.097 --> 00:19:09.973
+<v Sasindu Sandakalum>So when you give in this prompt,
+give that part also to AI,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/216-1
+00:19:09.973 --> 00:19:17.416
+<v Sasindu Sandakalum>even it's create in this folder in future,
+we will try to migrate this code</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/216-2
+00:19:17.416 --> 00:19:23.977
+<v Sasindu Sandakalum>component to the new repository.
+So it need to be created in that.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/217-0
+00:19:24.097 --> 00:19:28.417
+<v Sasindu Sandakalum>Wray, anytime they need,
+they able to migrate to.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/218-0
+00:19:30.177 --> 00:19:34.595
+<v Hassan Muhammad>Yeah, sure, sure, sure,
+I'll do it in that way, keep it,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/218-1
+00:19:34.595 --> 00:19:40.097
+<v Hassan Muhammad>keep it as a separate module component,
+is it is it to migrate remove?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/219-0
+00:19:44.017 --> 00:19:49.457
+<v Sasindu Sandakalum>Okay, then front-end for this part is...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/220-0
+00:19:50.257 --> 00:19:50.977
+<v Sasindu Sandakalum>Creating.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/221-0
+00:19:53.377 --> 00:19:57.537
+<v Sasindu Sandakalum>Uh, right, show any progress?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/223-0
+00:20:01.297 --> 00:20:04.417
+<v Kasun Wimaladarma>I think he has not put that thing in.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/222-0
+00:20:03.057 --> 00:20:03.177
+<v Hassan Muhammad>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/224-0
+00:20:05.697 --> 00:20:10.010
+<v Kasun Wimaladarma>Designer,
+we need to get some design out and then</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/224-1
+00:20:10.010 --> 00:20:16.737
+<v Kasun Wimaladarma>go with that first creating the design
+and then go go for the implementation.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/225-0
+00:20:18.337 --> 00:20:20.577
+<v Kasun Wimaladarma>I will check the status with him.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/226-0
+00:20:18.497 --> 00:20:18.537
+<v Sasindu Sandakalum>Uhh...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/229-0
+00:20:21.857 --> 00:20:28.264
+<v Sasindu Sandakalum>Right, but my opinion is Kasun,
+this firing part need to be done because</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/229-1
+00:20:28.264 --> 00:20:32.214
+<v Sasindu Sandakalum>anytime if we want to show it to the
+client,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/229-2
+00:20:32.214 --> 00:20:37.743
+<v Sasindu Sandakalum>our functionality should be the first
+thing, right? It should,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/228-0
+00:20:37.297 --> 00:20:38.497
+<v Kasun Wimaladarma>Near sis.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/229-3
+00:20:37.743 --> 00:20:39.937
+<v Sasindu Sandakalum>it need to be work and...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/230-0
+00:20:40.177 --> 00:20:45.135
+<v Sasindu Sandakalum>Designing things, coloring, animation,
+or anything,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/230-1
+00:20:45.135 --> 00:20:52.095
+<v Sasindu Sandakalum>positioning these things are not related
+to the functional requirements,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/230-2
+00:20:52.095 --> 00:20:54.097
+<v Sasindu Sandakalum>so we can improve it.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/231-0
+00:20:55.537 --> 00:20:58.657
+<v Kasun Wimaladarma>Yeah, yeah,
+we should be able to get something out.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/232-0
+00:21:07.697 --> 00:21:09.297
+<v Kasun Wimaladarma>Today, Prabudeva will say off.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/233-0
+00:21:11.777 --> 00:21:12.497
+<v Sasindu Sandakalum>Old.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/234-0
+00:21:14.697 --> 00:21:15.857
+<v Sasindu Sandakalum>You to back with the.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/235-0
+00:21:17.617 --> 00:21:19.937
+<v Kasun Wimaladarma>Oh yeah, it's raining heavily here.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/236-0
+00:21:22.417 --> 00:21:24.881
+<v Barath R. Bangalore>Yeah,
+he said he is having trouble with the</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/236-1
+00:21:24.881 --> 00:21:27.457
+<v Barath R. Bangalore>internet and everything,
+power with the rain.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/237-0
+00:21:28.897 --> 00:21:29.617
+<v Kasun Wimaladarma>Okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/241-0
+00:21:36.337 --> 00:21:39.249
+<v Barath R. Bangalore>So,
+we need to get a call set up with Ileana,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/241-1
+00:21:39.249 --> 00:21:43.806
+<v Barath R. Bangalore>and I'm waiting for Yam Dhruv to say who
+she's free tomorrow, it seems.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/241-2
+00:21:43.806 --> 00:21:46.781
+<v Barath R. Bangalore>I guess Sasindu,
+I haven't spoken much to you,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/241-3
+00:21:46.781 --> 00:21:50.073
+<v Barath R. Bangalore>and you guys, I guess Hassan,
+you understand right?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/241-4
+00:21:50.073 --> 00:21:53.617
+<v Barath R. Bangalore>What are the flow we need to have,
+the three-way match?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/240-0
+00:21:51.697 --> 00:21:51.817
+<v Hassan Muhammad>Yes.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/242-0
+00:21:56.097 --> 00:21:57.457
+<v Barath R. Bangalore>And how we have to...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/244-0
+00:21:59.137 --> 00:22:03.962
+<v Barath R. Bangalore>Take the requirements from the customer.
+We have more or less make sure we have a</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/244-1
+00:22:03.962 --> 00:22:06.257
+<v Barath R. Bangalore>journey to map it to the Delphi fields.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/245-0
+00:22:15.617 --> 00:22:15.937
+<v Hassan Muhammad>Yeah.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/246-0
+00:22:23.377 --> 00:22:26.737
+<v Sasindu Sandakalum>OK, Hassan, then create that.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/247-0
+00:22:27.897 --> 00:22:34.544
+<v Sasindu Sandakalum>DB tables use the Django model method
+with the migrations and create it.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/247-1
+00:22:34.544 --> 00:22:37.457
+<v Sasindu Sandakalum>Don't create tables using ROSQL.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/248-0
+00:22:44.657 --> 00:22:45.777
+<v Hassan Muhammad>Okay, okay, I'll do that.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/249-0
+00:22:58.177 --> 00:22:58.977
+<v Hassan Muhammad>Anything else?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/250-0
+00:23:02.177 --> 00:23:03.057
+<v Sasindu Sandakalum>From my side.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/251-0
+00:23:04.417 --> 00:23:05.137
+<v Barath R. Bangalore>Nothing for me.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/252-0
+00:23:04.497 --> 00:23:05.697
+<v Kasun Wimaladarma>Yeah, that's it, Miss.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/253-0
+00:23:06.657 --> 00:23:10.198
+<v Barath R. Bangalore>Okay, thank you everyone. Kasun,
+you're taking care of the chargeback,</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/253-1
+00:23:10.198 --> 00:23:10.497
+<v Barath R. Bangalore>right?</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/254-0
+00:23:11.297 --> 00:23:14.817
+<v Kasun Wimaladarma>Yes, yes, it's running.
+It is giving some errors, not like...</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/256-0
+00:23:16.097 --> 00:23:18.304
+<v Kasun Wimaladarma>Last week,
+I think some pop-up is coming or</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/255-0
+00:23:16.257 --> 00:23:16.737
+<v Barath R. Bangalore>Mhm.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/256-1
+00:23:18.304 --> 00:23:19.457
+<v Kasun Wimaladarma>something is happening.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/257-0
+00:23:20.017 --> 00:23:20.617
+<v Barath R. Bangalore>Okay.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/258-0
+00:23:21.577 --> 00:23:22.257
+<v Kasun Wimaladarma>Check with Lahiru.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/259-0
+00:23:23.217 --> 00:23:25.017
+<v Barath R. Bangalore>Thank you, thank you. Bye.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/260-0
+00:23:24.897 --> 00:23:25.377
+<v Sasindu Sandakalum>One.</v>
+
+8e4cb15a-ef66-47d1-9ad7-a1e1330d9ec0/263-0
+00:23:26.497 --> 00:23:27.617
+<v Kasun Wimaladarma>Okay, thank you. Bye.</v>

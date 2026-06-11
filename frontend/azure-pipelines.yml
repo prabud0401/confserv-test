@@ -1,0 +1,154 @@
+trigger:
+  branches:
+    include:
+      - main
+      - dev
+      #- feature/*
+
+# -------------------------
+# Pipeline Variables
+# -------------------------
+variables:
+  # Docker Registry Service Connection (for Docker build/push)
+  azureServiceConnection: 'BO-Registry-SC'
+  # Azure Resource Manager Service Connection (for Azure CLI cleanup)
+  azureRMServiceConnection: 'acr-sc-1'
+  # ACR Configuration
+  acrName: 'blueoceanregistry'
+  repositoryName: '$(Build.Repository.Name)'
+  sonarHostUrl: 'http://20.121.112.97:9000'
+  sonarProjectKey: '$(Build.Repository.Name)'
+  sonarToken: '$(SONAR_TOKEN)'
+
+pool:
+  vmImage: ubuntu-latest
+
+# -------------------------
+# Job 1 - Build React App
+# -------------------------
+jobs:
+- job: BuildReact
+  displayName: 'Build React Application'
+  steps:
+    - checkout: self
+      fetchDepth: 0
+
+    - task: NodeTool@0
+      inputs:
+        versionSpec: '22.x'
+      displayName: 'Install Node.js 22'
+
+    - script: |
+        echo "Cleaning node_modules and lock files..."
+        rm -rf node_modules package-lock.json
+
+        echo "Installing dependencies..."
+        npm install --legacy-peer-deps
+
+        if [ "$(Build.SourceBranchName)" = "main" ]; then
+          echo "Building React app (production)..."
+          npm run build
+        else
+          echo "Building React app (staging)..."
+          npx vite build --mode staging
+        fi
+      displayName: 'Build React App'
+
+# -------------------------
+# Job 2 - SonarQube Scan (only for dev branch) - COMMENTED OUT
+# -------------------------
+# - job: SonarQubeScan
+#   displayName: 'SonarQube Code Analysis'
+#   dependsOn: BuildReact
+#   condition: eq(variables['Build.SourceBranchName'], 'dev')
+#   pool:
+#     vmImage: ubuntu-latest
+#   steps:
+#     - checkout: self
+
+#     - script: |
+#         echo "Installing SonarScanner CLI..."
+#         npm install -g sonar-scanner
+#       displayName: 'Install SonarScanner'
+
+#     - script: |
+#         echo "Running SonarQube analysis..."
+#         sonar-scanner \
+#           -Dsonar.projectKey=$(sonarProjectKey) \
+#           -Dsonar.sources=. \
+#           -Dsonar.host.url=$(sonarHostUrl) \
+#           -Dsonar.login=$(sonarToken)
+#       displayName: 'Run SonarQube Analysis'
+
+#     - script: |
+#         echo "Waiting for SonarQube analysis to complete and checking Quality Gate..."
+#         sleep 10
+
+#         # Poll CE task status until it's completed
+#         CE_TASK_URL=$(curl -s -u $(sonarToken): $(sonarHostUrl)/api/ce/task?projectKey=$(sonarProjectKey) | jq -r '.task.url')
+
+#         if [ -z "$CE_TASK_URL" ] || [ "$CE_TASK_URL" = "null" ]; then
+#           echo "##[error]Could not get CE task URL"
+#           exit 1
+#         fi
+
+#         STATUS=""
+#         while [ "$STATUS" != "SUCCESS" ] && [ "$STATUS" != "FAILED" ] && [ "$STATUS" != "CANCELED" ]; do
+#           STATUS=$(curl -s -u $(sonarToken): $CE_TASK_URL | jq -r '.task.status')
+#           echo "Current analysis status: $STATUS"
+#           sleep 5
+#         done
+
+#         # Check the Quality Gate status
+#         QG_STATUS=$(curl -s -u $(sonarToken): $(sonarHostUrl)/api/qualitygates/project_status?projectKey=$(sonarProjectKey) | jq -r '.projectStatus.status')
+#         echo "Quality Gate Status: $QG_STATUS"
+
+#         if [ "$QG_STATUS" != "OK" ]; then
+#           echo "##[error]Quality Gate failed. Failing the pipeline."
+#           exit 1
+#         fi
+#       displayName: 'Check SonarQube Quality Gate'
+
+# -------------------------
+# Job 3 - Build & Push Docker Image (only for main/dev)
+# -------------------------
+- job: DockerBuildPush
+  displayName: 'Build and Push Docker Image'
+  dependsOn: BuildReact
+  condition: or(eq(variables['Build.SourceBranchName'], 'main'), eq(variables['Build.SourceBranchName'], 'dev'))
+  pool:
+    vmImage: ubuntu-latest
+  steps:
+    - checkout: self
+      fetchDepth: 0
+
+    - script: |
+        if [ "$(Build.SourceBranchName)" = "main" ]; then
+          TAG_NAME="prod"
+          VITE_MODE="production"
+        else
+          TAG_NAME="dev"
+          VITE_MODE="staging"
+        fi
+        echo "##vso[task.setvariable variable=imageTag]$TAG_NAME"
+        echo "##vso[task.setvariable variable=viteMode]$VITE_MODE"
+        echo "Using tag: $TAG_NAME, Vite mode: $VITE_MODE"
+      displayName: 'Set Image Tag and Build Mode'
+
+    - task: Docker@2
+      inputs:
+        containerRegistry: '$(azureServiceConnection)'
+        repository: '$(repositoryName)'
+        command: 'build'
+        Dockerfile: '**/Dockerfile'
+        arguments: '--build-arg VITE_MODE=$(viteMode)'
+        tags: |
+          $(imageTag)
+
+    - task: Docker@2
+      inputs:
+        containerRegistry: '$(azureServiceConnection)'
+        repository: '$(repositoryName)'
+        command: 'push'
+        tags: |
+          $(imageTag)

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "salesforce_id": "a0F1Q00000n9Ey0UAE",
+    "mirror_property_id": 40,
+    "document_template_salesforce_id": "a0G1Q000010JmwLUAS",
+    "section_name": "Additional",
+    "is_guestroom_section": false,
+    "is_packages_section": false,
+    "synced_at": "2026-05-16T13:47:51.167089"
+  },
+  {
+    "id": 7,
+    "salesforce_id": "a0F1Q00000n9Ey3UAE",
+    "mirror_property_id": 40,
+    "document_template_salesforce_id": "a0G1Q000010JmwMUAS",
+    "section_name": "Additional Items",
+    "is_guestroom_section": false,
+    "is_packages_section": false,
+    "synced_at": "2026-05-16T13:47:54.983047"
+  },
+  {
+    "id": 2,
+    "salesforce_id": "a0F1Q00000n9ExyUAE",
+    "mirror_property_id": 40,
+    "document_template_salesforce_id": "a0G1Q000010JmwLUAS",
+    "section_name": "AudioVisual",
+    "is_guestroom_section": false,
+    "is_packages_section": false,
+    "synced_at": "2026-05-16T13:47:51.839946"
+  },
+  {
+    "id": 3,
+    "salesforce_id": "a0F1Q00000n9ExwUAE",
+    "mirror_property_id": 40,
+    "document_template_salesforce_id": "a0G1Q000010JmwLUAS",
+    "section_name": "Beverage",
+    "is_guestroom_section": false,
+    "is_packages_section": false,
+    "synced_at": "2026-05-16T13:47:52.480264"
+  },
+  {
+    "id": 8,
+    "salesforce_id": "a0F1Q00000n9Ey2UAE",
+    "mirror_property_id": 40,
+    "document_template_salesforce_id": "a0G1Q000010JmwMUAS",
+    "section_name": "Beverage",
+    "is_guestroom_section": false,
+    "is_packages_section": false,
+    "synced_at": "2026-05-16T13:47:55.591465"
+  },
+  {
+    "id": 4,
+    "salesforce_id": "a0F1Q00000n9ExzUAE",
+    "mirror_property_id": 40,
+    "document_template_salesforce_id": "a0G1Q000010JmwLUAS",
+    "section_name": "Billing",
+    "is_guestroom_section": false,
+    "is_packages_section": false,
+    "synced_at": "2026-05-16T13:47:53.096259"
+  },
+  {
+    "id": 11,
+    "salesforce_id": "a0F1Q00000n9Ey7UAE",
+    "mirror_property_id": 40,
+    "document_template_salesforce_id": "a0G1Q000010JmwNUAS",
+    "section_name": "Events",
+    "is_guestroom_section": false,
+    "is_packages_section": true,
+    "synced_at": "2026-05-16T13:47:57.509225"
+  },
+  {
+    "id": 5,
+    "salesforce_id": "a0F1Q00000n9ExvUAE",
+    "mirror_property_id": 40,
+    "document_template_salesforce_id": "a0G1Q000010JmwLUAS",
+    "section_name": "Food",
+    "is_guestroom_section": false,
+    "is_packages_section": false,
+    "synced_at": "2026-05-16T13:47:53.714769"
+  },
+  {
+    "id": 9,
+    "salesforce_id": "a0F1Q00000n9Ey1UAE",
+    "mirror_property_id": 40,
+    "document_template_salesforce_id": "a0G1Q000010JmwMUAS",
+    "section_name": "Food",
+    "is_guestroom_section": false,
+    "is_packages_section": false,
+    "synced_at": "2026-05-16T13:47:56.217871"
+  },
+  {
+    "id": 10,
+    "salesforce_id": "a0F1Q00000n9Ey5UAE",
+    "mirror_property_id": 40,
+    "document_template_salesforce_id": "a0G1Q000010JmwMUAS",
+    "section_name": "Function Room Rental",
+    "is_guestroom_section": false,
+    "is_packages_section": false,
+    "synced_at": "2026-05-16T13:47:56.882425"
+  },
+  {
+    "id": 12,
+    "salesforce_id": "a0F1Q00000n9Ey6UAE",
+    "mirror_property_id": 40,
+    "document_template_salesforce_id": "a0G1Q000010JmwNUAS",
+    "section_name": "Guestrooms",
+    "is_guestroom_section": true,
+    "is_packages_section": false,
+    "synced_at": "2026-05-16T13:47:58.134698"
+  },
+  {
+    "id": 6,
+    "salesforce_id": "a0F1Q00000n9ExxUAE",
+    "mirror_property_id": 40,
+    "document_template_salesforce_id": "a0G1Q000010JmwLUAS",
+    "section_name": "Setup",
+    "is_guestroom_section": false,
+    "is_packages_section": false,
+    "synced_at": "2026-05-16T13:47:54.358210"
+  }
+]

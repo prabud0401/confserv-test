@@ -1,0 +1,742 @@
+// ConfServ — dbdiagram.io schema
+// Paste at https://dbdiagram.io/d to visualise.
+// Schema: [confserv] on Azure SQL — Django auth + portal RBAC + Delphi booking mirror.
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// DJANGO CORE
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Table django_content_type {
+  id int [pk, increment]
+  app_label nvarchar(100) [not null]
+  model nvarchar(100) [not null]
+
+  indexes {
+    (app_label, model) [unique]
+  }
+}
+
+Table auth_group {
+  id int [pk, increment]
+  name nvarchar(150) [not null, unique]
+}
+
+Table auth_permission {
+  id int [pk, increment]
+  name nvarchar(255) [not null]
+  content_type_id int [not null, ref: > django_content_type.id]
+  codename nvarchar(100) [not null]
+
+  indexes {
+    (content_type_id, codename) [unique]
+  }
+}
+
+Table auth_group_permissions {
+  id int [pk, increment]
+  group_id int [not null, ref: > auth_group.id]
+  permission_id int [not null, ref: > auth_permission.id]
+
+  indexes {
+    (group_id, permission_id) [unique]
+  }
+}
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// USERS & AUTH
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Table temporary_user {
+  id bigint [pk, increment]
+  email nvarchar(254) [not null, unique]
+  password nvarchar(128) [not null]
+  created_at datetimeoffset [not null, default: `SYSUTCDATETIME()`]
+}
+
+Table users {
+  id bigint [pk, increment]
+  password nvarchar(128) [not null]
+  last_login datetimeoffset
+  is_superuser bit [not null, default: 0]
+  guid char(32) [not null]
+  email nvarchar(150) [not null, unique]
+  first_name nvarchar(100)
+  last_name nvarchar(100)
+  created_at datetimeoffset [not null, default: `SYSUTCDATETIME()`]
+  updated_at datetimeoffset [not null, default: `SYSUTCDATETIME()`]
+  is_deleted bit [not null, default: 0]
+}
+
+Table users_groups {
+  id bigint [pk, increment]
+  users_id bigint [not null, ref: > users.id]
+  group_id int [not null, ref: > auth_group.id]
+
+  indexes {
+    (users_id, group_id) [unique]
+  }
+}
+
+Table users_user_permissions {
+  id bigint [pk, increment]
+  users_id bigint [not null, ref: > users.id]
+  permission_id int [not null, ref: > auth_permission.id]
+
+  indexes {
+    (users_id, permission_id) [unique]
+  }
+}
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// REGION & PROPERTY (shared by portal + booking mirror)
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Table cs_region {
+  region_id int [pk, increment]
+  region_code nvarchar(50) [not null]
+  region_name nvarchar(100) [not null]
+  region_description nvarchar(500)
+  leadership_label nvarchar(255)
+  sort_order int [not null, default: 0]
+  is_active bit [not null, default: 1]
+  created_at datetime2
+  updated_at datetime2
+}
+
+Table confserv_property {
+  id bigint [pk, increment]
+  salesforce_id nvarchar(18) [unique, note: 'Null for portal-only seeded rows']
+  region_id int [ref: > cs_region.region_id]
+  property_name nvarchar(500) [not null]
+  property_address varchar(500)
+  property_contact nvarchar(255)
+  property_timezone nvarchar(50) [default: 'America/New_York']
+  is_active bit [not null, default: 1]
+  doc_merge_8 nvarchar(max)
+  doc_merge_10 nvarchar(max)
+  address_line_1 nvarchar(500)
+  address_line_2 nvarchar(500)
+  city nvarchar(200)
+  postal_code nvarchar(50)
+  country nvarchar(200)
+  phone nvarchar(120)
+  abbreviation nvarchar(100)
+  property_code nvarchar(120)
+  brand_name nvarchar(500)
+  region nvarchar(200) [note: 'SF display label; region_id = internal catalogue FK']
+  default_currency nvarchar(20)
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  updated_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+}
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// PORTAL RBAC
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Table cs_portal_permission {
+  permission_id int [pk, increment]
+  key nvarchar(50) [not null, unique, note: 'workspace.* = hub; cs.* / manage.* / client.* = pages']
+  label nvarchar(100) [not null]
+  description nvarchar(255)
+  category nvarchar(50) [default: 'General', note: 'Workspaces | Conference Services | Management']
+  sort_order int [not null, default: 0]
+}
+
+Table cs_portal_role {
+  portal_role_id int [pk, increment]
+  name nvarchar(50) [not null, unique]
+  description nvarchar(255)
+  landing_permission_key nvarchar(50) [note: 'Permission key for post-login landing route (e.g. cs.bookings)']
+  url_prefix nvarchar(30) [not null, unique, note: 'URL slug for role-based routing (e.g. cs, admin, super-user)']
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  is_system bit [not null, default: 0]
+}
+
+Table cs_portal_role_permission {
+  id int [pk, increment]
+  portal_role_id int [not null, ref: > cs_portal_role.portal_role_id]
+  permission_id int [not null, ref: > cs_portal_permission.permission_id]
+
+  indexes {
+    (portal_role_id, permission_id) [unique]
+  }
+}
+
+Table cs_portal_user_access {
+  portal_user_access_id int [pk, increment]
+  email nvarchar(255) [not null, unique]
+  portal_role_id int [not null, ref: > cs_portal_role.portal_role_id]
+  portfolio_wide bit [not null, default: 0]
+  is_active bit [not null, default: 1]
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  updated_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  receive_emails bit [not null, default: 1]
+}
+
+Table cs_portal_user_access_property {
+  id int [pk, increment]
+  portal_user_access_id int [not null, ref: > cs_portal_user_access.portal_user_access_id]
+  property_id bigint [not null, ref: > confserv_property.id]
+
+  indexes {
+    (portal_user_access_id, property_id) [unique]
+  }
+}
+
+Table confserv_external_user {
+  external_user_id int [pk, increment, note: 'Delphi/SF owner synced on pull; pending until approved']
+  email nvarchar(255) [note: 'Unique when not null']
+  display_name nvarchar(300)
+  first_name nvarchar(100)
+  last_name nvarchar(100)
+  salesforce_user_id nvarchar(18)
+  approval_status nvarchar(20) [not null, default: 'pending', note: 'pending | approved | rejected']
+  portal_user_access_id int [ref: > cs_portal_user_access.portal_user_access_id]
+  source nvarchar(20) [not null, default: 'delphi_pull', note: 'delphi_pull | manual']
+  user_kind nvarchar(20) [not null, default: 'staff_owner', note: 'staff_owner | client_contact']
+  last_seen_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  updated_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  indexes {
+    approval_status [name: 'IX_ceu_approval']
+  }
+}
+
+Table confserv_notification_type {
+  notification_type_id int [pk, increment]
+  type_key nvarchar(40) [not null, unique]
+  label nvarchar(80) [not null]
+  description nvarchar(300)
+  title_template nvarchar(200) [not null]
+  message_template nvarchar(1000)
+  default_severity nvarchar(10) [not null, default: 'warning', note: 'info | warning | error']
+  is_enabled bit [not null, default: 1]
+  sort_order int [not null, default: 0]
+  channel nvarchar(10) [not null, default: 'in_app', note: 'in_app | email | both']
+  subject_template nvarchar(500)
+  body_html_template nvarchar(max)
+  body_text_template nvarchar(max)
+  reply_to nvarchar(320)
+  requires_session_link bit [not null, default: 0]
+  requires_otp bit [not null, default: 0]
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  updated_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+}
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// RLM DELPHI FIELD CATALOGUE (dbo schema, Django-managed)
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Table rlm_delphi_field_mapping {
+  id bigint [pk, increment]
+  endpoint_name nvarchar(200) [not null]
+  attribute_api_name nvarchar(200) [not null]
+  compound_key nvarchar(400) [not null, unique]
+  label nvarchar(300) [not null]
+  salesforce_type nvarchar(50) [not null, default: '']
+  description_for_ai_mapping nvarchar(max) [not null, default: '']
+  extractable_from_client_documents bit [not null, default: 1]
+  is_active bit [not null, default: 1]
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  updated_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  Note: 'Schema: dbo (Django migrate). Seed via manage.py import_rlm_fields_from_xlsx.'
+}
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// DELPHI / SALESFORCE BOOKING MIRROR
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Table booking_mirror_booking {
+  id bigint [pk, increment, note: 'SF: nihrm__Booking__c']
+  salesforce_id nvarchar(18) [not null, unique]
+  booking_name nvarchar(500) [not null]
+  mirror_property_id bigint [not null, ref: > confserv_property.id]
+  nisc_master_acct nvarchar(200)
+  nisc_billing_method nvarchar(200)
+  is_tax_exempt bit
+  revenue_type nvarchar(200)
+  account_salesforce_id nvarchar(18)
+  arrival_date date
+  departure_date date
+  booking_description nvarchar(max)
+  custom_booking_status_name nvarchar(200)
+  status_reason_name nvarchar(200)
+  forecast_roomnights_total decimal(18,2)
+  forecast_revenue_total decimal(19,4)
+  guaranteed_max_attendance int
+  account_name nvarchar(500)
+  booking_contact_name nvarchar(300)
+  booking_contact_street nvarchar(500)
+  booking_contact_city nvarchar(200)
+  booking_contact_state nvarchar(200)
+  booking_contact_postal_code nvarchar(50)
+  booking_contact_country nvarchar(200)
+  booking_contact_phone nvarchar(120)
+  booking_contact_email nvarchar(254)
+  onsite_contact_name nvarchar(300)
+  onsite_contact_mobile nvarchar(120)
+  owning_user_name nvarchar(300)
+  owning_user_email nvarchar(255)
+  owning_external_user_id int [ref: > confserv_external_user.external_user_id]
+  service_manager_name nvarchar(300)
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  updated_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+}
+
+Table confserv_booking_job {
+  id bigint [pk, increment, note: 'ConfServ processing row 1:1 with mirrored booking']
+  mirror_booking_id bigint [not null, unique, ref: > booking_mirror_booking.id]
+  status nvarchar(20) [not null, default: `PENDING`]
+  session_link nvarchar(500)
+  assigned_external_user_id int [ref: > confserv_external_user.external_user_id]
+  otp_code nvarchar(10) [note: 'Set on initiate when requires_otp is enabled']
+  otp_expires_at datetime2
+  otp_attempts int [not null, default: 0]
+  otp_verified bit [not null, default: 0]
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  updated_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  Note: 'Statuses: PENDING, INITIATED, REVISED, CONFIRMED, ENGAGED, URGENT, FAILED. Seeded on Delphi pull.'
+
+  indexes {
+    status [name: 'IX_cbj_status']
+    assigned_external_user_id [name: 'IX_cbj_assigned_ext_user']
+  }
+}
+
+Table confserv_notification {
+  notification_id bigint [pk, increment]
+  property_id bigint [ref: > confserv_property.id]
+  mirror_booking_id bigint [ref: > booking_mirror_booking.id]
+  external_user_id int [ref: > confserv_external_user.external_user_id]
+  notification_type nvarchar(40) [not null]
+  severity nvarchar(10) [not null, default: 'warning', note: 'info | warning | error']
+  title nvarchar(200) [not null]
+  message nvarchar(1000)
+  status nvarchar(20) [not null, default: 'open', note: 'open | resolved | dismissed']
+  resolved_at datetime2
+  resolved_by_email nvarchar(255)
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  updated_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  indexes {
+    (property_id, status) [name: 'IX_cn_property_status']
+    created_at [name: 'IX_cn_created']
+  }
+}
+
+Table confserv_booking_email {
+  id bigint [pk, increment, note: 'Email thread row tied to confserv_booking_job (Logic App / future inbound)']
+  job_id bigint [not null, ref: > confserv_booking_job.id, note: 'FK ON DELETE CASCADE']
+  direction nvarchar(10) [not null, note: 'OUTBOUND | INBOUND']
+  sender_email nvarchar(320) [not null]
+  sender_name nvarchar(255)
+  recipient_to nvarchar(max) [not null, note: 'Semicolon-separated To']
+  recipient_cc nvarchar(max)
+  recipient_bcc nvarchar(max)
+  subject nvarchar(500) [not null]
+  body_html nvarchar(max) [not null]
+  body_text nvarchar(max)
+  status nvarchar(20) [not null, default: `SENT`, note: 'SENT | DELIVERED | FAILED | DRAFT']
+  message_id nvarchar(500)
+  in_reply_to bigint [ref: > confserv_booking_email.id]
+  attachments_json nvarchar(max)
+  error_detail nvarchar(max)
+  sent_at datetime2
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  indexes {
+    (job_id, created_at) [name: 'IX_cbe_job_id']
+  }
+}
+
+Table booking_mirror_booking_event {
+  id bigint [pk, increment, note: 'SF: nihrm__BookingEvent__c']
+  salesforce_id nvarchar(18) [not null, unique]
+  mirror_booking_id bigint [not null, ref: > booking_mirror_booking.id]
+  mirror_property_id bigint [not null, ref: > confserv_property.id]
+  event_name nvarchar(500) [not null]
+  start_date date [not null]
+  start_day_of_week nvarchar(32)
+  start_time_12_hour nvarchar(32)
+  end_time_12_hour nvarchar(64)
+  end_date date
+  event_status nvarchar(120)
+  event_status_code nvarchar(120)
+  custom_event_status_name nvarchar(200)
+  custom_event_status nvarchar(120)
+  function_room_name nvarchar(500)
+  function_room_salesforce_id nvarchar(18)
+  function_room_setup_name nvarchar(200)
+  function_room_setup_salesforce_id nvarchar(18)
+  event_set nvarchar(200)
+  function_room_rental decimal(18,2)
+  event_classification_name nvarchar(300)
+  event_description nvarchar(max)
+  expected_attendance int
+  guaranteed_attendance int
+  forecast_max_attendance int
+  booked_quantity decimal(18,4)
+  beo_document_salesforce_id nvarchar(18) [note: 'FK to BEO doc via SF ID']
+  beo_number decimal(18,2)
+  beo_number_text nvarchar(20)
+  is_beo_revised bit
+  last_beo_revised_date nvarchar(64)
+  synced_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  indexes {
+    (start_date, mirror_property_id) [name: 'IX_bm_event_start_property']
+  }
+}
+
+Table booking_mirror_event_item {
+  id bigint [pk, increment, note: 'SF: nihrm__EventItem__c']
+  salesforce_id nvarchar(18) [not null, unique]
+  mirror_event_id bigint [not null, ref: > booking_mirror_booking_event.id]
+  mirror_booking_id bigint [not null, ref: > booking_mirror_booking.id]
+  item_name nvarchar(500) [not null]
+  beo_section nvarchar(100)
+  beo_section_sort_order decimal(10,2)
+  rich_description nvarchar(max)
+  description nvarchar(max)
+  item_type nvarchar(255)
+  actual_quantity decimal(18,4)
+  actual_quantity_breakdown nvarchar(500)
+  booked_quantity decimal(18,4)
+  serving_unit nvarchar(200)
+  unit_price decimal(18,4)
+  sold_by_unit nvarchar(200)
+  revenue_classification nvarchar(200)
+  service_start_time nvarchar(32)
+  service_end_time nvarchar(32)
+  hide_quantity_on_beo bit
+  hide_price_on_beo bit
+  do_not_print_on_beo bit
+  sort_order decimal(10,2)
+  booked_ext_price decimal(18,4)
+  actual_ext_price decimal(18,4)
+  admin_charge decimal(18,4)
+  gratuity decimal(18,4)
+  sales_discount decimal(18,4)
+  display_on_beo bit
+  item_reference_salesforce_id nvarchar(18) [note: 'FK to property_item.salesforce_id via nihrm__ItemReference__c']
+  beo_section_salesforce_id nvarchar(18) [note: 'FK to document_section.salesforce_id via nihrm__BeoSection__c']
+  synced_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  source nvarchar(10) [note: 'delphi | ai | manual | review']
+  extraction_result_id bigint [ref: > confserv_extraction_result.id]
+  accepted_at datetime2
+  accepted_by nvarchar(10)
+  accepted_by_name nvarchar(200)
+
+  indexes {
+    mirror_event_id [name: 'IX_bm_event_item_event']
+    mirror_booking_id [name: 'IX_bm_event_item_booking']
+    item_reference_salesforce_id [name: 'IX_bm_event_item_item_ref']
+    beo_section_salesforce_id [name: 'IX_bm_event_item_beo_section']
+  }
+}
+
+Ref: booking_mirror_event_item.item_reference_salesforce_id > booking_mirror_property_item.salesforce_id
+Ref: booking_mirror_event_item.beo_section_salesforce_id > booking_mirror_document_section.salesforce_id
+
+Table confserv_event_item_changelog {
+  id bigint [pk, increment, note: 'Field-level audit trail for event line items']
+  event_item_id bigint [not null, ref: > booking_mirror_event_item.id]
+  mirror_booking_id bigint [not null, ref: > booking_mirror_booking.id]
+  field_name nvarchar(100) [not null]
+  old_value nvarchar(max)
+  new_value nvarchar(max)
+  changed_by nvarchar(10) [not null, note: 'delphi | ai | manual | user id prefix']
+  changed_by_name nvarchar(200)
+  changed_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  indexes {
+    event_item_id [name: 'IX_eicl_item']
+    mirror_booking_id [name: 'IX_eicl_booking']
+  }
+}
+
+Table booking_mirror_beo_document {
+  id bigint [pk, increment, note: 'SF: nihrm__BookingDocument__c']
+  salesforce_id nvarchar(18) [not null, unique]
+  mirror_booking_id bigint [not null, ref: > booking_mirror_booking.id]
+  document_name nvarchar(80)
+  document_number decimal(18,2)
+  beo_name nvarchar(80)
+  beo_status nvarchar(255)
+  beo_status_custom nvarchar(1300)
+  document_status nvarchar(255)
+  document_type nvarchar(255) [note: 'BEO | Banquet Check | Advanced Booking']
+  event_date date
+  is_revised bit
+  is_done bit
+  last_revised_date nvarchar(64)
+  last_sent_date nvarchar(64)
+  comments_setup nvarchar(max)
+  comments_food nvarchar(max)
+  comments_beverage nvarchar(max)
+  comments_audio_visual nvarchar(max)
+  advanced_booking nvarchar(max)
+  share_on_portal bit
+  distributed_internally bit
+  synced_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  indexes {
+    mirror_booking_id [name: 'IX_bm_beodoc_booking']
+    event_date [name: 'IX_bm_beodoc_event_date']
+  }
+}
+
+Table booking_mirror_document_template {
+  id bigint [pk, increment, note: 'SF: nihrm__DocumentTemplate__c + Files → ADLS']
+  salesforce_id nvarchar(18) [not null, unique]
+  mirror_property_id bigint [not null, ref: > confserv_property.id]
+  template_name nvarchar(500)
+  template_type nvarchar(255) [note: 'BEO | Banquet Check | … (optional SF field via env)']
+  is_active bit
+  file_extension nvarchar(20)
+  content_version_salesforce_id nvarchar(18)
+  adls_file_path nvarchar(1024)
+  file_size_bytes bigint
+  salesforce_modified_at datetime2 [note: 'SF LastModifiedDate / override']
+  synced_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  indexes {
+    mirror_property_id [name: 'IX_bm_doctmpl_property']
+  }
+
+  Note: 'Word templates pulled from Salesforce ContentVersion.VersionData → ADLS.'
+}
+
+Table booking_mirror_property_item {
+  id bigint [pk, increment, note: 'SF: nihrm__Item__c catalog per Location']
+  salesforce_id nvarchar(18) [not null, unique]
+  mirror_property_id bigint [not null, ref: > confserv_property.id]
+  item_name nvarchar(500)
+  beo_section nvarchar(255) [note: 'nihrm__BeoSection__r.Name']
+  item_type nvarchar(255)
+  item_category_name nvarchar(255)
+  description nvarchar(max)
+  rich_description nvarchar(max)
+  unit_price decimal(18, 4)
+  serving_unit nvarchar(255)
+  sold_by_unit nvarchar(255)
+  admin_charge decimal(10, 4)
+  gratuity decimal(10, 4)
+  is_active bit
+  is_inclusive bit
+  hide_price_on_beo bit
+  hide_quantity_on_beo bit
+  do_not_print_on_beo bit
+  sort_order nvarchar(255) [note: 'SF nihrm__QuantityCalculation__c']
+  revenue_classification nvarchar(255)
+  synced_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  indexes {
+    mirror_property_id [name: 'IX_bm_propitem_property']
+  }
+}
+
+Table booking_mirror_document_section {
+  id bigint [pk, increment, note: 'SF: nihrm__DocumentSection__c']
+  salesforce_id nvarchar(18) [not null, unique]
+  mirror_property_id bigint [not null, ref: > confserv_property.id]
+  document_template_salesforce_id nvarchar(18) [note: 'FK to document_template.salesforce_id']
+  section_name nvarchar(500)
+  is_guestroom_section bit
+  is_packages_section bit
+  synced_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  indexes {
+    mirror_property_id [name: 'IX_bm_docsec_property']
+    document_template_salesforce_id [name: 'IX_bm_docsec_template']
+  }
+}
+
+Ref: booking_mirror_document_section.document_template_salesforce_id > booking_mirror_document_template.salesforce_id
+
+Table booking_mirror_section_rev_class {
+  id bigint [pk, increment, note: 'SF: nihrm__DocumentSectionRevClass__c']
+  salesforce_id nvarchar(18) [not null, unique]
+  mirror_property_id bigint [not null, ref: > confserv_property.id]
+  document_section_salesforce_id nvarchar(18) [note: 'FK to document_section.salesforce_id']
+  section_name nvarchar(500) [note: 'Denormalized section name']
+  revenue_classification_name nvarchar(255) [note: 'Revenue classification mapped to section']
+  synced_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  indexes {
+    mirror_property_id [name: 'IX_bm_secrc_property']
+    document_section_salesforce_id [name: 'IX_bm_secrc_section']
+  }
+}
+
+Ref: booking_mirror_section_rev_class.document_section_salesforce_id > booking_mirror_document_section.salesforce_id
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// TABLE VIEW PREFERENCES (CS portal column catalog + per-user layout)
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Table confserv_table_view {
+  id int [pk, increment]
+  view_key nvarchar(80) [not null, unique, note: 'e.g. admin.bookings, admin.event_detail.items']
+  label nvarchar(120) [not null]
+  description nvarchar(500)
+  portal_scope nvarchar(20) [not null, note: 'admin | internal']
+  source_table nvarchar(120) [note: 'Logical source table name']
+  catalog_version int [not null, default: 1]
+  is_active bit [not null, default: 1]
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  updated_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+}
+
+Table confserv_table_view_column {
+  id int [pk, increment]
+  view_id int [not null, ref: > confserv_table_view.id]
+  column_key nvarchar(80) [not null]
+  label nvarchar(120) [not null]
+  default_visible bit [not null, default: 1]
+  default_order int [not null, default: 0]
+  is_sortable bit [not null, default: 1]
+  is_locked bit [not null, default: 0]
+  is_virtual bit [not null, default: 0]
+  format_hint nvarchar(20) [note: 'date | datetime | currency | badge']
+
+  indexes {
+    (view_id, column_key) [unique]
+  }
+}
+
+Table confserv_user_table_preference {
+  id bigint [pk, increment]
+  user_id bigint [not null, ref: > users.id]
+  view_id int [not null, ref: > confserv_table_view.id]
+  preference_json nvarchar(max) [not null, note: 'JSON: column order + visibility']
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  updated_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  indexes {
+    (user_id, view_id) [unique]
+  }
+
+  Note: 'Per-user overrides for table/section column layout. Seed catalogs via apply_confserv_table_view_ddl.'
+}
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// TABLE GROUPS (visual grouping in dbdiagram.io)
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TableGroup django_core {
+  django_content_type
+  auth_group
+  auth_permission
+  auth_group_permissions
+}
+
+TableGroup users_auth {
+  temporary_user
+  users
+  users_groups
+  users_user_permissions
+}
+
+TableGroup portal_rbac {
+  cs_portal_permission
+  cs_portal_role
+  cs_portal_role_permission
+  cs_portal_user_access
+  cs_portal_user_access_property
+}
+
+TableGroup property_region {
+  cs_region
+  confserv_property
+}
+
+TableGroup delphi_booking_mirror {
+  booking_mirror_booking
+  confserv_booking_job
+  confserv_booking_email
+  booking_mirror_booking_event
+  booking_mirror_event_item
+  confserv_event_item_changelog
+  booking_mirror_beo_document
+  booking_mirror_document_template
+  booking_mirror_document_section
+  booking_mirror_section_rev_class
+  booking_mirror_property_item
+}
+
+TableGroup table_view_preferences {
+  confserv_table_view
+  confserv_table_view_column
+  confserv_user_table_preference
+}
+
+TableGroup ai_extraction {
+  confserv_extraction_job
+  confserv_extraction_result
+}
+
+Table confserv_extraction_job {
+  id bigint [pk, increment]
+  mirror_booking_id bigint [not null, ref: > booking_mirror_booking.id]
+  mirror_event_id bigint [ref: > booking_mirror_booking_event.id]
+  mirror_property_id bigint [not null, ref: > confserv_property.id]
+  session_token nvarchar(128) [not null]
+  original_file_name nvarchar(500) [not null]
+  file_size_bytes bigint
+  adls_file_path nvarchar(1024)
+  run_id nvarchar(64)
+  status nvarchar(32) [not null, default: 'PENDING', note: 'PENDING|PARSING|EXTRACTING|MATCHING|COMPLETE|FAILED']
+  progress_pct int [not null, default: 0]
+  sections_processed int
+  catalog_items_checked int
+  result_json nvarchar(max)
+  error_detail nvarchar(max)
+  extraction_mode nvarchar(20) [not null, default: 'document', note: 'document|section']
+  events_mapped int
+  events_total int
+  event_gap_details nvarchar(max)
+  source_document_text nvarchar(max)
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+  completed_at datetime2
+
+  indexes {
+    mirror_booking_id [name: 'IX_extjob_booking']
+    session_token [name: 'IX_extjob_token']
+  }
+}
+
+Table confserv_extraction_result {
+  id bigint [pk, increment]
+  extraction_job_id bigint [not null, ref: > confserv_extraction_job.id]
+  mirror_event_id bigint [ref: > booking_mirror_booking_event.id]
+  property_item_id bigint [ref: > booking_mirror_property_item.id]
+  property_item_sf_id nvarchar(18)
+  item_name nvarchar(500) [not null]
+  beo_section nvarchar(255)
+  beo_section_sf_id nvarchar(18)
+  extracted_quantity decimal(18,4)
+  extracted_unit_price decimal(18,4)
+  confidence decimal(5,3) [not null, default: 0.0]
+  snippet nvarchar(500)
+  match_status nvarchar(32) [not null, note: 'MATCHED|REVIEW|NOT_AVAILABLE']
+  user_accepted bit
+  approved_at datetime2
+  approved_by nvarchar(200)
+  rejected_at datetime2
+  rejected_reason nvarchar(500)
+  target_event_id bigint [ref: > booking_mirror_booking_event.id]
+  target_beo_section nvarchar(255)
+  created_at datetime2 [not null, default: `SYSUTCDATETIME()`]
+
+  indexes {
+    extraction_job_id [name: 'IX_extres_job']
+  }
+}
+
+TableGroup rlm_catalogue {
+  rlm_delphi_field_mapping
+}

@@ -1,0 +1,24 @@
+ConfServ — System scope (NON-TECHNICAL; “what we own vs neighbours”)
+======================================================================
+
+WHAT “CONFERENCE SERVICES” OWNS
+-------------------------------
+Planning the banquet/meeting bundle: approvals, revisions, planners’ documents, timelines you need to operate the function — not replacing every hotel system behind the curtain.
+
+WHO ARE THE NEIGHBOURS
+----------------------
+Sales / booking ledger where final commercial truth lives — ConfServ aligns with it rather than rewriting it outright.
+
+Corporate email — still the hotel’s sanctioned communication channel automated where safe.
+
+DOES NOT OWN
+-------------
+Guest room reservations unrelated to catered events — except cross-references planners care about — not switching your global revenue management stack.
+
+DOES NOT PROMISE BY DEFAULT
+---------------------------
+Instant AI magic on unreadable scans — enhancement path exists labelling required human review.
+
+DRAWING STYLE
+-------------
+Centre hexagon labelled “Conference planning hub”; satellites “Sales ledger”, “Email”, “File storage”; grey zone “hotel core systems untouched” dashed outline.

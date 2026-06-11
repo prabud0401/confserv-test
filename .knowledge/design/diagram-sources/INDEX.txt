@@ -1,0 +1,42 @@
+ConfServ diagram source texts (Highgate Conference Services)
+============================================================
+
+Purpose
+-------
+These plain-text files are written so humans can understand the system quickly and so
+diagramming agents (or Mermaid/Lucid/etc.) have structured facts without reading the whole codebase.
+
+Naming pattern
+--------------
+TOPIC_TECHNICAL.txt   — entities, integrations, statuses, URLs, Django/SQL naming
+TOPIC_NON_TECHNICAL.txt — business language only; stake-holder friendly
+
+Files in diagram-sources/
+-------------------------
+INDEX.txt                             (this file)
+SYSTEM_FLOW_TECHNICAL.txt / SYSTEM_FLOW_NON_TECHNICAL.txt
+ERD_TECHNICAL.txt / ERD_NON_TECHNICAL.txt
+DATABASE_TECHNICAL.txt / DATABASE_NON_TECHNICAL.txt
+SYSTEM_ARCHITECTURE_TECHNICAL.txt / SYSTEM_ARCHITECTURE_NON_TECHNICAL.txt
+SYSTEM_SCOPE_TECHNICAL.txt / SYSTEM_SCOPE_NON_TECHNICAL.txt
+
+Pairs in this folder
+--------------------
+SYSTEM_FLOW_*           Sequence / swimlane: lifecycle from inbound BEO/email to Delphi and portal.
+ERD_*                   Entity-relationship: main Django models / tables around BEO order.
+DATABASE_*              What is persisted, engines, blobs vs relational data (pairs with ERD).
+SYSTEM_ARCHITECTURE_*   React SPA ↔ Django Ninja API ↔ Azure + external SaaS boundaries.
+SYSTEM_SCOPE_*          In scope vs out of scope boundaries for MVP and evolution.
+
+Suggested diagram types per pair
+-------------------------------
+SYSTEM_FLOW_*      flowchart / sequence / swimlanes (hotel vs planner vs automation)
+ERD_*              ER diagram or crow's-foot relational map
+DATABASE_*         capsule map (SQL vs Blob vs KV) optionally layered under ERD
+SYSTEM_ARCHITECTURE_*  C4-ish (context/container) or layered architecture diagram
+SYSTEM_SCOPE_*     scope bubble / stakeholder diagram with external systems on the edge
+
+Notes
+-----
+- Do not paste secrets into diagrams; KV and .env references are illustrative only (see PROJECT_REFERENCE.md).
+- Schema details also live under .knowledge/database/ and reference/ for SQL inventories.

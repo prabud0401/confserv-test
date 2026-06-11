@@ -1,0 +1,34 @@
+ConfServ — System architecture (TECHNICAL; C4-style / layered diagrams)
+=======================================================================
+
+BOUNDING BOXES YOU CAN DRAW
+---------------------------
+CLIENT TIER — React SPA (TypeScript), Redux Toolkit Query for REST, MSAL SPA login redirects.
+Route protection through JWT Bearer against Django REST JWT endpoints plus Ninja routes.
+
+APPLICATION TIER — Django project `config`; apps: `conf_serv` , `user`.
+Interfaces: Django Ninja routers (openapi), DRF serializers for auth token flows.
+Middleware: cors, JWT, rate-limit (conf_serv.middleware.RateLimitMiddleware).
+
+DOMAIN SERVICES — Python modules coordinating ORM writes: event_service, submission_service, portal ingestion, blob_service, integrations (Microsoft Graph outgoing mail, Delphi client per settings).
+
+PLATFORM — Azure Blob (`hgconfserv`/`confserv-uploads`), Azure SQL, Azure Key Vault for secrets prod.
+
+EXTERNAL SaaS — Microsoft Graph (mailbox highgate automation identity), Delphi/Salesforce API (booking linkage), SSO Entra tenant for MSAL redirects.
+
+OBSERVABILITY (typical deployment) — app logs; health-related rows (ConfServServiceHealth) optionally surfaced internally.
+
+COMMON REQUEST PATH (LOGIN → ACTION)
+------------------------------------
+Browser MSAL obtains Entra tokens → SPA stores session → calls `/api/token/` style auth then `/api/beo-orders/` guarded by JWT middleware → Django service layer → SQL commit → optional enqueue mail via Graph SDK.
+
+PUBLIC vs INTERNAL — portal token links may omit full JWT UX; internal monitoring routes guarded separately.
+
+ANTI-PATTERNS TO NOTE IN DIAGRAMS
+---------------------------------
+Avoid drawing “everything calls OpenAI”; instead show optional extraction subgraph triggered only where configured.
+
+DIAGRAM PROMPT
+--------------
+Produce a C4 container diagram: Persons = Planner, Ops analyst. Containers = SPA, API (Django), DB (Azure SQL),
+Blob KV block, Vault. External Systems = Delphi, Microsoft Graph Mail, Azure AD issuer for MSAL arrows.

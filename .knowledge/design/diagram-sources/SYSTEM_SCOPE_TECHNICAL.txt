@@ -1,0 +1,31 @@
+ConfServ — System scope (TECHNICAL; boundary / context diagrams)
+=================================================================
+
+IN SCOPE (build & operate)
+----------------------------
+- BEO order lifecycle API + UI — list/detail, logs, stats, status transitions on ConfServEvent.
+- Planner/staff portal flows bound to ConfServPortalLink + submissions/revisions/field approvals.
+- Document upload + Azure Blob retention paths; audit logging of email and human actions.
+- Internal admin surfaces: properties, regions, access rules, health monitors as implemented.
+- Integrations implemented in repo: Microsoft Graph mail send/receive paths, Delphi identity fields on orders/events, MSAL SSO for staff.
+
+CONDITIONAL / FEATURE-FLAGGED
+-----------------------------
+- AI-assisted extraction (OpenAI) when env keys present — must be drawn as optional component.
+- Additional inbound automation beyond baseline email polling may vary by environment.
+
+OUT OF SCOPE (do not promise in architecture slides without extra work)
+-------------------------------------------------------------------------
+- Full property PMS, POS, or kitchen inventory — only identifiers may be mirrored.
+- Guest self-service public booking unrelated to conference service BEO workflow.
+- Global multi-tenant unrelated hotel chains beyond configured property sets.
+- Arbitrary custom SSO beyond configured Entra app registration without engineering change.
+
+TEST / DEV ONLY
+---------------
+- SQLite local DB — not production topology.
+- Mock Graph/Delphi in tests — annotate if drawing CI vs Prod context.
+
+BOUNDARY RULE FOR DIAGRAM PROMPT
+-------------------------------
+Shrink-wrap “ConfServ” box around SPA+API+SQL+Blob+Vault connectors; draw Delphi and Graph touching only integration adapters layer; annotate “Not PMS/POS” dashed cloud outside shrink-wrap.

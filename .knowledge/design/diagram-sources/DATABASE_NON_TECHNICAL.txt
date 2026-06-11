@@ -1,0 +1,17 @@
+ConfServ — Database layer (NON-TECHNICAL; “where facts live”)
+=============================================================
+
+Audience: Anyone uncomfortable with vendor database names — still truthful about WHAT is stored separately.
+
+THREE SHELVES ANALOGY
+---------------------
+Shelf A — TRANSACTION FACTS — who booked what event, when statuses changed, who approved edits: the official timeline of decisions.
+
+Shelf B — FILE CABINET OFFSITE — bulky documents (menus, banquet order PDFs) live in inexpensive cloud filing space; Shelf A carries quick references pointing to drawers.
+
+Shelf C — PHONE BOOK PAGES FROM SALES SYSTEM — synced lists of allowable menu codes, pricing categories, Delphi fields — read mostly, changed through controlled refreshes rather than scribbles by frontline planners.
+
+SECURITY FRAMING WITHOUT JARGON
+-------------------------------
+Operational records sit in tightly managed hotel-hosted databases backed up like other enterprise systems —
+not casually copied to personal drives.

@@ -1,0 +1,63 @@
+ConfServ — ERD cues (TECHNICAL; relational / crow's-foot diagrams)
+===================================================================
+
+Cardinality language below uses ORM FK names — map to dbo.conf_serv_* tables in MSSQL unless noted.
+
+1. HUB: BEO ORDER
+------------------
+ConfServBEOOrder (UUID PK conf_serv_beo_order)
+  FK property_id → ConfServProperty SET NULL (internal.region/property model)
+  FK submission_id → ConfServSubmission SET NULL (optional rollup pointer)
+Fields: order_number UNIQUE, hotel_code, client_*, Delphi ids, blob_base_path JSON metadata, timestamps.
+
+2. CHILD OF ORDER
+------------------
+ConfServEvent FK beo_order_id → ConfServBEOOrder CASCADE … many events per order.
+
+ConfServOrderLog FK beo_order_id → ConfServBEOOrder CASCADE + related_event nullable — activity lines.
+
+Portal / messaging (nullable FK to beo_order introduced in modernization):
+  ConfServPortalLink beo_order (nullable cascade behavior per migration — verify schema)
+  ConfServEmailLog, ConfServInboundEmail, ConfServAuditLog — link back to order when attributable.
+
+3. SUBMISSION TREE
+------------------
+ConfServSubmission FK event_id → ConfServEvent CASCADE — many revisions per submission; BEO holds optional FK to a “dashboard” submission.
+ConfServRevision → submission
+ConfServFieldApproval ties to approvals on fields.
+ConfServMenuSelection / ConfServAVSelection / ConfServSetupSelection — selection catalogs under submission/revision context (see selections.py).
+
+ConfServUploadedDocument — document uploads linked to workflows (event/submission refs from document model).
+
+4. INTERNAL CONFIG
+------------------
+ConfServHotelBranding / ConfServHotelMenu, ConfServRegion, ConfServProperty, ConfServInternalUser,
+ConfServAccessRule, ConfServSystemConfig, ConfServServiceHealth — supporting admin and SSO rules.
+
+5. DELPHI CATALOG SYNC (reference data)
+---------------------------------------
+ConfServDelphiOrg, ConfServDelphiProperty, ConfServDelphiObject, ConfServDelphiField,
+ConfServDelphiPicklistValue, ConfServDelphiPropertyOption — map Salesforce/Delphi picklists/objects for UI and validation.
+
+6. USERS (Django AUTH)
+----------------------
+user.Users (AUTH_USER_MODEL) — separate Django app tables; FK from internal user mapping as applicable.
+
+MERMAID SNIPPET (sanity scaffold — adjust after reading models/)
+------------------------------------------------------------
+```
+erDiagram
+  ConfServProperty ||--o{ ConfServBEOOrder : property
+  ConfServBEOOrder ||--|{ ConfServEvent : cascade
+  ConfServEvent ||--|{ ConfServSubmission : cascade
+  ConfServBEOOrder }o--o| ConfServSubmission : optional_dashboard
+  ConfServBEOOrder ||--o{ ConfServOrderLog : cascade
+```
+Regenerate authoritative edges from Django models — this file intentionally omits exhaustive columns.
+
+7. DIAGRAM PROMPT
+-----------------
+Create a crow's-foot ER diagram centered on ConfServBEOOrder showing one-to-many to ConfServEvent
+and ConfServOrderLog, optional FK to ConfServSubmission and ConfServProperty, and satellite tables
+PortalLink EmailLog Inbound Audit as optional dependents; place Delphi catalog entities in a shaded
+"group" box for reference data feeding UI.

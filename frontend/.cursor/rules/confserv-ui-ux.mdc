@@ -1,0 +1,87 @@
+---
+description: ConfServ Portal UI/UX standards — naming, routing, layout, and styling conventions
+alwaysApply: true
+---
+
+# ConfServ Portal UI/UX Standards
+
+## Naming
+
+- Product name is **ConfServ** (not ConServ, Conserv, or Conf Serv).
+- Use `ConfServLockup` from `@/components/ui/Brand` for branding.
+
+## Route Prefixes
+
+| Prefix | Audience | Layout |
+|--------|----------|--------|
+| `/cs/` | CS operators (hotel staff) | `AppShell` via `AdminLayout` |
+| `/manage/` | Platform team (devs, ops) | `AppShell` via `InternalLayout` |
+| `/client/:token` | Customers | `ClientLayout` (separate design) |
+| `/confserv` | Hub/landing | Standalone page |
+
+- **Never** use `/admin` or `/internal` as route prefixes; those are deprecated redirects.
+- Backend API paths (`/api/internal/*`) are unrelated to browser routes and stay unchanged.
+
+## Shared Layout: `AppShell`
+
+All staff-facing layouts (CS + Manage) use the same shell from `@/components/shell/`:
+
+- `AppShell` — composes sidebar + header + `<Outlet />`
+- `AppSidebar` — dark collapsible sidebar (accepts `sections`, `basePath`, `activeKeyFn`, `navPathFn`, `footer`)
+- `AppHeader` — top header bar (page title, Delphi sync, notifications, avatar)
+
+### Adding a new staff-facing section
+
+1. Create a layout component that renders `<AppShell basePath="/prefix" sidebar={…} header={…} />`
+2. Pass nav `sections` and header `titleFn` as props
+3. Do NOT create a custom sidebar or header — reuse `AppSidebar`/`AppHeader`
+
+## Typography
+
+| Element | Font |
+|---------|------|
+| Page title | `600 18px/1 var(--font-sans)` |
+| Section label (sidebar) | `600 10px/1 var(--font-mono)`, uppercase, `letter-spacing: .14em` |
+| Nav item | `500 13px/1 var(--font-sans)` |
+| Body text | `400–500 12–13px var(--font-sans)` |
+| Mono/badge | `var(--font-mono)` |
+
+## Spacing & Radius
+
+- Page content padding: `24px`
+- Card gap: `12px`
+- Card border-radius: `10px`
+- Button border-radius: `6px`
+
+## Colors
+
+- Use `--admin-*` CSS variables only: `--admin-bg`, `--admin-surface`, `--admin-border`, `--admin-text`, `--admin-muted`, `--admin-dim`
+- Accent: `--accent-blue` (`#4a9eff`)
+- No hardcoded colors in components except the sidebar `SB` palette object in `AppSidebar.tsx`
+
+## Buttons
+
+```tsx
+// ✅ Primary
+style={{ background: 'var(--accent-blue)', color: '#fff', border: 'none', borderRadius: 6, font: '500 11px/1 var(--font-sans)' }}
+
+// ✅ Secondary
+style={{ background: 'var(--admin-bg)', border: '1px solid var(--admin-border)', borderRadius: 6, font: '500 11px/1 var(--font-sans)' }}
+```
+
+## Tables
+
+- Always use `AdminTable` component for data tables
+- Always use `useTableView` hook from `@/features/tableViews/useTableView` for configurable columns
+- Register column definitions in `@/features/tableViews/registry.ts`
+
+## Settings Pages
+
+- Use the same card + toolbar pattern as data pages
+- Card: `background: var(--admin-surface)`, `border: 1px solid var(--admin-border)`, `border-radius: 10px`
+- Card header with uppercase mono label, card footer with action buttons
+
+## Client Portal
+
+- The client portal (`/client/`) uses a completely separate design language via `ClientLayout`
+- Do NOT apply these staff-facing conventions to client-facing pages

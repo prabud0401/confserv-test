@@ -1,0 +1,61 @@
+---
+description: All dates and times must use US English (en-US) format
+alwaysApply: true
+---
+
+# US Date/Time Format Convention
+
+All dates and times displayed in the UI **must** use US English (`en-US`) locale formatting.
+
+## Required Formats
+
+| Use case       | Format              | Example               |
+|----------------|---------------------|-----------------------|
+| Full date      | `Mon DD, YYYY`      | May 28, 2026          |
+| Short date     | `Mon DD`            | May 28                |
+| Numeric date   | `MM/DD/YYYY`        | 05/28/2026            |
+| Date range     | `Mon DD–DD, YYYY`   | May 28–30, 2026       |
+| Date+time      | `Mon DD, YYYY H:MM AM/PM` | May 28, 2026 8:00 PM |
+| Time only      | `H:MM AM/PM`        | 8:00 PM (12-hour, no leading zero) |
+
+## How to Use
+
+Import from the shared utility — **never** format dates inline:
+
+```typescript
+import { formatUSDate, formatUSDateShort, formatUSDateRange, formatUSDateTime } from '@/lib/dateFormat';
+```
+
+### In JSX / display values
+
+```tsx
+// ✅ GOOD
+<span>{formatUSDate(booking.arrival_date)}</span>
+
+// ❌ BAD — raw ISO string
+<span>{booking.arrival_date}</span>
+
+// ❌ BAD — inline toLocaleDateString
+<span>{new Date(d).toLocaleDateString('en-US', { ... })}</span>
+```
+
+### In table columns
+
+```tsx
+// ✅ GOOD
+{ key: 'arrival_date', label: 'Arrival', render: (r) => formatUSDate(r.arrival_date) }
+
+// ❌ BAD — no render, shows raw ISO
+{ key: 'arrival_date', label: 'Arrival' }
+```
+
+## Available helpers (`@/lib/dateFormat`)
+
+- `formatUSDate(iso)` → "May 28, 2026"
+- `formatUSDateShort(iso)` → "May 28"
+- `formatUSDateNumeric(iso)` → "05/28/2026"
+- `formatUSDateRange(arrival, departure)` → "May 28–30, 2026"
+- `formatUSDayLabel(dateStr, arrivalDate)` → "May 28 (Day 1)"
+- `formatUSDateTime(iso)` → "May 28, 2026, 8:00 PM"
+- `daysUntilDate(iso)` → number of days until date
+- `formatSignedDate(iso)` → "May 28"

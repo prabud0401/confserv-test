@@ -1,0 +1,742 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Space+Mono:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Shared layout tokens (identical across themes — colors only differ) ── */
+:root,
+[data-theme="light"],
+[data-theme="mixed"],
+[data-theme="dark"] {
+  --ui-control-h: 28px;
+  --ui-header-h: 48px;
+  --ui-row-h: 34px;
+  --ui-th-h: 36px;
+  --ui-text-xs: 10px;
+  --ui-text-sm: 11px;
+  --ui-text-base: 12px;
+
+  /* Sidebar — fixed metrics (never change per theme) */
+  --sb-logo-size: 16px;
+  --sb-tagline-size: 8px;
+  --sb-nav-font: 13px;
+  --sb-nav-h: 38px;
+  --sb-header-h: 52px;
+  --sb-collapse-btn: 28px;
+  --sb-footer-h: 36px;
+}
+
+[data-theme="light"] {
+  --admin-bg: #f0f2f6;
+  --admin-surface: #ffffff;
+  --admin-border: #d8dde8;
+  --admin-text: #1a1f2e;
+  --admin-dim: #4a5568;
+  --admin-muted: #7a8498;
+
+  --charcoal: #32373f;
+  --charcoal-light: #4a5568;
+  --charcoal-dark: #1a202c;
+
+  --accent-blue: #2563eb;
+  --accent-amber: #b45309;
+  --accent-green: #059669;
+  --accent-purple: #7c3aed;
+  --accent-orange: #c2410c;
+
+  --sidebar: #e8ebf2;
+  --sidebar-hover: #dfe4ee;
+
+  --sb-bg: #e8ebf2;
+  --sb-hover: #dfe4ee;
+  --sb-active: #ffffff;
+  --sb-text: #5c6478;
+  --sb-bright: #1a1f2e;
+  --sb-white: #1a1f2e;
+  --sb-accent: #2563eb;
+  --sb-section: #7a8498;
+  --sb-border: #d8dde8;
+  --sb-green: #059669;
+  --sb-accent-soft: rgba(37, 99, 235, 0.12);
+
+  --lux-bg: #faf7f2;
+  --lux-gold: #9a6b2d;
+  --lux-gold-dim: rgba(154, 107, 45, 0.25);
+  --lux-ink: #1c1f26;
+
+  --font-sans: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 24px 64px rgba(0, 0, 0, 0.12);
+  --sticky-shadow: 2px 0 6px rgba(0, 0, 0, 0.06);
+  --scrollbar-thumb: rgba(0, 0, 0, 0.15);
+  --scrollbar-thumb-hover: rgba(0, 0, 0, 0.28);
+}
+
+[data-theme="mixed"] {
+  --admin-bg: #f0f2f6;
+  --admin-surface: #ffffff;
+  --admin-border: #d8dde8;
+  --admin-text: #1a1f2e;
+  --admin-dim: #4a5568;
+  --admin-muted: #7a8498;
+
+  --charcoal: #32373f;
+  --charcoal-light: #4a5568;
+  --charcoal-dark: #1a202c;
+
+  --accent-blue: #2563eb;
+  --accent-amber: #b45309;
+  --accent-green: #059669;
+  --accent-purple: #7c3aed;
+  --accent-orange: #c2410c;
+
+  --sidebar: #1a1d24;
+  --sidebar-hover: #232833;
+
+  --sb-bg: #1a1d24;
+  --sb-hover: #232833;
+  --sb-active: #252d3a;
+  --sb-text: #8891a5;
+  --sb-bright: #c8cdd8;
+  --sb-white: #e8eaef;
+  --sb-accent: #4a9eff;
+  --sb-section: #505868;
+  --sb-border: #282f3a;
+  --sb-green: #22c55e;
+  --sb-accent-soft: rgba(74, 158, 255, 0.15);
+
+  --lux-bg: #faf7f2;
+  --lux-gold: #9a6b2d;
+  --lux-gold-dim: rgba(154, 107, 45, 0.25);
+  --lux-ink: #1c1f26;
+
+  --font-sans: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 24px 64px rgba(0, 0, 0, 0.12);
+  --sticky-shadow: 2px 0 6px rgba(0, 0, 0, 0.06);
+  --scrollbar-thumb: rgba(0, 0, 0, 0.15);
+  --scrollbar-thumb-hover: rgba(0, 0, 0, 0.28);
+}
+
+[data-theme="dark"] {
+  --charcoal: #32373f;
+  --charcoal-light: #8891a5;
+  --charcoal-dark: #1a1d24;
+
+  --admin-bg: #12141a;
+  --admin-surface: #1a1d24;
+  --admin-border: #282f3a;
+  --admin-text: #e8eaef;
+  --admin-dim: #8891a5;
+  --admin-muted: #505868;
+
+  --accent-blue: #4a9eff;
+  --accent-amber: #e5a84a;
+  --accent-green: #22c55e;
+  --accent-purple: #a78bfa;
+  --accent-orange: #fb923c;
+
+  --sidebar: #1a1d24;
+  --sidebar-hover: #232833;
+
+  --sb-bg: #1a1d24;
+  --sb-hover: #232833;
+  --sb-active: #252d3a;
+  --sb-text: #8891a5;
+  --sb-bright: #c8cdd8;
+  --sb-white: #e8eaef;
+  --sb-accent: #4a9eff;
+  --sb-section: #505868;
+  --sb-border: #282f3a;
+  --sb-green: #22c55e;
+  --sb-accent-soft: rgba(74, 158, 255, 0.15);
+
+  --lux-bg: #1c1f26;
+  --lux-gold: #c5985a;
+  --lux-gold-dim: rgba(197, 152, 90, 0.35);
+  --lux-ink: #faf8f5;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 24px 64px rgba(0, 0, 0, 0.12);
+  --sticky-shadow: 2px 0 6px rgba(0, 0, 0, 0.06);
+  --scrollbar-thumb: rgba(255, 255, 255, 0.12);
+  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.22);
+}
+/* ── Base ──────────────────────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+}
+
+html {
+  font-size: 16px;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--admin-bg);
+  color: var(--admin-text);
+  font-size: var(--ui-text-base);
+  line-height: 1.35;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Staff shell (cs / manage) — page area stays right of sidebar; scroll inside page only */
+.app-shell-page {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.mono {
+  font-family: 'Space Mono', monospace;
+}
+
+@keyframes conserv-v3-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.conserv-v3-spin {
+  animation: conserv-v3-spin 1s linear infinite;
+}
+
+/* ── Client portal (luxury) ────────────────────────────────────── */
+.view-client {
+  --cp-bg: var(--lux-bg);
+  --cp-gold: var(--lux-gold);
+  --cp-gold-dim: var(--lux-gold-dim);
+  --cp-text: var(--admin-text);
+  --cp-muted: var(--admin-dim);
+  background: var(--cp-bg);
+  color: var(--cp-text);
+  min-height: 100vh;
+}
+
+[data-theme="dark"] .view-client {
+  --cp-text: #faf8f5;
+  --cp-muted: rgba(250, 248, 245, 0.65);
+}
+
+[data-theme="light"] .view-client,
+[data-theme="mixed"] .view-client {
+  --cp-text: #1c1f26;
+  --cp-muted: rgba(28, 31, 38, 0.65);
+}
+
+.client-hero {
+  position: relative;
+  min-height: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 18px 24px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--cp-gold-dim);
+}
+
+[data-theme="dark"] .client-hero {
+  background:
+    linear-gradient(135deg, rgba(28,31,38,.92) 0%, rgba(35,40,52,.88) 50%, rgba(28,31,38,.95) 100%),
+    linear-gradient(180deg, rgba(197,152,90,.12), transparent 60%);
+}
+
+[data-theme="light"] .client-hero,
+[data-theme="mixed"] .client-hero {
+  background:
+    linear-gradient(135deg, rgba(250,247,242,.98), rgba(235,228,216,.95)),
+    linear-gradient(180deg, rgba(197,152,90,.15), transparent);
+}
+
+.client-hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--cp-gold), transparent);
+  opacity: 0.8;
+}
+
+.client-hero h1 {
+  font-weight: 300;
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cp-text);
+  margin-bottom: 2px;
+}
+
+.client-hero .tagline {
+  font-size: 11px;
+  color: var(--cp-muted);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.portal-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--cp-gold-dim);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+[data-theme="light"] .portal-card,
+[data-theme="mixed"] .portal-card {
+  background: #fff;
+  border-color: rgba(197, 152, 90, 0.35);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+}
+
+.portal-btn-primary {
+  background: var(--cp-gold);
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.portal-btn-secondary {
+  background: transparent;
+  color: var(--cp-text);
+  border: 1px solid var(--cp-gold-dim);
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.portal-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--cp-gold-dim);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--cp-text);
+  font-size: 13px;
+}
+
+[data-theme="light"] .portal-input,
+[data-theme="mixed"] .portal-input {
+  background: #fff;
+}
+
+/* ── Portal tabs ──────────────────────────────────────────────── */
+.portal-tabs {
+  display: flex;
+  gap: 2px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--cp-gold-dim);
+  border-radius: 12px;
+  padding: 3px;
+  margin-bottom: 12px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.portal-tabs::-webkit-scrollbar { display: none; }
+
+.portal-tab {
+  flex: 1;
+  min-width: max-content;
+  padding: 7px 12px;
+  border-radius: 9px;
+  border: none;
+  background: transparent;
+  color: var(--cp-muted);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  justify-content: center;
+  white-space: nowrap;
+}
+.portal-tab:hover { color: var(--cp-text); background: rgba(255, 255, 255, 0.04); }
+.portal-tab-active { background: var(--cp-gold); color: #fff; }
+.portal-tab-active:hover { background: var(--cp-gold); color: #fff; }
+
+[data-theme="light"] .portal-tabs,
+[data-theme="mixed"] .portal-tabs {
+  background: #fff;
+  border-color: rgba(197, 152, 90, 0.35);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+[data-theme="light"] .portal-tab:hover,
+[data-theme="mixed"] .portal-tab:hover { background: rgba(0, 0, 0, 0.03); }
+
+/* ── Portal chips ─────────────────────────────────────────────── */
+.portal-chip {
+  padding: 3px 7px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.15s;
+  border: 1px solid var(--cp-gold-dim);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--cp-muted);
+  line-height: 1.3;
+}
+.portal-chip:hover {
+  border-color: var(--cp-gold);
+  color: var(--cp-text);
+}
+.portal-chip[data-active] {
+  background: var(--cp-gold);
+  color: #fff;
+  border-color: var(--cp-gold);
+}
+
+[data-theme="light"] .portal-chip,
+[data-theme="mixed"] .portal-chip {
+  background: #fff;
+  border-color: rgba(197, 152, 90, 0.3);
+  color: #4a5568;
+}
+[data-theme="light"] .portal-chip:hover,
+[data-theme="mixed"] .portal-chip:hover {
+  border-color: var(--cp-gold);
+  background: rgba(197, 152, 90, 0.06);
+}
+[data-theme="light"] .portal-chip[data-active],
+[data-theme="mixed"] .portal-chip[data-active] {
+  background: var(--cp-gold);
+  color: #fff;
+  border-color: var(--cp-gold);
+}
+
+/* ── Custom scrollbars (global) ────────────────────────────────── */
+*::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 10px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) transparent;
+}
+
+/* Client portal override */
+.view-client ::-webkit-scrollbar-thumb {
+  background: var(--cp-gold-dim);
+}
+.view-client ::-webkit-scrollbar-thumb:hover {
+  background: var(--cp-gold);
+}
+.view-client {
+  scrollbar-color: var(--cp-gold-dim) transparent;
+}
+
+/* ── Print ─────────────────────────────────────────────────────── */
+/* ── Staff shell: fixed metrics for UX audit (themes change colors only) ── */
+.staff-shell {
+  color-scheme: light;
+  font-size: var(--ui-text-base);
+  line-height: 1.35;
+  font-synthesis: none;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+.staff-shell *,
+.staff-shell *::before,
+.staff-shell *::after {
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+.staff-shell input:not([type='checkbox']):not([type='radio']),
+.staff-shell select,
+.staff-shell textarea,
+.staff-shell button {
+  font-family: var(--font-sans);
+  box-sizing: border-box;
+  line-height: 1;
+}
+
+.staff-shell input:not([type='checkbox']):not([type='radio']),
+.staff-shell select {
+  height: var(--ui-control-h);
+  min-height: var(--ui-control-h);
+  max-height: var(--ui-control-h);
+  font-size: var(--ui-text-sm);
+}
+
+.staff-shell .app-shell-header {
+  height: var(--ui-header-h);
+  min-height: var(--ui-header-h);
+  max-height: var(--ui-header-h);
+  box-sizing: border-box;
+}
+
+.staff-shell .app-shell-header.app-shell-header--bookings-toolbar {
+  height: auto;
+  min-height: var(--ui-header-h);
+  max-height: none;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 0;
+  gap: 0;
+}
+
+.staff-shell .app-shell-header--bookings-toolbar .app-shell-header-row1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 24px;
+  min-height: var(--ui-header-h);
+  box-sizing: border-box;
+}
+
+/* Settings sub-nav — fixed row height */
+.staff-settings-nav .staff-settings-nav-item,
+.staff-settings-nav a.staff-settings-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+  min-height: 32px;
+  max-height: 32px;
+  box-sizing: border-box;
+  padding: 0 16px;
+  font: 500 12px/12px var(--font-sans);
+  text-decoration: none;
+}
+
+.staff-settings-nav .staff-settings-nav-label {
+  height: var(--ui-header-h);
+  min-height: var(--ui-header-h);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  font: 600 9px/9px var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--admin-dim);
+}
+
+/* AdminTable — lock cell sizes to px (not rem) */
+.staff-shell .admin-table-cell {
+  font-size: 11px !important;
+  line-height: 1.35 !important;
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+}
+
+.staff-shell thead .admin-table-cell {
+  font-size: 10px !important;
+  line-height: 1.2 !important;
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+}
+
+.staff-shell tbody .admin-table-cell {
+  padding-top: 6px !important;
+  padding-bottom: 6px !important;
+}
+
+/* Lock Tailwind text-sm / text-xs inside staff shell to absolute px */
+.staff-shell .text-sm {
+  font-size: 14px !important;
+}
+.staff-shell .text-xs {
+  font-size: 12px !important;
+}
+
+/* Sidebar always uses light color-scheme sizing — colors still follow theme tokens */
+.app-sidebar {
+  color-scheme: light;
+  font-size: 12px;
+  line-height: 1.35;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  font-synthesis: none;
+}
+
+.app-sidebar button {
+  font-family: var(--font-sans);
+  font-size: inherit;
+  line-height: 1;
+}
+
+.app-sidebar-brand-title {
+  font-family: var(--font-sans);
+  font-size: var(--sb-logo-size);
+  line-height: var(--sb-logo-size);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.app-sidebar-brand-tagline {
+  font-family: var(--font-mono);
+  font-size: var(--sb-tagline-size);
+  line-height: var(--sb-tagline-size);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-top: 3px;
+}
+
+.app-shell-page input:not([type='checkbox']):not([type='radio']),
+.app-shell-page select,
+header input:not([type='checkbox']):not([type='radio']),
+header select,
+.staff-shell select {
+  box-sizing: border-box;
+  font-family: var(--font-sans);
+}
+
+.app-shell-page select,
+header select,
+.staff-shell select,
+.cs-bookings-table select {
+  height: var(--ui-control-h);
+  min-height: var(--ui-control-h);
+  max-height: var(--ui-control-h);
+  line-height: 1;
+  font-size: var(--ui-text-sm);
+}
+
+/* CS bookings — fixed row/header heights across themes */
+.cs-bookings-table tbody tr {
+  height: var(--ui-row-h);
+}
+
+.cs-bookings-table tbody td {
+  height: var(--ui-row-h);
+  max-height: var(--ui-row-h);
+  box-sizing: border-box;
+  vertical-align: middle;
+}
+
+.cs-bookings-table thead tr {
+  height: var(--ui-th-h);
+}
+
+.cs-bookings-table thead th {
+  height: var(--ui-th-h);
+  max-height: var(--ui-th-h);
+  box-sizing: border-box;
+}
+.cs-bookings-table th .cs-th-icons {
+  opacity: 0;
+  transition: opacity 0.12s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+.cs-bookings-table th:hover .cs-th-icons,
+.cs-bookings-table th.cs-th-filter-active .cs-th-icons {
+  opacity: 1;
+}
+.cs-bookings-table th.cs-th-cell {
+  vertical-align: middle;
+}
+.cs-bookings-table th .cs-th-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+/* CS bookings table — sticky pinned (left) columns */
+.cs-bookings-table th.cs-bookings-sticky-left,
+.cs-bookings-table td.cs-bookings-sticky-left {
+  background: var(--admin-surface);
+  box-shadow: var(--sticky-shadow);
+}
+.cs-bookings-table tr:hover td.cs-bookings-sticky-left {
+  background: var(--admin-bg);
+}
+
+/* CS bookings table — Action column (no longer sticky-right) */
+
+@media print {
+  body {
+    background: white !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .no-print,
+  nav,
+  footer,
+  [class*="Stepper"],
+  [class*="sticky"] {
+    display: none !important;
+  }
+
+  #beo-document {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 12px !important;
+  }
+
+  #beo-document table {
+    page-break-inside: avoid;
+  }
+}

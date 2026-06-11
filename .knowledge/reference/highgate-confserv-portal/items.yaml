@@ -1,0 +1,256 @@
+# Atomic facts — Highgate ConfServ portal implementation
+facts:
+  - id: confserv-frontend-repo-path
+    status: active
+    created_at: "2026-05-14"
+    content: >-
+      Frontend repo: d:\BlueOcean main\ConfServ\frontend.highgate_conference_services;
+      Vite default port 5180; proxy /api to localhost:8010.
+  - id: confserv-backend-slim-scope
+    status: active
+    created_at: "2026-05-14"
+    content: >-
+      Backend repo slimmed to user app only: login, MSAL, Ninja /api/user (portal roles + portal access);
+      conf_serv app removed from INSTALLED_APPS and codebase.
+  - id: confserv-db-prune-command
+    status: active
+    created_at: "2026-05-14"
+    content: >-
+      prune_conf_serv_domain management command (MSSQL): --dry-run / --yes removes django_migrations rows for conf_serv,
+      drops FKs and dbo.conf_serv_* tables; preserves confserv schema portal/user tables.
+  - id: confserv-ci-smoke
+    status: active
+    created_at: "2026-05-14"
+    content: >-
+      Azure Pipelines runs DJANGO_USE_SQLITE_TESTS=1, manage.py check, pytest -q; testpaths tests with test_smoke.py.
+  - id: confserv-windows-dev-exit-code
+    status: active
+    created_at: "2026-05-14"
+    content: >-
+      Vite/Django background tasks showing exit_code 4294967295 on Windows typically indicate external termination
+      (e.g. killing listener on port), not an in-app Python/Node fatal error.
+  - id: confserv-staff-panel-layout-tokens
+    status: active
+    created_at: "2026-05-21"
+    content: >-
+      Frontend staffPanelLayout.ts: STAFF_NAV_PANEL_WIDTH=200px, STAFF_PANEL_BAR_HEIGHT=48px.
+      Used by AppSidebar, SettingsSidebar, UserManager, RoleManager, RoleAccessDiagram.
+  - id: confserv-sidebar-sections-2026-05-21
+    status: active
+    created_at: "2026-05-21"
+    content: >-
+      Sidebar nav sections: MAIN (Bookings, Inbox, Calendar), INSIGHTS (Dashboard, Reports),
+      MANAGE (Clients), ADMIN (Settings). Defined in portalPermissionCatalog.ts; order in StaffLayout NAV_SECTION_ORDER.
+  - id: confserv-manage-jobs-removed
+    status: active
+    created_at: "2026-05-21"
+    content: >-
+      manage.jobs permission and /:prefix/jobs page removed — duplicated Bookings table.
+      /jobs redirects to /bookings. Backend seed no longer includes manage.jobs.
+  - id: confserv-prod-seed-dotenv-pitfall
+    status: active
+    created_at: "2026-05-21"
+    content: >-
+      Django settings load_dotenv(override=True) causes shell DB_* env vars to be ignored when .env exists.
+      Prod permission seeds must bypass .env or set credentials explicitly.
+  - id: confserv-release-prs-2026-05-21-layout
+    status: active
+    created_at: "2026-05-21"
+    content: >-
+      Merged to main 2026-05-21: FE PRs 5394 (feat→dev), 5396 (dev→main); BE PRs 5395, 5397.
+      Session log: sessions/prabudeva/2026-05-21-staff-nav-layout-cleanup/SESSION.md.
+  - id: confserv-cs-bookings-action-col-width
+    status: active
+    created_at: "2026-05-22"
+    content: >-
+      CS bookings Action column: CS_ACTION_COL_WIDTH=60px in csBookingsTableStyles.ts;
+      getColumnWidthPx uses same constant (was hardcoded 96px). td/th padding 0 2px.
+  - id: confserv-cs-column-pin-sticky-left
+    status: active
+    created_at: "2026-05-22"
+    content: >-
+      Pinned columns in CsBookingsTable: locked keys reorder to [fixed, locked, unlocked, pinned];
+      computeStickyLeftMap sets position sticky + cumulative left. CSS .cs-bookings-sticky-left in index.css.
+  - id: confserv-extraction-jobs-by-booking-api
+    status: active
+    created_at: "2026-05-22"
+    content: >-
+      Backend GET /extraction-jobs/by-booking returns latest confserv_extraction_job status per mirror_booking_id.
+      Used by CS bookings Archive bucket tab. PR 5404 merged to main.
+  - id: confserv-release-prs-2026-05-22-sprint-1-3
+    status: active
+    created_at: "2026-05-22"
+    content: >-
+      Merged to main 2026-05-22: FE PR 5403 (feat/staff-nav-layout-cleanup), BE PR 5404 (feat/remove-manage-jobs-permission).
+      Session: sessions/prabudeva/2026-05-22-sprint-1-3-merge/SESSION.md.
+      Sprint 1+3: filters, workflow actions, table pin/gap fix, workspace stepper, defer/assign.
+  - id: confserv-t1-complete-2026-05-22
+    status: active
+    created_at: "2026-05-22"
+    content: >-
+      T1 Admin booking list complete: all acceptance criteria + Barath sign-off.
+      Merged main PR 5403. P1 Larissa delivery mostly done; T7 terminology polish remains.
+  - id: confserv-bug-1-booking-table-columns-empty
+    status: superseded
+    superseded_by: confserv-bug-1-booking-table-columns-fixed-prod
+    created_at: "2026-05-22"
+    content: >-
+      BUG-1 P0 #1: Booking table column editor showed 0 of 0 columns on deployed dev/prod.
+      Root cause: missing confserv_table_view seed rows. Fix: python manage.py apply_confserv_table_view_ddl.
+      Applied on prod 2026-05-22. Session: sessions/prabudeva/2026-05-22-task-bug-booking-table-columns/README.md
+  - id: confserv-bug-1-booking-table-columns-fixed-prod
+    status: active
+    created_at: "2026-05-22"
+    content: >-
+      Booking table columns 0 of 0 fixed on prod by running apply_confserv_table_view_ddl.
+      Run same command on any environment where Settings Main tables or BookingTableColumnsDrawer shows empty catalog.
+  - id: confserv-p4-email-identities-shipped
+    status: active
+    created_at: "2026-05-22"
+    content: >-
+      P4 EM-1 through EM-6 shipped 2026-05-22: outbound email registry (confserv_notification_type),
+      Clients page (cs.clients), welcome emails, initiate template send, OTP portal gate.
+      CS nav at /:prefix/user-approvals; Outbound emails at /:prefix/settings/outbound-emails.
+      Doc: docs/cs-external-users-and-email.md. Session: sessions/prabudeva/2026-05-22-p4-email-identities-shipped/SESSION.md.
+  - id: confserv-cs-approver-role-scope
+    status: active
+    created_at: "2026-05-22"
+    content: >-
+      CS user approval: approvers without manage.users can only assign their own portal_role_id (FE read-only + BE 403).
+      Property assignment Available list scoped via useAccessiblePortalProperties — full catalogue only for portfolio_wide approvers.
+  - id: confserv-external-users-property-scope-fix
+    status: active
+    created_at: "2026-05-22"
+    content: >-
+      external_users_persistence empty property_ids list [] now returns no rows (was incorrectly treated as no filter — security fix).
+      GET /external-users/assignable route registered before /{id} to avoid assignable parsed as id.
+  - id: confserv-sprint-2-next
+    status: active
+    created_at: "2026-05-22"
+    content: >-
+      Sprint 2+ not started: FT-9 E-sign, FT-10 PDF download, FT-11 client validation;
+      FT-16-24 polish/a11y. See ux-audit IMPLEMENTATION_LOG.md Not started section.
+  - id: confserv-property-admin-unified-catalog-2026-05-25
+    status: active
+    created_at: "2026-05-25"
+    content: >-
+      Property ADMIN nav at /:prefix/property: Overview, unified Catalog (sections→items→merge),
+      Delphi sync tab. Sidebar filter scopes data (all vs one hotel). Shared propertySectionCatalog.ts
+      with Add line item. Legacy settings/property and catalog-items/sections/merge-items redirect to catalog.
+      Doc: docs/cs-property-admin.md. PRs 5453 FE, 5454 BE to main.
+  - id: confserv-catalog-merge-api-2026-05-25
+    status: active
+    created_at: "2026-05-25"
+    content: >-
+      Catalog merge: confserv_property_catalog_merge_group/member/history tables;
+      apply_confserv_property_catalog_merge_ddl on dev+prod; API
+      GET/POST/DELETE /properties/{id}/catalog-merges and GET catalog-merge-history.
+      Non-canonical merged items hidden in Add line item picker. Migration:
+      database/migrations/2026-05-25_property_catalog_merge.sql.
+  - id: confserv-settings-property-delphi-permissions-2026-05-25
+    status: active
+    created_at: "2026-05-25"
+    content: >-
+      Portal permissions cs.settings.property (ADMIN Property nav) and cs.settings.delphi_sync
+      (Settings Delphi sync page). Seed via seed_portal_permissions; grant in User Access per role.
+  - id: confserv-release-prs-2026-05-25-property-catalog
+    status: active
+    created_at: "2026-05-25"
+    content: >-
+      Merged to main 2026-05-25 on branch feature/2026-05-23-task-t10-delphi-sync-management:
+      FE PR 5449→dev, 5453→main; BE PR 5450→dev, 5454→main.
+      Session: sessions/prabudeva/2026-05-25-property-catalog-merge-shipped/SESSION.md.
+  - id: confserv-t5-extraction-phase2-2026-05-25
+    status: active
+    created_at: "2026-05-25"
+    content: >-
+      T5 AI extraction Phase 2 shipped to main 2026-05-25: backend conference_services/booking_mirror/extraction/
+      (parse, event map, section GPT, catalog match); portal approve/reject/PATCH/bulk-approve/apply/create-result;
+      three-panel review in LandingWelcomeModal + staff BookingEventsWorkspaceView upload; per-item approval before apply.
+      Source line DnD: drag source line → section header creates REVIEW result. History Source tab: extraction_result_id
+      on booking_mirror_event_item, GET extraction-source APIs, SourceDocTab snippet highlight.
+      DDL applied dev+prod: 2026-05-25_extraction_approval_columns.sql, 2026-05-25_event_item_extraction_fk.sql.
+      PRs 5486 BE / 5487 FE dev→main. Session: sessions/prabudeva/2026-05-25-t5-extraction-source-dnd-shipped/SESSION.md.
+      K8/Logic App still uses catalog_extract_flow until confserv_rlm bridge wired (source_document_text may be empty).
+  - id: confserv-release-prs-2026-05-25-t5-extraction-main
+    status: active
+    created_at: "2026-05-25"
+    content: >-
+      Merged to main 2026-05-25: T5 extraction Phase 2 + source DnD + history source panel.
+      BE commits 1060dec (phase 2), 9c4280e (source APIs), PR 5486; FE commits 729777b (three-panel), 1356541 (DnD/source tab), PR 5487.
+      Knowledge docs/db: commit 9079956 on docs/p4-shipped-2026-05-22.
+  - id: confserv-t5-event-workspace-2026-05-25
+    status: active
+    created_at: "2026-05-25"
+    content: >-
+      T5 CS booking events workspace shipped: BookingEventsWorkspaceView (agenda + center event/BEO +
+      right context panel for upload/emails/history). Inline scoped field history; EmailThreadTab +
+      ComposeEmailModal; POST /booking-events/jobs/{id}/emails/send (branded HTML, portal CTA, no job
+      status change). Table/workspace toggle in header. Route: /cs/bookings/events/:mirrorBookingId.
+      PRs: FE 5468→dev, 5469→main; BE 5467→dev, 5470→main (main merge needed conflict resolve on dev).
+      Session: sessions/prabudeva/2026-05-25-t5-event-workspace-shipped/SESSION.md.
+  - id: confserv-mon-call-decisions-2026-05-25
+    status: active
+    created_at: "2026-05-25"
+    content: >-
+      Mon 2026-05-25 call decisions: (1) Cleanup first — PDF preview in source panel, simplify source panel,
+      English-only for Highgate. (2) Definite-first default + arrival date filter. (3) Stop scope creep —
+      PDF export / advanced features later. (4) Larissa session Tuesday — validate customer upload/revision
+      flow with Hotel Bardo. (5) Hotel Bardo-only demos — already in use (not a pending build task).
+      Meeting: meetings/2026-05-25_conf-serv-internal-daily/MEETING.md.
+  - id: confserv-next-client-portal-2026-05-25
+    status: superseded
+    superseded_by: confserv-unified-extraction-cleanup-2026-05-26
+    created_at: "2026-05-25"
+    content: >-
+      Next sprint focus: client portal (/client/:sessionToken) — ClientLayout separate design language;
+      routes: landing, events, changes, e-sign, post-sign, all-submitted. Backend portal gate:
+      GET /booking-events/portal/{token}, OTP verify. Staff initiate sets session_link; compose email
+      reuses portal CTA. Not started on client: FT-9 E-sign, FT-10 PDF, FT-11 validation (see sprint-2-next).
+  - id: confserv-unified-extraction-cleanup-2026-05-26
+    status: active
+    created_at: "2026-05-26"
+    content: >-
+      Unified extraction cleanup on main 2026-05-26: FE 8f42134 then 85ac65b (event mapper RTK fix); BE c066c0e
+      (PUT event-mapping, English prompts, admin.inbox/admin.clients DDL); K8 dev f7557e0 + docs 68f6c71.
+      apply_confserv_table_view_ddl dev+prod. Interactive ExtractionEventMapper saves event_gap_details before item review.
+      Plan supersedes ai_extraction_pipeline, phase_3_full_cleanup, source_dnd_and_history.
+  - id: confserv-event-mapper-rtk-fix-2026-05-26
+    status: active
+    created_at: "2026-05-26"
+    content: >-
+      Bug: Continue on Review event mapping showed RTK toast "Cannot read properties of undefined (reading invalidatesTags)".
+      Cause: updateExtractionEventMapping mutation lacked providesTags/invalidatesTags. Backend PUT returned 200 anyway.
+      Fix: FE 85ac65b on dev+main — ExtractionJobs mapping-{jobId} tags in bookingEventsApi.ts. Hard refresh after deploy.
+  - id: confserv-extraction-bridge-doc-2026-05-26
+    status: active
+    created_at: "2026-05-26"
+    content: >-
+      Automation repo doc expanded: highgate_conference_services/confserv_rlm/extraction_backend_bridge.md (dev 68f6c71).
+      README links to it. K8 main branch cannot merge dev (unrelated histories); use dev for confserv_rlm work.
+  - id: confserv-larissa-session-2026-05-26
+    status: active
+    created_at: "2026-05-26"
+    content: >-
+      Hotel Bardo client working session 2026-05-26 (Tuesday): validate upload→extract→mapper→review→apply;
+      questions on revisions, auto-accept, catalog Excel, pilot booking. Agenda:
+      meetings/2026-05-26_conf-serv-client-hotel-bardo/agenda-presentation.md. Prior client call 2026-05-18.
+  - id: confserv-portal-extraction-backend-vs-automation
+    status: active
+    created_at: "2026-05-26"
+    content: >-
+      Portal upload/extract split: (1) BACKEND always — POST upload (ADLS + job row), POST extract trigger,
+      GET status poll, approve/apply APIs. (2) AI extraction default — BACKEND in-process
+      booking_mirror/extraction/extraction_flow.py when _can_run_in_process() true (normal prod App Service).
+      (3) AUTOMATION (highgate_conference_services) only when backend fires Logic App →
+      confserv_rlm.catalog_extract_flow.CatalogExtractFlow. Frontend never calls automation directly.
+      Doc: highgate_conference_services/confserv_rlm/extraction_backend_bridge.md (full flow diagram).
+      Code: backend…/booking_mirror/api/extraction_routes.py — _can_run_in_process() → _run_catalog_extraction() else _trigger_k8_extraction().
+      Verified local: POST upload + POST extract/27 + PUT event-mapping/27 return 200 on localhost:8010.
+  - id: confserv-t5-extraction-k8-bridge-partial-2026-05-26
+    status: active
+    created_at: "2026-05-26"
+    content: >-
+      K8 extraction bridge partial: confserv_rlm/extraction_k8_helpers.py + catalog_extract_flow persists source text
+      and heuristic event gaps on job complete. Logic App payload still module catalog_extract_flow (not full
+      extraction_flow.py). Deploy via highgate_conference_services pipeline id 92 on dev branch.

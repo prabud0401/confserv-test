@@ -1,0 +1,8 @@
+feat(P4): outbound email registry, client contacts, OTP portal guard
+
+EM-1: Email columns on confserv_notification_type + 4 template seeds
+EM-2: user_kind on confserv_external_user + ClientsPage + cs.clients perm
+EM-3/5: Welcome emails on user create + external user approve
+EM-4: Initiate email wired to compose_email_from_type
+EM-6: OTP gate on client portal (generate/verify/guard)
+UI: InitiateModal cleanup — event collapse, remove fake toolbar/pills

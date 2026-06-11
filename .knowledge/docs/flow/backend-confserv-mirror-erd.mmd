@@ -1,0 +1,99 @@
+%% ConfServ [confserv] mirror + booking job — ER view (key columns)
+%% Paste this whole file into https://mermaid.live/
+%% Source of truth for DDL: database/confserv_create_tables.sql + confserv_dbdiagram.dbml
+
+erDiagram
+  cs_region {
+    int region_id PK
+    nvarchar region_code
+    nvarchar region_name
+  }
+
+  confserv_property {
+    bigint id PK
+    nvarchar salesforce_id
+    int region_id FK
+    nvarchar property_name
+  }
+
+  booking_mirror_booking {
+    bigint id PK
+    nvarchar salesforce_id
+    bigint mirror_property_id FK
+    nvarchar booking_name
+    date arrival_date
+    date departure_date
+  }
+
+  booking_mirror_booking_event {
+    bigint id PK
+    nvarchar salesforce_id
+    bigint mirror_booking_id FK
+    bigint mirror_property_id FK
+    nvarchar event_name
+    date start_date
+  }
+
+  booking_mirror_event_item {
+    bigint id PK
+    nvarchar salesforce_id
+    bigint mirror_event_id FK
+    bigint mirror_booking_id FK
+    nvarchar item_name
+  }
+
+  booking_mirror_beo_document {
+    bigint id PK
+    nvarchar salesforce_id
+    bigint mirror_booking_id FK
+    nvarchar document_type
+  }
+
+  booking_mirror_document_template {
+    bigint id PK
+    nvarchar salesforce_id
+    bigint mirror_property_id FK
+  }
+
+  booking_mirror_document_section {
+    bigint id PK
+    nvarchar salesforce_id
+    bigint mirror_property_id FK
+    nvarchar document_template_salesforce_id
+  }
+
+  booking_mirror_section_rev_class {
+    bigint id PK
+    nvarchar salesforce_id
+    bigint mirror_property_id FK
+    nvarchar document_section_salesforce_id
+  }
+
+  booking_mirror_property_item {
+    bigint id PK
+    nvarchar salesforce_id
+    bigint mirror_property_id FK
+    nvarchar item_name
+  }
+
+  confserv_booking_job {
+    bigint id PK
+    bigint mirror_booking_id FK
+    nvarchar status
+    nvarchar session_link
+  }
+
+  cs_region ||--o{ confserv_property : region_id
+  confserv_property ||--o{ booking_mirror_booking : mirror_property_id
+  confserv_property ||--o{ booking_mirror_booking_event : mirror_property_id
+  confserv_property ||--o{ booking_mirror_document_template : mirror_property_id
+  confserv_property ||--o{ booking_mirror_document_section : mirror_property_id
+  confserv_property ||--o{ booking_mirror_section_rev_class : mirror_property_id
+  confserv_property ||--o{ booking_mirror_property_item : mirror_property_id
+
+  booking_mirror_booking ||--o{ booking_mirror_booking_event : mirror_booking_id
+  booking_mirror_booking ||--o{ booking_mirror_event_item : mirror_booking_id
+  booking_mirror_booking ||--o{ booking_mirror_beo_document : mirror_booking_id
+  booking_mirror_booking ||--|| confserv_booking_job : mirror_booking_id_one_to_one
+
+  booking_mirror_booking_event ||--o{ booking_mirror_event_item : mirror_event_id

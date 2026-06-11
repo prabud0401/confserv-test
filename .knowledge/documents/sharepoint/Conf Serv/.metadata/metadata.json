@@ -1,0 +1,64 @@
+{
+  "projectName": "Conf Serv",
+  "siteName": "HighgateConfServ",
+  "lastSyncAt": "2026-03-24T06:43:48.124Z",
+  "files": [
+    {
+      "relativePath": "instructions.md",
+      "lastModified": "2026-03-23T20:36:15Z",
+      "eTag": "\"{8358F699-DB70-4390-8BB8-EEECAFE214EE},2\"",
+      "size": 4419,
+      "syncedAt": "2026-03-24T06:43:46.646Z"
+    },
+    {
+      "relativePath": "standards/backend-standards.md",
+      "lastModified": "2026-03-23T19:36:57Z",
+      "eTag": "\"{6336DCF9-262F-49FC-B332-192CBE682203},1\"",
+      "size": 2518,
+      "syncedAt": "2026-03-24T06:43:46.943Z"
+    },
+    {
+      "relativePath": "standards/cursor-and-cloud-rules.md",
+      "lastModified": "2026-03-23T19:36:58Z",
+      "eTag": "\"{2CE961E2-145D-463D-A129-157435B629DE},1\"",
+      "size": 2512,
+      "syncedAt": "2026-03-24T06:43:47.048Z"
+    },
+    {
+      "relativePath": "standards/frontend-standards.md",
+      "lastModified": "2026-03-23T19:36:59Z",
+      "eTag": "\"{976282AA-A404-4B3A-8E73-054735140FDC},1\"",
+      "size": 2498,
+      "syncedAt": "2026-03-24T06:43:47.156Z"
+    },
+    {
+      "relativePath": "standards/git-branching-standards.md",
+      "lastModified": "2026-03-23T19:37:01Z",
+      "eTag": "\"{5EA6456A-DD69-4930-9CB1-CB54A8F75FC9},1\"",
+      "size": 1911,
+      "syncedAt": "2026-03-24T06:43:47.261Z"
+    },
+    {
+      "relativePath": "standards/performance-standards.md",
+      "lastModified": "2026-03-23T19:36:59Z",
+      "eTag": "\"{17AAE587-4FAD-41DD-8E98-75AEFC6D602F},1\"",
+      "size": 2188,
+      "syncedAt": "2026-03-24T06:43:47.364Z"
+    },
+    {
+      "relativePath": "standards/testing-standards.md",
+      "lastModified": "2026-03-23T19:37:00Z",
+      "eTag": "\"{6F7ABE62-E6FE-485E-AFA6-B87CCBAB42F8},1\"",
+      "size": 2795,
+      "syncedAt": "2026-03-24T06:43:47.466Z"
+    },
+    {
+      "relativePath": "documents/requirements.md",
+      "lastModified": "2026-03-23T20:04:32Z",
+      "eTag": "\"{D38D063B-54C4-4EBD-A8F4-2BED60FE7AE8},3\"",
+      "size": 18681,
+      "syncedAt": "2026-03-24T06:43:48.124Z"
+    }
+  ],
+  "schemaVersion": 1
+}

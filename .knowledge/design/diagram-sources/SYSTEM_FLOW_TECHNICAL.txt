@@ -1,0 +1,58 @@
+ConfServ — System flow (TECHNICAL; for sequence / flow diagrams)
+================================================================
+
+Audience: Engineers, diagrams with API names and exact states.
+
+1. CENTRAL ENTITY
+-----------------
+ConfServBEOOrder (tbl: conf_serv_beo_order): one lifecycle unit for a BEO/booking grouping.
+Related: ConfServEvent rows ( CASCADE ) — one order can have multiple events/functions.
+ConfServSubmission / ConfServRevision … feed portal and approvals.
+ConfServOrderLog (tbl: conf_serv_order_log): chronological activity on an order.
+
+2. REPRESENTATIVE FLOW (HIGH LEVEL)
+-----------------------------------
+A. Inbound signals
+   - Microsoft Graph ingestion → ConfServInboundEmail (optional attachment processing).
+   - Extraction/OpenAI-assisted parsing may create/update submission or order context.
+   - Audit: ConfServAuditLog, ConfServEmailLog ( nullable FK conf_serv_beo_order where applicable).
+
+B. Order-centric processing
+   - Create/update BEO order via API (/api/beo-orders/) or internal services.
+   - Events move through ConfServEvent.Status lifecycle: draft → intake → … → submitted_to_delphi | completed | cancelled | failed | on_hold.
+   - Blob storage (Azure Blob, container typical: confserv-uploads) referenced via blob paths on orders/documents.
+
+C. Planner / client-facing
+   - ConfServPortalLink ties tokenized URLs to submissions/events/order (nullable FK to beo_order).
+   - Hotel/internal staff use React SPA (JWT REST + RTK endpoints) hitting Django Ninja routers.
+
+D. Delphi (Salesforce)
+   - delphi_* fields link CRM booking/account identifiers on order and events.
+   - Submission pipeline can reach “submitted_to_delphi” when business rules satisfy.
+
+3. EVENT STATUS ENUM (diagram nodes)
+-----------------------------------
+ConfServEvent.Status: draft | intake | in_progress | pending_client | pending_review |
+approved | submitted_to_delphi | active | completed | failed | on_hold | cancelled
+
+4. API SURFACE (illustrative; see config/urls.py)
+-------------------------------------------------
+JWT auth (REST Framework SimpleJWT) for SPA.
+Ninja routers include beo_orders, events, submissions, portal, internal monitor routes.
+Internal/private routes prefixed for operational monitoring where configured.
+
+5. SEQUENCE HINT FOR SWIM LANES
+--------------------------------
+Lane “External”: Email / Graph webhook or poll
+Lane “API”: Django Ninja handlers → services (event_service, submission_service, portal, ingestion …)
+Lane “Persistence”: MSSQL/Azure SQL Django ORM
+Lane “Assets”: BlobService → Azure Blob
+Lane “Outbound”: Graph send mail templates
+Lane “SPA”: Planner browser — login → list BEO orders → detail → revisions/approvals
+
+6. DIAGRAM PROMPT (copy to diagram agent)
+-----------------------------------------
+Draw a horizontal swimlane diagram. Top lane "Planner SPA (JWT)". Second "Django Ninja + services".
+Third "Azure SQL (Django)". Fourth "Azure Blob". Fifth "Microsoft Graph". Sixth "Delphi Salesforce".
+Show: inbound email optionally creates submission; BEO order created/updated in SQL; events cascade under order;
+documents to Blob; statuses advance on ConfServEvent; optional push to Delphi; portal links emailed with tokens.

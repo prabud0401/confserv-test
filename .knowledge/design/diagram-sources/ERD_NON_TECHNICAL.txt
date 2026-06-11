@@ -1,0 +1,29 @@
+ConfServ — ERD cues (NON-TECHNICAL; “what relates to what” diagrams)
+=====================================================================
+
+Audience: Product and operations — explain relationships without table names.
+
+CORE IDEA
+---------
+One MASTER BOOKING CARD holds everything tied to one planner engagement at a property.
+
+BRANCHING FROM THE MASTER CARD
+------------------------------
+EVENTS folder: individual functions (breakfast meeting, luncheon, reception…) each with its own schedule and headcount assumptions.
+
+DOCUMENTS envelope: menus, banquet orders, approvals — attached to steps in planning.
+
+CUSTOMER PROFILE snapshot: planner name, contacts, organization — repeats on events for readability but conceptually rolls up to one engagement.
+
+SETTINGS AND STANDARDS: hotel-level preferences and allowed menu/AV catalogs — reused across orders.
+
+WHO LINKS OUTWARD
+-----------------
+Internal staff records (WHO is allowed to approve WHAT) overlay the basics.
+
+Downstream BOOKING RECORD in sales — reflects final agreed terms after internal approval.
+
+VISUAL STYLE TIP
+----------------
+Draw the master card LARGE in the centre; satellites as smaller satellites or tabs.
+Annotate multiplicity in plain English: “one engagement → many meetings”.

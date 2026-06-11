@@ -1,0 +1,1043 @@
+WEBVTT
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/5-0
+00:00:03.675 --> 00:00:09.278
+<v Abdullah Maqsood>Named Highgate the they have multiple
+hotels under them and we are doing</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/5-1
+00:00:09.278 --> 00:00:14.728
+<v Abdullah Maqsood>multiple projects with them.
+One of the main project we are doing with</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/5-2
+00:00:14.728 --> 00:00:20.484
+<v Abdullah Maqsood>them is High Highgate Sales Automation
+project. So that's a different one.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/5-3
+00:00:20.484 --> 00:00:23.555
+<v Abdullah Maqsood>Maybe if we onboard you onto it as well.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/7-0
+00:00:23.595 --> 00:00:30.648
+<v Abdullah Maqsood>We will give you Katie for that as well,
+but just to give you a bit of context,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/7-1
+00:00:30.648 --> 00:00:37.613
+<v Abdullah Maqsood>that project is related to the request
+for bookings and then the whole process</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/7-2
+00:00:37.613 --> 00:00:40.435
+<v Abdullah Maqsood>which takes place after that so.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/9-0
+00:00:41.555 --> 00:00:48.142
+<v Abdullah Maqsood>What happens is in that project we
+receive an e-mail from the client for</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/9-1
+00:00:48.142 --> 00:00:55.270
+<v Abdullah Maqsood>like if they want to stay for three days
+in any of the hotels and then we send</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/8-0
+00:00:51.795 --> 00:00:52.395
+Yeah.
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/9-2
+00:00:55.270 --> 00:01:00.955
+<v Abdullah Maqsood>that request with some reports to the
+Dorm. Dorm is basically.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/10-0
+00:01:01.075 --> 00:01:06.136
+<v Abdullah Maqsood>Director of Revenue Management,
+they quote some rates for it.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/10-1
+00:01:06.136 --> 00:01:12.585
+<v Abdullah Maqsood>Then we send back the proposal for that
+stay to the salesperson with the rates</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/10-2
+00:01:12.585 --> 00:01:17.075
+<v Abdullah Maqsood>and everything and then they forward it
+to the client.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/12-0
+00:01:17.515 --> 00:01:22.774
+<v Abdullah Maqsood>And if everything is OK,
+they also have the option on the portal</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/12-1
+00:01:22.774 --> 00:01:27.386
+<v Abdullah Maqsood>to click booking,
+create booking and then the booking is</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/12-2
+00:01:27.386 --> 00:01:33.696
+<v Abdullah Maqsood>automatically created using API and
+automation on the ERP portal and they use</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/12-3
+00:01:33.696 --> 00:01:35.315
+<v Abdullah Maqsood>Salesforce for that.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/11-0
+00:01:37.115 --> 00:01:37.675
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/14-0
+00:01:38.275 --> 00:01:44.822
+<v Abdullah Maqsood>OK, so that's the other project.
+So how that project is linked to this one</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/14-1
+00:01:44.822 --> 00:01:50.845
+<v Abdullah Maqsood>is other than room bookings.
+Sometimes clients also ask for an event</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/14-2
+00:01:50.845 --> 00:01:52.155
+<v Abdullah Maqsood>booking, right?</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/15-0
+00:01:52.715 --> 00:01:57.741
+<v Abdullah Maqsood>Maybe to host a dinner or host a
+breakfast for a company,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/13-0
+00:01:53.035 --> 00:01:53.195
+<v Sheedh Mashood>In.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/15-1
+00:01:57.741 --> 00:01:59.475
+<v Abdullah Maqsood>something like that.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/16-0
+00:02:00.555 --> 00:02:06.061
+<v Abdullah Maqsood>So this project is for that.
+So what happens is the first part where</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/16-1
+00:02:06.061 --> 00:02:09.651
+<v Abdullah Maqsood>for example client comes to the
+salesperson,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/16-2
+00:02:09.651 --> 00:02:16.195
+<v Abdullah Maqsood>they tell them that we want to book an
+event from X to Y date for certain people.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/18-0
+00:02:17.875 --> 00:02:22.974
+<v Abdullah Maqsood>And we need to book it for breakfast or
+dinner or whatever it is, right?</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/17-0
+00:02:22.235 --> 00:02:22.795
+<v Sheedh Mashood>Yeah.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/18-1
+00:02:22.974 --> 00:02:27.864
+<v Abdullah Maqsood>And then what salesperson does is they
+tell them all the information.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/18-2
+00:02:27.864 --> 00:02:32.195
+<v Abdullah Maqsood>There is a back and forth and they enter
+all the information.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/19-0
+00:02:32.715 --> 00:02:38.475
+<v Abdullah Maqsood>Into Delphi which is basically uh,
+let me show it to you as well.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/20-0
+00:02:43.315 --> 00:02:51.902
+<v Abdullah Maqsood>Nelfy is a portal which is not a portal,
+an ERP system or not even an ERP system.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/20-1
+00:02:51.902 --> 00:02:54.835
+<v Abdullah Maqsood>It's a CRM type of a system.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/21-0
+00:02:56.195 --> 00:02:58.555
+<v Abdullah Maqsood>Which is built on top of Salesforce.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/22-0
+00:03:01.195 --> 00:03:02.075
+<v Abdullah Maqsood>So it's like this.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/23-0
+00:03:03.755 --> 00:03:03.835
+<v Sheedh Mashood>Oh.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/24-0
+00:03:04.995 --> 00:03:09.075
+<v Abdullah Maqsood>Right, it's Delphi,
+but it's built on top of Salesforce.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/25-0
+00:03:10.675 --> 00:03:17.112
+<v Abdullah Maqsood>So that's why we can use Salesforce APIs
+to do everything that we can do here</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/25-1
+00:03:17.112 --> 00:03:18.515
+<v Abdullah Maqsood>through AI or UI.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/26-0
+00:03:21.035 --> 00:03:23.235
+<v Abdullah Maqsood>OK, so far so good.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/27-0
+00:03:25.475 --> 00:03:26.395
+<v Sheedh Mashood>Yeah, so.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/28-0
+00:03:28.355 --> 00:03:31.853
+<v Abdullah Maqsood>OK,
+so once they enter the first information</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/28-1
+00:03:31.853 --> 00:03:37.839
+<v Abdullah Maqsood>which is required from the client,
+then the next step is we will have to get</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/28-2
+00:03:37.839 --> 00:03:43.515
+<v Abdullah Maqsood>that information that the salesperson has
+entered into Delphi using API.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/30-0
+00:03:45.155 --> 00:03:48.906
+<v Abdullah Maqsood>Right.
+And we will have to load it into our</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/29-0
+00:03:46.395 --> 00:03:46.555
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/30-1
+00:03:48.906 --> 00:03:55.897
+<v Abdullah Maqsood>portal. So once that contract is signed,
+then all of the work now will be done on</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/30-2
+00:03:55.897 --> 00:03:56.835
+<v Abdullah Maqsood>our portal.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/31-0
+00:03:59.075 --> 00:04:05.034
+<v Abdullah Maqsood>And what what the flow will be that the
+salesperson will set a date and some</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/31-1
+00:04:05.034 --> 00:04:10.451
+<v Abdullah Maqsood>rules for an e-mail which will be sent
+out to the client with a link.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/31-2
+00:04:10.451 --> 00:04:16.564
+<v Abdullah Maqsood>So once they have done this they can they
+will have a pattern on the portal to</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/31-3
+00:04:16.564 --> 00:04:18.035
+<v Abdullah Maqsood>trigger the e-mail.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/32-0
+00:04:18.155 --> 00:04:23.101
+<v Abdullah Maqsood>To the client with a link and when the
+client will click that link,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/32-1
+00:04:23.101 --> 00:04:28.775
+<v Abdullah Maqsood>it will redirect them to the portal.
+So first of all that we need to do is we</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/32-2
+00:04:28.775 --> 00:04:32.995
+<v Abdullah Maqsood>need to check whether the link is valid
+or is it expired.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/33-0
+00:04:33.435 --> 00:04:37.947
+<v Abdullah Maqsood>If it's expired,
+the client should not be able to access</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/33-1
+00:04:37.947 --> 00:04:43.014
+<v Abdullah Maqsood>it. If it's still valid,
+then they will be redirected to a page</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/33-2
+00:04:43.014 --> 00:04:48.952
+<v Abdullah Maqsood>where first they will see the details
+which they have confirmed and agreed</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/33-3
+00:04:48.952 --> 00:04:52.515
+<v Abdullah Maqsood>before and then they will have an option
+to.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/34-0
+00:04:53.035 --> 00:04:57.852
+<v Abdullah Maqsood>Fill in some of the sections.
+Once I show you the screen you will</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/34-1
+00:04:57.852 --> 00:05:02.522
+<v Abdullah Maqsood>understand it better.
+But for now just understand that there is</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/34-2
+00:05:02.522 --> 00:05:08.507
+<v Abdullah Maqsood>some information that the client needs to
+fill and they have two options for that</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/34-3
+00:05:08.507 --> 00:05:09.675
+<v Abdullah Maqsood>either they can.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/35-0
+00:05:09.915 --> 00:05:15.858
+<v Abdullah Maqsood>Enter all the information through a form
+or what they can do is they can upload</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/35-1
+00:05:15.858 --> 00:05:21.652
+<v Abdullah Maqsood>their document and our AI will extract
+all the relevant information from that</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/35-2
+00:05:21.652 --> 00:05:24.995
+<v Abdullah Maqsood>document and fill in the fields of the
+form.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/36-0
+00:05:26.475 --> 00:05:26.595
+<v Abdullah Maqsood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/37-0
+00:05:27.435 --> 00:05:27.755
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/38-0
+00:05:27.995 --> 00:05:33.869
+<v Abdullah Maqsood>And once they have done this,
+then these are small steps that we will</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/38-1
+00:05:33.869 --> 00:05:40.331
+<v Abdullah Maqsood>check if the if any data is missing.
+If it's missing we will show it to them</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/38-2
+00:05:40.331 --> 00:05:45.115
+<v Abdullah Maqsood>and then we will basically generate a
+mock BEO for them.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/39-0
+00:05:45.675 --> 00:05:50.724
+<v Abdullah Maqsood>To see whether all the information that
+they have entered is correct or not.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/39-1
+00:05:50.724 --> 00:05:54.921
+<v Abdullah Maqsood>If they want to change,
+they will have the option to change it.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/39-2
+00:05:54.921 --> 00:05:59.905
+<v Abdullah Maqsood>If everything looks fine to them,
+they will just submit it to the hotel for</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/39-3
+00:05:59.905 --> 00:06:00.955
+<v Abdullah Maqsood>review and then.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/40-0
+00:06:00.955 --> 00:06:07.233
+<v Abdullah Maqsood>There will be other side of the portal
+where the salesperson will be able to see</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/40-1
+00:06:07.233 --> 00:06:13.202
+<v Abdullah Maqsood>the progress of the contract and if it
+has been submitted by the client then</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/40-2
+00:06:13.202 --> 00:06:15.915
+<v Abdullah Maqsood>they will review it internally and.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/41-0
+00:06:16.875 --> 00:06:22.545
+<v Abdullah Maqsood>After they've reviewed it,
+they can approve it and once they've</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/41-1
+00:06:22.545 --> 00:06:28.748
+<v Abdullah Maqsood>approved it then they have the option to
+update everything in Delphi.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/41-2
+00:06:28.748 --> 00:06:32.115
+<v Abdullah Maqsood>So all of this will be done using API.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/42-0
+00:06:34.795 --> 00:06:37.835
+<v Sheedh Mashood>So the salesperson will be using our
+portal.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/43-0
+00:06:38.955 --> 00:06:41.475
+<v Abdullah Maqsood>Yes, they will be using our portal.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/44-0
+00:06:43.675 --> 00:06:46.635
+<v Sheedh Mashood>OK. I mean, Verify is Salesforce, right?</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/46-0
+00:06:46.635 --> 00:06:51.546
+<v Abdullah Maqsood>Yeah, Delphi is, yeah,
+just just referred to as as Delphi,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/46-1
+00:06:51.546 --> 00:06:55.875
+<v Abdullah Maqsood>not Swisforce.
+Otherwise you're gonna get confused.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/45-0
+00:06:55.435 --> 00:06:55.555
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/48-0
+00:06:57.235 --> 00:07:01.271
+<v Abdullah Maqsood>Delphi is a separate thing and our portal
+is a separate thing.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/48-1
+00:07:01.271 --> 00:07:05.179
+<v Abdullah Maqsood>I will show it to you.
+The flow is pretty much clear, right?</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/47-0
+00:07:03.675 --> 00:07:03.995
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/48-2
+00:07:05.179 --> 00:07:08.190
+<v Abdullah Maqsood>I know it will be confusing for you right
+now,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/48-3
+00:07:08.190 --> 00:07:12.995
+<v Abdullah Maqsood>but once you take a look at the screens
+and take a look at the flow again.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/49-0
+00:07:13.555 --> 00:07:15.315
+<v Abdullah Maqsood>It will become more clear to you.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/50-0
+00:07:15.155 --> 00:07:15.835
+<v Sheedh Mashood>Yeah.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/51-0
+00:07:17.155 --> 00:07:20.425
+<v Abdullah Maqsood>OK,
+let me show you the screens because then</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/51-1
+00:07:20.425 --> 00:07:22.315
+<v Abdullah Maqsood>it will be better for you.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/54-0
+00:07:23.275 --> 00:07:31.155
+<v Abdullah Maqsood>You are a front end guy, I understand. OK,
+so this is the client flow alright.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/52-0
+00:07:25.515 --> 00:07:25.675
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/53-0
+00:07:32.395 --> 00:07:32.555
+<v Sheedh Mashood>And.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/56-0
+00:07:33.155 --> 00:07:38.391
+<v Abdullah Maqsood>So you remember the point where the
+client will receive a link to the portal</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/56-1
+00:07:38.391 --> 00:07:42.335
+<v Abdullah Maqsood>right from the flow? Yeah,
+so after they click that link,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/55-0
+00:07:39.355 --> 00:07:39.595
+<v Sheedh Mashood>Yeah.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/56-2
+00:07:42.335 --> 00:07:44.035
+<v Abdullah Maqsood>they will land over here.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/57-0
+00:07:45.315 --> 00:07:49.165
+<v Abdullah Maqsood>On this page,
+So what they will have here is on top on</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/57-1
+00:07:49.165 --> 00:07:54.765
+<v Abdullah Maqsood>the left they will have three or four or
+how many events like they have agreed.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/57-2
+00:07:54.765 --> 00:08:00.155
+<v Abdullah Maqsood>They will have the list of all the events
+on the left and then on the right.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/59-0
+00:08:00.275 --> 00:08:07.006
+<v Abdullah Maqsood>They will have this information about
+event which they had agreed upon before</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/59-1
+00:08:07.006 --> 00:08:11.235
+<v Abdullah Maqsood>and this information would be in Delphi
+already.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/58-0
+00:08:11.675 --> 00:08:11.835
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/60-0
+00:08:12.235 --> 00:08:16.772
+<v Abdullah Maqsood>So we will be pulling this information
+from Delphi to our portal using</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/60-1
+00:08:16.772 --> 00:08:17.795
+<v Abdullah Maqsood>Salesforce APIs.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/61-0
+00:08:19.315 --> 00:08:19.435
+<v Abdullah Maqsood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/62-0
+00:08:20.835 --> 00:08:21.075
+<v Sheedh Mashood>Yes.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/63-0
+00:08:23.275 --> 00:08:27.323
+<v Abdullah Maqsood>And so this is the first step.
+Then once they have reviewed everything,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/63-1
+00:08:27.323 --> 00:08:31.314
+<v Abdullah Maqsood>then this is the second step.
+Over here they have the two options as I</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/63-2
+00:08:31.314 --> 00:08:34.575
+<v Abdullah Maqsood>mentioned before.
+Either they can fill out a form or they</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/63-3
+00:08:34.575 --> 00:08:37.667
+<v Abdullah Maqsood>can upload an agenda.
+If they want to fill out a form,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/63-4
+00:08:37.667 --> 00:08:39.635
+<v Abdullah Maqsood>they will have these four sections.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/65-0
+00:08:40.515 --> 00:08:46.504
+<v Abdullah Maqsood>They can select multiple options from the
+drop down and if they want to enter any</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/65-1
+00:08:46.504 --> 00:08:51.835
+<v Abdullah Maqsood>note they can just enter it here.
+If they go with the upload option they</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/65-2
+00:08:51.835 --> 00:08:56.875
+<v Abdullah Maqsood>will have this kind of a screen.
+They can upload their document and.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/64-0
+00:08:54.075 --> 00:08:54.195
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/67-0
+00:08:57.755 --> 00:09:03.365
+<v Abdullah Maqsood>Then the information will be extracted
+and will be shown to them prefilled in</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/67-1
+00:09:03.365 --> 00:09:07.250
+<v Abdullah Maqsood>this form.
+If we are not able to get any information,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/67-2
+00:09:07.250 --> 00:09:12.788
+<v Abdullah Maqsood>we will highlight it in red and show it
+to them that this needs to be filled</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/67-3
+00:09:12.788 --> 00:09:14.515
+<v Abdullah Maqsood>before you can continue.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/66-0
+00:09:15.515 --> 00:09:15.635
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/68-0
+00:09:16.955 --> 00:09:19.995
+<v Abdullah Maqsood>And once they've entered the information,
+uh.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/70-0
+00:09:20.915 --> 00:09:26.978
+<v Abdullah Maqsood>They will see this kind of a screen where
+they can review all of the details that</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/70-1
+00:09:26.978 --> 00:09:32.745
+<v Abdullah Maqsood>they have entered for the event overview
+and the event details that they just</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/69-0
+00:09:31.675 --> 00:09:31.835
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/70-2
+00:09:32.745 --> 00:09:36.220
+<v Abdullah Maqsood>entered in the previous step.
+And then lastly,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/70-3
+00:09:36.220 --> 00:09:40.435
+<v Abdullah Maqsood>this is just a normal preview.
+Over here we will have a.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/71-0
+00:09:40.755 --> 00:09:45.766
+<v Abdullah Maqsood>Preview in a certain format. Uh,
+let me one second.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/71-1
+00:09:45.766 --> 00:09:49.235
+<v Abdullah Maqsood>Let me see if I have that open. Yes.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/74-0
+00:09:53.395 --> 00:09:58.763
+<v Abdullah Maqsood>You see this format.
+This is the standard format for BEU,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/72-0
+00:09:56.315 --> 00:09:56.475
+<v Sheedh Mashood>Yeah.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/74-1
+00:09:58.763 --> 00:10:02.835
+<v Abdullah Maqsood>so we will need to have kind of a PDF
+here.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/73-0
+00:09:59.395 --> 00:09:59.515
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/75-0
+00:10:03.835 --> 00:10:06.891
+<v Abdullah Maqsood>Uh,
+which they are able to scroll and do</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/75-1
+00:10:06.891 --> 00:10:10.395
+<v Abdullah Maqsood>everything and the format should be like
+this.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/76-0
+00:10:12.875 --> 00:10:15.425
+<v Sheedh Mashood>OK,
+so the word in the screen is just dummy</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/76-1
+00:10:15.425 --> 00:10:15.715
+<v Sheedh Mashood>data.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/78-0
+00:10:16.115 --> 00:10:19.195
+<v Abdullah Maqsood>Yes, it's uh dummy format for now.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/77-0
+00:10:17.035 --> 00:10:17.155
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/80-0
+00:10:20.155 --> 00:10:25.574
+<v Abdullah Maqsood>And then they will have the option to
+either preview and print it or they can</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/80-1
+00:10:25.574 --> 00:10:30.923
+<v Abdullah Maqsood>just submit it to the hotel for review.
+So here the client flow is finished.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/80-2
+00:10:30.923 --> 00:10:35.995
+<v Abdullah Maqsood>Once they have submitted now they will
+wait for the approval from hotel.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/81-0
+00:10:36.675 --> 00:10:40.475
+<v Abdullah Maqsood>So then for the hotel side.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/83-0
+00:10:41.915 --> 00:10:47.521
+<v Abdullah Maqsood>They will have this list on the dashboard
+of all the contracts based on the status.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/83-1
+00:10:47.521 --> 00:10:51.926
+<v Abdullah Maqsood>If it's pending review,
+it will show here if they click approved.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/83-2
+00:10:51.926 --> 00:10:53.595
+<v Abdullah Maqsood>These are tabs basically.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/82-0
+00:10:54.635 --> 00:10:55.035
+<v Sheedh Mashood>Thank you.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/84-0
+00:10:55.715 --> 00:11:01.702
+<v Abdullah Maqsood>And they will see relevant contracts
+under relevant tabs and they have the</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/84-1
+00:11:01.702 --> 00:11:06.732
+<v Abdullah Maqsood>option to either send a reminder e-mail
+or view this contract.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/84-2
+00:11:06.732 --> 00:11:11.841
+<v Abdullah Maqsood>So the screens are pretty much the same
+for hotel side as well.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/84-3
+00:11:11.841 --> 00:11:14.875
+<v Abdullah Maqsood>We just have some extra options there.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/86-0
+00:11:15.115 --> 00:11:21.241
+<v Abdullah Maqsood>Like they can send a reminder or if it's
+the very first time they can send an</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/86-1
+00:11:21.241 --> 00:11:27.682
+<v Abdullah Maqsood>e-mail with the link to this contract to
+the client and then in the second screen</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/85-0
+00:11:23.395 --> 00:11:23.595
+<v Sheedh Mashood>Mm.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/86-2
+00:11:27.682 --> 00:11:32.395
+<v Abdullah Maqsood>we have this functionality for them like
+if the client has.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/87-0
+00:11:33.075 --> 00:11:40.142
+<v Abdullah Maqsood>Requested any change in any of the fields.
+They can either accept it, reject it,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/87-1
+00:11:40.142 --> 00:11:46.948
+<v Abdullah Maqsood>or they can write a note over here for
+this and it should be reflected on the</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/87-2
+00:11:46.948 --> 00:11:47.995
+<v Abdullah Maqsood>client side.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/88-0
+00:11:49.355 --> 00:11:53.048
+<v Sheedh Mashood>Uh,
+this is this is only salesperson who can</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/88-1
+00:11:53.048 --> 00:11:55.675
+<v Sheedh Mashood>do it on to show what? Yeah, OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/89-0
+00:11:53.995 --> 00:11:58.511
+<v Abdullah Maqsood>Yeah, yeah,
+this controls should only display for the</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/89-1
+00:11:58.511 --> 00:11:59.515
+<v Abdullah Maqsood>salesperson.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/90-0
+00:12:01.715 --> 00:12:02.475
+<v Abdullah Maqsood>And.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/91-0
+00:12:04.315 --> 00:12:11.175
+<v Abdullah Maqsood>Then this is again the same screen.
+They will have a review of what they have</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/91-1
+00:12:11.175 --> 00:12:16.363
+<v Abdullah Maqsood>either rejected,
+accepted and other things and then lastly</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/91-2
+00:12:16.363 --> 00:12:17.595
+<v Abdullah Maqsood>they can just.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/92-0
+00:12:18.715 --> 00:12:22.671
+<v Abdullah Maqsood>Uh,
+approve this contract and submit it to</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/92-1
+00:12:22.671 --> 00:12:23.315
+<v Abdullah Maqsood>Delphi.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/93-0
+00:12:24.115 --> 00:12:24.435
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/94-0
+00:12:26.555 --> 00:12:26.595
+<v Abdullah Maqsood>Uh.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/97-0
+00:12:28.795 --> 00:12:35.531
+<v Abdullah Maqsood>I hope it's like at least 5060% clear to
+you right now,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/95-0
+00:12:32.475 --> 00:12:34.395
+<v Sheedh Mashood>Yeah, I get to understand.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/97-1
+00:12:35.531 --> 00:12:42.267
+<v Abdullah Maqsood>because it it it isn't as simple as it
+looks right now,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/96-0
+00:12:35.995 --> 00:12:37.515
+<v Sheedh Mashood>Yeah, it's.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/97-2
+00:12:42.267 --> 00:12:45.635
+<v Abdullah Maqsood>because once we go into the.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/98-0
+00:12:46.155 --> 00:12:51.844
+<v Abdullah Maqsood>API stuff and other things.
+It will become a bit of complex and also</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/98-1
+00:12:51.844 --> 00:12:58.771
+<v Abdullah Maqsood>one thing that we need to keep in mind is
+for this project we need to have logs for</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/98-2
+00:12:58.771 --> 00:13:00.915
+<v Abdullah Maqsood>every click on the portal.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/100-0
+00:13:02.355 --> 00:13:05.781
+<v Abdullah Maqsood>Right,
+because we don't want salesperson to say</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/100-1
+00:13:05.781 --> 00:13:10.778
+<v Abdullah Maqsood>I did not make this change.
+We don't want the client to say I did not</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/100-2
+00:13:10.778 --> 00:13:15.418
+<v Abdullah Maqsood>make this change, right?
+So whenever there is a change in any of</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/99-0
+00:13:12.555 --> 00:13:12.715
+<v Sheedh Mashood>Mm.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/100-3
+00:13:15.418 --> 00:13:19.131
+<v Abdullah Maqsood>the fields,
+we should have a log in our database to</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/100-4
+00:13:19.131 --> 00:13:21.915
+<v Abdullah Maqsood>verify who did the change at what time.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/102-0
+00:13:21.915 --> 00:13:26.035
+<v Abdullah Maqsood>And everything right? That is something.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/101-0
+00:13:25.195 --> 00:13:27.235
+<v Sheedh Mashood>So for every single field.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/103-0
+00:13:27.995 --> 00:13:31.755
+<v Abdullah Maqsood>Uh, yes, probably every single thing.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/104-0
+00:13:34.035 --> 00:13:37.795
+<v Sheedh Mashood>It's a I will take quite a lot of stored
+examples.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/105-0
+00:13:38.475 --> 00:13:43.068
+<v Abdullah Maqsood>Yes,
+we have to somehow think how we will do</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/105-1
+00:13:43.068 --> 00:13:44.395
+<v Abdullah Maqsood>this because.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/108-0
+00:13:46.515 --> 00:13:53.401
+<v Abdullah Maqsood>This will be the first time we we will be
+doing like this much logging in a project</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/106-0
+00:13:53.235 --> 00:13:53.355
+<v Sheedh Mashood>OK.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/108-1
+00:13:53.401 --> 00:14:00.123
+<v Abdullah Maqsood>because in our sales project we did not
+do this logging and then we ran into some</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/108-2
+00:14:00.123 --> 00:14:01.435
+<v Abdullah Maqsood>issues later on.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/107-0
+00:14:00.675 --> 00:14:00.755
+<v Sheedh Mashood>Um.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/109-0
+00:14:01.515 --> 00:14:04.995
+<v Abdullah Maqsood>So it's better to do it from the start in
+this project.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/112-0
+00:14:07.595 --> 00:14:14.609
+<v Abdullah Maqsood>So just go through the recording and the
+flow again. If you have any questions,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/112-1
+00:14:14.609 --> 00:14:18.466
+<v Abdullah Maqsood>just let me know.
+I will also do one thing.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/110-0
+00:14:16.075 --> 00:14:16.915
+<v Sheedh Mashood>Yeah.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/112-2
+00:14:18.466 --> 00:14:22.675
+<v Abdullah Maqsood>I will push the code.
+It's in a different repo.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/113-0
+00:14:23.075 --> 00:14:23.115
+<v Abdullah Maqsood>Uh.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/111-0
+00:14:23.515 --> 00:14:24.035
+<v Sheedh Mashood>Yeah.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/114-0
+00:14:26.115 --> 00:14:30.967
+<v Abdullah Maqsood>But since the portal which is being used
+for the sales project and this project is</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/114-1
+00:14:30.967 --> 00:14:32.195
+<v Abdullah Maqsood>going to be the same.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/115-0
+00:14:32.315 --> 00:14:34.995
+<v Sheedh Mashood>OK, so it's gonna be consistent.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/116-0
+00:14:37.155 --> 00:14:37.435
+<v Abdullah Maqsood>Yeah, so.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/118-0
+00:14:38.075 --> 00:14:43.675
+<v Abdullah Maqsood>I will tell you which branch I will push
+my code in, but uh.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/117-0
+00:14:41.755 --> 00:14:42.795
+<v Sheedh Mashood>Yeah.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/119-0
+00:14:44.675 --> 00:14:47.155
+<v Abdullah Maqsood>Whenever you are like.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/121-0
+00:14:49.075 --> 00:14:53.504
+<v Abdullah Maqsood>Whenever you are making any changes,
+we have some rules.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/121-1
+00:14:53.504 --> 00:14:58.244
+<v Abdullah Maqsood>Not everyone follows it right now,
+but you should follow it.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/121-2
+00:14:58.244 --> 00:15:02.285
+<v Abdullah Maqsood>The thing is whenever you are working on
+a feature,</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/120-0
+00:14:59.195 --> 00:15:00.235
+<v Sheedh Mashood>Yeah.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/121-3
+00:15:02.285 --> 00:15:06.715
+<v Abdullah Maqsood>name the branch as FEAT slash and then
+the feature name.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/123-0
+00:15:07.275 --> 00:15:11.932
+<v Abdullah Maqsood>And then create a pull request.
+Never merge anything or never push</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/123-1
+00:15:11.932 --> 00:15:14.435
+<v Abdullah Maqsood>anything on the dev branch directly.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/122-0
+00:15:15.515 --> 00:15:15.875
+<v Sheedh Mashood>Yeah.</v>
+
+735ba6ce-b997-4e46-b2d8-ad79cf5646f6/124-0
+00:15:17.555 --> 00:15:21.235
+<v Abdullah Maqsood>OK, when we start working,
+I will let you know all the details.</v>

@@ -1,0 +1,97 @@
+%% ConfServ backend — Delphi pull → Azure SQL [confserv] mirror
+%% Paste this whole file into https://mermaid.live/
+%% Last aligned: 2026-05-17
+%% booking_pull_sync + mirror_writes + job.ensure + job_routes (auto-create + enriched queue)
+
+flowchart TB
+  subgraph src[Delphi_Salesforce]
+    SFDC[Salesforce_Org_OAuth]
+    Q1[query_all_event_anchored_SOQL]
+    Q2[query_all_EventItem_SOQL]
+    Q3[query_all_BookingDocument_SOQL]
+  end
+
+  subgraph svc[Backend_Django]
+    Pull[booking_pull_sync.sync_bookings_today_with_events]
+    WB[property_workbook_and_template_sync_other_cmds]
+    API[Ninja_router_/api/booking-events]
+  end
+
+  subgraph txn[Single_cursor_transaction_pass_1]
+    DelEv[DELETE_events_items_beos_for_affected_SF_bookings]
+    UpProp[upsert_property_row]
+    UpBook[upsert_booking_row]
+    InsEv[insert_event_row]
+    EnsureJob[ensure_booking_jobs_for_mirror_booking_ids]
+  end
+
+  subgraph pass2[Second_pass_cursor]
+    InsIt[insert_event_item_row]
+  end
+
+  subgraph Pass3[Third_pass_cursor]
+    InsBeo[insert_beo_document_row]
+  end
+
+  subgraph jobapi[Job_API_routes]
+    GetJobForBooking["GET /bookings/id/job<br/>auto-creates PENDING if missing"]
+    QueueEndpoint["GET /jobs/queue<br/>enriched JOIN booking+property"]
+    PatchJob["PATCH /jobs/id<br/>update status or session_link"]
+  end
+
+  subgraph sql[Azure_SQL_schema_confserv]
+    TProp[("confserv_property<br/>PK id<br/>UK salesforce_id_nullable<br/>FK region_id")]
+    TBook[("booking_mirror_booking<br/>PK id<br/>UK salesforce_id<br/>FK mirror_property_id")]
+    TEv[("booking_mirror_booking_event<br/>PK id<br/>UK salesforce_id<br/>FK mirror_booking_id<br/>FK mirror_property_id")]
+    TIt[("booking_mirror_event_item<br/>PK id<br/>UK salesforce_id<br/>FK mirror_event_id<br/>FK mirror_booking_id")]
+    TBeo[("booking_mirror_beo_document<br/>PK id<br/>UK salesforce_id<br/>FK mirror_booking_id")]
+    TJob[("confserv_booking_job<br/>PK id<br/>UK mirror_booking_id_1to1<br/>status session_link")]
+  end
+
+  SFDC --> Q1
+  Pull --> Q1
+  Q1 --> DelEv
+  DelEv --> UpProp
+  UpProp --> TProp
+  UpProp --> UpBook
+  UpBook --> TBook
+  UpBook --> InsEv
+  InsEv --> TEv
+  UpBook --> EnsureJob
+  EnsureJob --> TJob
+
+  Pull --> Q2
+  Q2 --> InsIt
+  InsIt --> TIt
+  TEv --> TIt
+  TBook --> TIt
+
+  Pull --> Q3
+  Q3 --> InsBeo
+  InsBeo --> TBeo
+  TBook --> TBeo
+
+  TProp --> TBook
+  TBook --> TEv
+  TProp --> TEv
+
+  TJob --> TBook
+
+  API --> SyncToday[POST_bookings_sync_today]
+  SyncToday --> Pull
+  API --> GetJobForBooking
+  GetJobForBooking --> TJob
+  GetJobForBooking -.->|auto_create_PENDING| TBook
+  API --> QueueEndpoint
+  QueueEndpoint --> TJob
+  QueueEndpoint --> TBook
+  QueueEndpoint --> TProp
+  API --> PatchJob
+  PatchJob --> TJob
+
+  WB -.->|workbook_template_cmds| TProp
+
+  subgraph other[Other_mirror_sync_not_in_event_pull]
+    WBT[template_item_section_workbook_pulls]
+  end
+  WBT -.->|upsert_property_catalog| TProp

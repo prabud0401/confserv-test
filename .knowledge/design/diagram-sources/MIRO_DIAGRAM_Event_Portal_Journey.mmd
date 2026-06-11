@@ -1,0 +1,62 @@
+%% Hotel Bardo Event Portal — Miro diagram import
+%% Paste into Miro: Create diagram -> Mermaid, or use /miro:diagram with this file
+%% Board: https://miro.com/app/board/uXjVHOd-buI=/
+
+flowchart LR
+    subgraph Delphi["Delphi Backend — Purple"]
+        S1["1 Booking confirmed<br/>Definite, arrival >= 7d"]
+        S23["23 Write-back to SF EventItem<br/>Job CONFIRMED"]
+    end
+
+    subgraph Staff["Highgate Staff — Red"]
+        S2["2 Staff Initiate<br/>Inbox PENDING"]
+        S21["21 Review submission<br/>changelog diff"]
+        S22["22 Approve<br/>PATCH approve-submission"]
+    end
+
+    subgraph Email["Email System — Orange"]
+        S3["3 Compose email_initiate_client<br/>portal_url first"]
+        S4["4 Logic App send<br/>job INITIATED"]
+        S20["20 Staff notification<br/>NOT BUILT"]
+    end
+
+    subgraph Customer["Customer — Blue"]
+        S5["5 Receives email"]
+        S6["6 Clicks portal link"]
+        S9["9 Confirms booking"]
+        S11["11 Reviews schedule"]
+        S13["13 Fills event items"]
+        S14["14 Upload agenda optional"]
+        S18["18 Submit<br/>NOT BUILT"]
+    end
+
+    subgraph Portal["Portal UI — Green"]
+        S7["7 Landing GET portal<br/>OTP optional"]
+        S8["8 Cutoff banners<br/>NOT BUILT"]
+        S10["10 Schedule panel<br/>NOT BUILT"]
+        S12["12 Event workspace<br/>BUILT"]
+        S15["15 AI extraction"]
+        S16["16 3-panel review"]
+        S17["17 Apply items source=ai"]
+        S19["19 Confirmation<br/>NOT BUILT"]
+    end
+
+    S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7 --> S8 --> S9
+    S9 --> S10 --> S11 --> S12 --> S13
+    S13 --> S14
+    S14 -->|upload| S15 --> S16 --> S17 --> S18
+    S13 -->|skip upload| S18
+    S18 --> S19 --> S20 --> S21 --> S22 --> S23
+
+    D1{{"D1: Arrival < 7d?"}}
+    D3{{"D3: Upload doc?"}}
+    D4{{"D4: Past event cutoff?"}}
+    D5{{"D5: Past final guarantee?"}}
+    D7{{"D7: Approve or changes?"}}
+
+    S2 -.-> D1
+    S13 -.-> D3
+    S7 -.-> D4
+    S18 -.-> D5
+    S21 -.-> D7
+    D7 -->|changes| S13

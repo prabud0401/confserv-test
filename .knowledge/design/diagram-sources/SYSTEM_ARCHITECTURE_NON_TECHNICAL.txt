@@ -1,0 +1,23 @@
+ConfServ — System architecture (NON-TECHNICAL; boxed picture for leadership)
+==============================================================================
+
+THREE-LAYER POSTER STYLE
+-------------------------
+FRONT DESK SCREEN — Planner and conference staff browsers with hotel branding.
+They sign in securely like other Microsoft work accounts.
+
+APPLICATION BRAINBOX — Hosted software tying requests together: ensures every change is recorded,
+documents land in the approved storage place, approvals follow the right sequence.
+
+TRUSTED PARTNERS OUTSIDE THE BOX — Email delivery, long-term sales booking systems, cloud file storage —
+connected only through controlled channels, not ad-hoc sharing.
+
+OUT OF THE PICTURE ON PURPOSE
+-----------------------------
+This is not a replacement for the property’s full PMS or inventory kitchen system — it coordinates
+conference service planning and handoff, not every hotel operational sensor.
+
+METAPHOR FOR SLIDES
+-------------------
+Like a conductor: musicians (teams) still play their instruments (other systems) but timing and cues
+come from one visible score (the app) so the audience hears one performance.

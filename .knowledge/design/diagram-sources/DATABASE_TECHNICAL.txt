@@ -1,0 +1,38 @@
+ConfServ — Database layer (TECHNICAL; persistence / infra diagrams)
+==================================================================
+
+1. ENGINES AND DEPLOYMENTS
+--------------------------
+Production-style target: Azure SQL (MSSQL) via Django `mssql-django`, ODBC Driver 17+.
+SQLite used for local/unit tests commonly — check settings.DATABASES from config/settings.py.
+Table names align with Django db_table (prefix conf_serv_*).
+
+AUTH/session: JWT stateless principal for API; SESSION_ENGINE often signed cookie (MSAL SSO state avoids heavy server session reliance).
+
+2. LOGICAL GROUPS OF TABLES (subject areas)
+--------------------------------------------
+Operational core: conf_serv_beo_order, conf_serv_event, conf_serv_order_log, conf_serv_submission, conf_serv_revision, approvals, uploads.
+
+Communications audit: conf_serv_audit_log, conf_serv_email_log, conf_serv_inbound_email.
+
+Portal: conf_serv_portal_link, branding/menu tables supporting tokenized UX.
+
+Catalog / mapping to Delphi Salesforce: conf_serv_delphi_* managed models.
+
+Identity & internal admin: Django auth tables + ConfServInternal*, ConfServAccessRule, ConfServRegion, ConfServProperty.
+
+3. LARGE / UNSTRUCTURED DATA
+----------------------------
+Binary assets (PDFs, images) stored in Azure Blob Storage; relational rows store identifiers, hashes, SAS paths (`blob_base_path`, document records). Not blobs-in-SQL beyond small JSON payloads on JSONFields.
+
+4. MIGRATION DISCIPLINE
+------------------------
+Django migrations under conf_serv/migrations; environment must have prerequisite tables — e.g. portal link tables present before FK-altering migrations. If SQL Server lacks a table referenced by migration dependency, apply earlier migrations first or reconcile schema (.knowledge/database/).
+
+5. SEED AND REFERENCE EXPORTS
+------------------------------
+Knowledge SQL snapshots: .knowledge/database/confserv_create_tables.sql, confserv_seed_data.sql — use for demos; never blindly run against prod.
+
+6. DIAGRAM PROMPT
+------------------
+Draw a layered “data platform” picture: TOP = Azure Blob (documents), MID = Azure SQL boxes grouped by Operational / Comms / Reference / IAM, BOTTOM arrows from app tier reading/writing REST ORM layers. Indicate JSON columns on Submission for flexible menus/AV.

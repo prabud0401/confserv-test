@@ -1,0 +1,236 @@
+[
+  {
+    "id": 1,
+    "salesforce_id": "a0E1Q00001H9iCeUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey0UAE",
+    "section_name": "Additional",
+    "revenue_classification_name": "Other",
+    "synced_at": "2026-05-16T13:47:59.973190"
+  },
+  {
+    "id": 2,
+    "salesforce_id": "a0E1Q00001H9iCoUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey3UAE",
+    "section_name": "Additional Items",
+    "revenue_classification_name": "Administrative Fee",
+    "synced_at": "2026-05-16T13:48:00.586765"
+  },
+  {
+    "id": 3,
+    "salesforce_id": "a0E1Q00001H9iCpUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey3UAE",
+    "section_name": "Additional Items",
+    "revenue_classification_name": "Audio Visual",
+    "synced_at": "2026-05-16T13:48:01.254337"
+  },
+  {
+    "id": 4,
+    "salesforce_id": "a0E1Q00001H9iCqUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey3UAE",
+    "section_name": "Additional Items",
+    "revenue_classification_name": "Other",
+    "synced_at": "2026-05-16T13:48:01.878418"
+  },
+  {
+    "id": 5,
+    "salesforce_id": "a0E1Q00001H9iCrUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey3UAE",
+    "section_name": "Additional Items",
+    "revenue_classification_name": "Resource",
+    "synced_at": "2026-05-16T13:48:02.509500"
+  },
+  {
+    "id": 6,
+    "salesforce_id": "a0E1Q00001H9iCjUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9ExyUAE",
+    "section_name": "AudioVisual",
+    "revenue_classification_name": "Audio Visual",
+    "synced_at": "2026-05-16T13:48:03.126597"
+  },
+  {
+    "id": 7,
+    "salesforce_id": "a0E1Q00001H9iCnUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey2UAE",
+    "section_name": "Beverage",
+    "revenue_classification_name": "Beverage",
+    "synced_at": "2026-05-16T13:48:03.750981"
+  },
+  {
+    "id": 8,
+    "salesforce_id": "a0E1Q00001H9iCgUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9ExwUAE",
+    "section_name": "Beverage",
+    "revenue_classification_name": "Beverage",
+    "synced_at": "2026-05-16T13:48:04.363009"
+  },
+  {
+    "id": 9,
+    "salesforce_id": "a0E1Q00001H9iChUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9ExwUAE",
+    "section_name": "Beverage",
+    "revenue_classification_name": "Beverage - Liquor (HBS)",
+    "synced_at": "2026-05-16T13:48:04.984861"
+  },
+  {
+    "id": 10,
+    "salesforce_id": "a0EUO000000BbNe2AK",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey2UAE",
+    "section_name": "Beverage",
+    "revenue_classification_name": "Beverage (No Liquor)",
+    "synced_at": "2026-05-16T13:48:05.600317"
+  },
+  {
+    "id": 11,
+    "salesforce_id": "a0E1Q00001H9ss9UAB",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey2UAE",
+    "section_name": "Beverage",
+    "revenue_classification_name": "MOFP - Liquor",
+    "synced_at": "2026-05-16T13:48:06.219739"
+  },
+  {
+    "id": 12,
+    "salesforce_id": "a0E1Q00001H9iCkUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9ExzUAE",
+    "section_name": "Billing",
+    "revenue_classification_name": "Administrative Fee",
+    "synced_at": "2026-05-16T13:48:06.831559"
+  },
+  {
+    "id": 13,
+    "salesforce_id": "a0E1Q00001H9iClUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9ExzUAE",
+    "section_name": "Billing",
+    "revenue_classification_name": "Billing",
+    "synced_at": "2026-05-16T13:48:07.457473"
+  },
+  {
+    "id": 14,
+    "salesforce_id": "a0E1Q00001H9iCWUAZ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey7UAE",
+    "section_name": "Events",
+    "revenue_classification_name": "Administrative Fee",
+    "synced_at": "2026-05-16T13:48:08.097039"
+  },
+  {
+    "id": 15,
+    "salesforce_id": "a0E1Q00001H9iCXUAZ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey7UAE",
+    "section_name": "Events",
+    "revenue_classification_name": "Audio Visual",
+    "synced_at": "2026-05-16T13:48:08.716431"
+  },
+  {
+    "id": 16,
+    "salesforce_id": "a0E1Q00001H9iCYUAZ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey7UAE",
+    "section_name": "Events",
+    "revenue_classification_name": "Beverage",
+    "synced_at": "2026-05-16T13:48:09.338017"
+  },
+  {
+    "id": 17,
+    "salesforce_id": "a0E1Q00001H9iCZUAZ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey7UAE",
+    "section_name": "Events",
+    "revenue_classification_name": "Food",
+    "synced_at": "2026-05-16T13:48:09.956296"
+  },
+  {
+    "id": 18,
+    "salesforce_id": "a0E1Q00001H9iCaUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey7UAE",
+    "section_name": "Events",
+    "revenue_classification_name": "Function Room Rental",
+    "synced_at": "2026-05-16T13:48:10.590899"
+  },
+  {
+    "id": 19,
+    "salesforce_id": "a0E1Q00001H9ssEUAR",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey7UAE",
+    "section_name": "Events",
+    "revenue_classification_name": "MOFP - Liquor",
+    "synced_at": "2026-05-16T13:48:11.233476"
+  },
+  {
+    "id": 20,
+    "salesforce_id": "a0E1Q00001H9iCbUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey7UAE",
+    "section_name": "Events",
+    "revenue_classification_name": "Other",
+    "synced_at": "2026-05-16T13:48:11.871765"
+  },
+  {
+    "id": 21,
+    "salesforce_id": "a0E1Q00001H9iCcUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey7UAE",
+    "section_name": "Events",
+    "revenue_classification_name": "Resource",
+    "synced_at": "2026-05-16T13:48:12.479413"
+  },
+  {
+    "id": 22,
+    "salesforce_id": "a0E1Q00001H9iCfUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9ExvUAE",
+    "section_name": "Food",
+    "revenue_classification_name": "Food",
+    "synced_at": "2026-05-16T13:48:13.097875"
+  },
+  {
+    "id": 23,
+    "salesforce_id": "a0E1Q00001H9iCmUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey1UAE",
+    "section_name": "Food",
+    "revenue_classification_name": "Food",
+    "synced_at": "2026-05-16T13:48:13.716931"
+  },
+  {
+    "id": 24,
+    "salesforce_id": "a0E1Q00001H9iCVUAZ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9Ey5UAE",
+    "section_name": "Function Room Rental",
+    "revenue_classification_name": "Function Room Rental",
+    "synced_at": "2026-05-16T13:48:14.339249"
+  },
+  {
+    "id": 25,
+    "salesforce_id": "a0E1Q00001H9iCtUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9ExxUAE",
+    "section_name": "Setup",
+    "revenue_classification_name": "Function Room Rental",
+    "synced_at": "2026-05-16T13:48:14.951216"
+  },
+  {
+    "id": 26,
+    "salesforce_id": "a0E1Q00001H9iCiUAJ",
+    "mirror_property_id": 40,
+    "document_section_salesforce_id": "a0F1Q00000n9ExxUAE",
+    "section_name": "Setup",
+    "revenue_classification_name": "Resource",
+    "synced_at": "2026-05-16T13:48:15.566529"
+  }
+]

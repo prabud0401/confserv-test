@@ -1,0 +1,2886 @@
+WEBVTT
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/9-0
+00:00:27.804 --> 00:00:28.524
+<v Prabudeva Udayasooriyan>Hi, person.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/11-0
+00:00:31.044 --> 00:00:32.284
+<v Fouzaan Mohammed Hussain>Hi, probably, how are you doing?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/14-0
+00:00:32.884 --> 00:00:34.284
+<v Prabudeva Udayasooriyan>Not doing well, you.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/17-0
+00:00:35.164 --> 00:00:36.124
+<v Fouzaan Mohammed Hussain>I'm doing good, too.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/38-0
+00:00:38.084 --> 00:00:40.798
+<v Fouzaan Mohammed Hussain>What have you done on the MVP?
+Do you deploy that?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/38-1
+00:00:40.798 --> 00:00:43.564
+<v Fouzaan Mohammed Hussain>Did you make any changes or is it the
+same version?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/46-0
+00:00:42.684 --> 00:00:49.404
+<v Prabudeva Udayasooriyan>Yeah, and no, I made so many changes.
+I changed the architecture, and...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/61-0
+00:00:52.684 --> 00:00:58.783
+<v Prabudeva Udayasooriyan>Yeah,
+I implemented database and also I added,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/61-1
+00:00:58.783 --> 00:01:03.324
+<v Prabudeva Udayasooriyan>but Kasun told me to deploy to dev.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/59-0
+00:01:03.724 --> 00:01:04.284
+<v Fouzaan Mohammed Hussain>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/83-0
+00:01:04.924 --> 00:01:11.010
+<v Prabudeva Udayasooriyan>But I need to connect to him tonight to
+deploy it because this is the first time</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/83-1
+00:01:11.010 --> 00:01:16.044
+<v Prabudeva Udayasooriyan>I'm going to do so. Yeah,
+after that I will deploy it tonight and.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/107-0
+00:01:19.404 --> 00:01:24.745
+<v Prabudeva Udayasooriyan>The plan also, give me a second,
+my laptop goes stuck, like,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/107-1
+00:01:24.745 --> 00:01:28.684
+<v Prabudeva Udayasooriyan>like with the Sales while presenting
+Barath.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/100-0
+00:01:25.164 --> 00:01:26.364
+<v Fouzaan Mohammed Hussain>Okay, again, no problem.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/111-0
+00:01:30.164 --> 00:01:33.964
+<v Prabudeva Udayasooriyan>Now, we just restarted the opening.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/115-0
+00:01:53.244 --> 00:01:53.564
+<v Prabudeva Udayasooriyan>But.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/119-0
+00:01:59.724 --> 00:02:00.924
+<v Prabudeva Udayasooriyan>Desk.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/121-0
+00:02:04.284 --> 00:02:05.724
+<v Prabudeva Udayasooriyan>That's in the screen.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/127-0
+00:02:28.844 --> 00:02:29.244
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/139-0
+00:03:02.284 --> 00:03:03.604
+<v Barath R. Bangalore>Are you back over there?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/141-0
+00:03:03.964 --> 00:03:05.844
+<v Prabudeva Udayasooriyan>Yes, but understand.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/142-0
+00:03:06.604 --> 00:03:06.924
+<v Barath R. Bangalore>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/144-0
+00:03:08.124 --> 00:03:09.644
+<v Prabudeva Udayasooriyan>Uh, and then.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/145-0
+00:03:10.404 --> 00:03:10.764
+<v Barath R. Bangalore>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/150-0
+00:03:11.164 --> 00:03:11.804
+<v Prabudeva Udayasooriyan>Automate.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/155-0
+00:03:12.844 --> 00:03:15.164
+<v Fouzaan Mohammed Hussain>I think it's mock up token.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/163-0
+00:03:16.484 --> 00:03:20.256
+<v Prabudeva Udayasooriyan>Yeah, yeah,
+I just need to show that as well,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/163-1
+00:03:20.256 --> 00:03:21.404
+<v Prabudeva Udayasooriyan>and also this.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/166-0
+00:03:24.684 --> 00:03:25.564
+<v Prabudeva Udayasooriyan>Can see the screen.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/167-0
+00:03:26.444 --> 00:03:26.844
+<v Fouzaan Mohammed Hussain>Yep.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/168-0
+00:03:26.604 --> 00:03:27.084
+<v Barath R. Bangalore>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/177-0
+00:03:28.284 --> 00:03:32.132
+<v Prabudeva Udayasooriyan>Oh my,
+the screen actually changed after report,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/177-1
+00:03:32.132 --> 00:03:32.524
+<v Prabudeva Udayasooriyan>okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/181-0
+00:03:35.724 --> 00:03:37.084
+<v Prabudeva Udayasooriyan>Okay, so yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/186-0
+00:03:37.884 --> 00:03:40.044
+<v Barath R. Bangalore>So this is a mock-up or is it all good to
+go?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/196-0
+00:03:41.484 --> 00:03:45.924
+<v Prabudeva Udayasooriyan>If you say good to go, we can go.
+Just go through the document first.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/216-0
+00:03:47.084 --> 00:03:49.721
+<v Barath R. Bangalore>Okay, because tomorrow, Monday,
+we want to start, you know,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/199-0
+00:03:47.244 --> 00:03:47.564
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/216-1
+00:03:49.721 --> 00:03:51.787
+<v Barath R. Bangalore>either showing or I have to push it,
+I'm okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/216-2
+00:03:51.787 --> 00:03:54.204
+<v Barath R. Bangalore>Because we need to start showing things
+to these guys.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/212-0
+00:03:52.124 --> 00:03:52.524
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/222-0
+00:03:54.844 --> 00:03:57.044
+<v Prabudeva Udayasooriyan>I think we can, so let me...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/232-0
+00:03:58.284 --> 00:04:00.684
+<v Barath R. Bangalore>But then we can give,
+because after that I want to get to a</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/232-1
+00:04:00.684 --> 00:04:02.284
+<v Barath R. Bangalore>point where we're showing them the demo.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/234-0
+00:04:03.564 --> 00:04:04.364
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/235-0
+00:04:15.804 --> 00:04:16.364
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/236-0
+00:04:21.164 --> 00:04:21.324
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/237-0
+00:04:24.524 --> 00:04:25.084
+<v Prabudeva Udayasooriyan>Picture.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/239-0
+00:04:29.564 --> 00:04:30.684
+<v Prabudeva Udayasooriyan>Stone floor, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/241-0
+00:04:40.524 --> 00:04:41.204
+<v Prabudeva Udayasooriyan>Changed.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/262-0
+00:04:45.564 --> 00:04:49.907
+<v Prabudeva Udayasooriyan>OK, event created,
+then we send the email to the client</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/262-1
+00:04:49.907 --> 00:04:53.863
+<v Prabudeva Udayasooriyan>customer.
+The client customer clicked the link and</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/262-2
+00:04:53.863 --> 00:04:55.724
+<v Prabudeva Udayasooriyan>they come to the portal.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/301-0
+00:04:57.084 --> 00:05:00.996
+<v Prabudeva Udayasooriyan>And they upload,
+update the upload the document,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/301-1
+00:05:00.996 --> 00:05:04.909
+<v Prabudeva Udayasooriyan>or they fill the form and they submit the
+video,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/301-2
+00:05:04.909 --> 00:05:10.099
+<v Prabudeva Udayasooriyan>and that will go to the then the CS
+person can come and approve,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/279-0
+00:05:05.484 --> 00:05:05.964
+<v Barath R. Bangalore>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/301-3
+00:05:10.099 --> 00:05:15.767
+<v Prabudeva Udayasooriyan>they ask for the new changes,
+so that backend port email will go there</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/301-4
+00:05:15.767 --> 00:05:17.364
+<v Prabudeva Udayasooriyan>and the system also.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/304-0
+00:05:18.764 --> 00:05:20.364
+<v Prabudeva Udayasooriyan>So that that will go now, and...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/306-0
+00:05:21.924 --> 00:05:23.564
+<v Prabudeva Udayasooriyan>Okay, so...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/348-0
+00:05:26.364 --> 00:05:31.141
+<v Prabudeva Udayasooriyan>This A1 link I generated,
+so they come is the best thing load,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/314-0
+00:05:29.684 --> 00:05:30.084
+<v Barath R. Bangalore>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/348-1
+00:05:31.141 --> 00:05:36.449
+<v Prabudeva Udayasooriyan>and this we can I did change like
+dynamically we can update that also</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/348-2
+00:05:36.449 --> 00:05:41.833
+<v Prabudeva Udayasooriyan>Barath depending on the link,
+see if they saying I get if it is we can</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/338-0
+00:05:39.644 --> 00:05:40.044
+<v Barath R. Bangalore>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/348-3
+00:05:41.833 --> 00:05:42.364
+<v Prabudeva Udayasooriyan>change.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/344-0
+00:05:42.684 --> 00:05:43.244
+<v Barath R. Bangalore>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/353-0
+00:05:43.564 --> 00:05:46.284
+<v Prabudeva Udayasooriyan>That's what we need,
+and this is what they see first.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/355-0
+00:05:48.204 --> 00:05:48.844
+<v Prabudeva Udayasooriyan>And.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/358-0
+00:05:50.764 --> 00:05:53.644
+<v Prabudeva Udayasooriyan>They can upload, uploading again.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/376-0
+00:05:57.324 --> 00:06:04.313
+<v Prabudeva Udayasooriyan>And also, don't mind the color,
+we we can stick change the color, yeah,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/378-0
+00:06:00.684 --> 00:06:06.364
+<v Barath R. Bangalore>Yeah, yeah, that's fine. Yeah,
+so pause for a second, but uh, so now...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/376-1
+00:06:04.313 --> 00:06:04.604
+<v Prabudeva Udayasooriyan>OK.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/401-0
+00:06:07.404 --> 00:06:09.273
+<v Barath R. Bangalore>Like example, the winter gala.
+So you know,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/401-1
+00:06:09.273 --> 00:06:12.246
+<v Barath R. Bangalore>we need an option where they have
+multiple also if they have multiple</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/401-2
+00:06:12.246 --> 00:06:14.284
+<v Barath R. Bangalore>events, they should be able to see that,
+right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/399-0
+00:06:14.684 --> 00:06:15.084
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/424-0
+00:06:16.044 --> 00:06:19.689
+<v Barath R. Bangalore>Because they may have three events,
+breakfast, lunch, dinner, reception,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/424-1
+00:06:19.689 --> 00:06:22.685
+<v Barath R. Bangalore>et cetera, right? All those,
+each of those will be a setup,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/412-0
+00:06:19.884 --> 00:06:20.044
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/418-0
+00:06:21.284 --> 00:06:21.804
+<v Prabudeva Udayasooriyan>It, it.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/424-2
+00:06:22.685 --> 00:06:23.484
+<v Barath R. Bangalore>different setup.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/422-0
+00:06:23.884 --> 00:06:24.444
+<v Prabudeva Udayasooriyan>Yes.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/433-0
+00:06:25.404 --> 00:06:27.804
+<v Barath R. Bangalore>Yeah, we can,
+so we need an option for that.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/447-0
+00:06:26.204 --> 00:06:29.837
+<v Prabudeva Udayasooriyan>Yes, I think I that one also.
+Let's see this one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/447-1
+00:06:29.837 --> 00:06:34.124
+<v Prabudeva Udayasooriyan>If that link is expired,
+we displayed something like this.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/457-0
+00:06:35.564 --> 00:06:39.084
+<v Prabudeva Udayasooriyan>And I think that one you asked,
+I have that one also.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/492-0
+00:06:39.604 --> 00:06:43.999
+<v Barath R. Bangalore>No, that's fine. Let's go back, go back,
+let's go back to this thing.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/471-0
+00:06:42.484 --> 00:06:42.724
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/492-1
+00:06:43.999 --> 00:06:48.079
+<v Barath R. Bangalore>I'm just just take notes actually
+recording anyway, that's fine.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/477-0
+00:06:44.844 --> 00:06:45.324
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/492-2
+00:06:48.079 --> 00:06:52.788
+<v Barath R. Bangalore>Then the room setup, the catering,
+this is exactly the thing on the Delphi</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/492-3
+00:06:52.788 --> 00:06:53.164
+<v Barath R. Bangalore>Viera.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/497-0
+00:06:53.084 --> 00:06:55.724
+<v Prabudeva Udayasooriyan>Yes, yeah, I extracted, and...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/500-0
+00:06:54.924 --> 00:06:57.324
+<v Barath R. Bangalore>Bring up the Delta BU, show me the BU.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/501-0
+00:06:58.044 --> 00:06:59.084
+<v Prabudeva Udayasooriyan>The summarize one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/522-0
+00:07:02.524 --> 00:07:05.882
+<v Barath R. Bangalore>Actually show me the one,
+the one that that was the name. Yeah,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/512-0
+00:07:04.924 --> 00:07:05.564
+<v Prabudeva Udayasooriyan>Excel sheet.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/522-1
+00:07:05.882 --> 00:07:08.924
+<v Barath R. Bangalore>they're not Excel,
+the actual BO thing that she had sent.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/526-0
+00:07:09.244 --> 00:07:11.884
+<v Prabudeva Udayasooriyan>Okay, that person, right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/528-0
+00:07:13.404 --> 00:07:13.804
+<v Barath R. Bangalore>Yeah, Dean.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/530-0
+00:07:14.404 --> 00:07:15.404
+<v Prabudeva Udayasooriyan>Yeah, that I.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/538-0
+00:07:16.804 --> 00:07:19.324
+<v Prabudeva Udayasooriyan>Yeah, yeah, I have that one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/536-0
+00:07:17.124 --> 00:07:18.284
+<v Barath R. Bangalore>Can I see a copy of that?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/541-0
+00:07:21.004 --> 00:07:22.364
+<v Prabudeva Udayasooriyan>But I didn't look to it.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/542-0
+00:07:26.684 --> 00:07:27.484
+<v Prabudeva Udayasooriyan>That's nice.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/543-0
+00:07:33.164 --> 00:07:33.724
+<v Prabudeva Udayasooriyan>And.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/550-0
+00:07:54.484 --> 00:07:55.244
+<v Prabudeva Udayasooriyan>This one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/553-0
+00:07:56.444 --> 00:07:58.284
+<v Prabudeva Udayasooriyan>And this one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/556-0
+00:08:01.484 --> 00:08:02.284
+<v Prabudeva Udayasooriyan>This side Barath.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/561-0
+00:08:05.964 --> 00:08:08.284
+<v Barath R. Bangalore>Yeah, this one, yeah, okay, perfect. So...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/563-0
+00:08:07.444 --> 00:08:07.924
+<v Prabudeva Udayasooriyan>Mmh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/594-0
+00:08:09.404 --> 00:08:12.794
+<v Barath R. Bangalore>This is excellent.
+So you have all the fields you want here,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/575-0
+00:08:12.284 --> 00:08:13.724
+<v Prabudeva Udayasooriyan>Yes, yes.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/594-1
+00:08:12.794 --> 00:08:16.741
+<v Barath R. Bangalore>right? Different fields. Menu, exact.
+So then this is all the details.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/594-2
+00:08:16.741 --> 00:08:19.964
+<v Barath R. Bangalore>I don't know how she got this for us.
+That was excellent.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/587-0
+00:08:17.884 --> 00:08:18.284
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/596-0
+00:08:20.404 --> 00:08:23.084
+<v Prabudeva Udayasooriyan>Yeah, it is too easy to achieve also.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/597-0
+00:08:23.884 --> 00:08:24.364
+<v Barath R. Bangalore>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/598-0
+00:08:25.324 --> 00:08:26.204
+<v Barath R. Bangalore>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/620-0
+00:08:28.604 --> 00:08:34.110
+<v Barath R. Bangalore>So we need a way to show it in this
+format so then it's a one-to-one match.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/601-0
+00:08:29.724 --> 00:08:29.804
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/605-0
+00:08:32.284 --> 00:08:32.604
+<v Prabudeva Udayasooriyan>Mike.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/620-1
+00:08:34.110 --> 00:08:37.804
+<v Barath R. Bangalore>We don't need to reinvent the wheel on
+the design.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/619-0
+00:08:38.604 --> 00:08:39.084
+<v Prabudeva Udayasooriyan>Mmh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/622-0
+00:08:41.164 --> 00:08:41.244
+<v Prabudeva Udayasooriyan>The.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/636-0
+00:08:41.164 --> 00:08:46.024
+<v Barath R. Bangalore>So I would try and have it laid out on
+the screen just like this in the same</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/636-1
+00:08:46.024 --> 00:08:46.844
+<v Barath R. Bangalore>grid pattern.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/637-0
+00:08:47.524 --> 00:08:48.604
+<v Prabudeva Udayasooriyan>Same this data.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/668-0
+00:08:49.324 --> 00:08:52.630
+<v Barath R. Bangalore>Same grid, like, no, the visual,
+I'm saying, like,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/648-0
+00:08:50.844 --> 00:08:52.604
+<v Prabudeva Udayasooriyan>Okay, we should.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/668-1
+00:08:52.630 --> 00:08:58.011
+<v Barath R. Bangalore>you know how we have post as event date,
+account address, contact, da, da, da, da,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/650-0
+00:08:54.044 --> 00:08:54.364
+<v Prabudeva Udayasooriyan>Oh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/661-0
+00:08:56.364 --> 00:08:57.884
+<v Prabudeva Udayasooriyan>Yes, yes.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/668-2
+00:08:58.011 --> 00:09:00.604
+<v Barath R. Bangalore>all that, right? The same look and feel.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/665-0
+00:09:01.084 --> 00:09:01.404
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/670-0
+00:09:02.044 --> 00:09:03.164
+<v Barath R. Bangalore>Mirror this exactly.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/672-0
+00:09:03.884 --> 00:09:04.524
+<v Prabudeva Udayasooriyan>Yeah, Umar.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/680-0
+00:09:05.884 --> 00:09:07.724
+<v Barath R. Bangalore>Scroll down, because then set up.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/681-0
+00:09:06.204 --> 00:09:08.764
+<v Prabudeva Udayasooriyan>This one, this one,
+there's a mirror of that, right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/689-0
+00:09:09.564 --> 00:09:12.364
+<v Barath R. Bangalore>Exactly, yeah, but also the input,
+we should mirror that.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/687-0
+00:09:10.684 --> 00:09:10.844
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/690-0
+00:09:12.884 --> 00:09:13.164
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/692-0
+00:09:14.044 --> 00:09:14.604
+<v Barath R. Bangalore>Go back.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/698-0
+00:09:18.444 --> 00:09:19.724
+<v Barath R. Bangalore>Yeah, menu go down.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/700-0
+00:09:20.684 --> 00:09:21.324
+<v Barath R. Bangalore>Keep going.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/702-0
+00:09:23.164 --> 00:09:24.364
+<v Barath R. Bangalore>Then keep going.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/708-0
+00:09:25.804 --> 00:09:28.524
+<v Barath R. Bangalore>Keep going, next page, yeah, beverage,
+audiovisual, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/709-0
+00:09:28.964 --> 00:09:29.484
+<v Prabudeva Udayasooriyan>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/710-0
+00:09:30.124 --> 00:09:30.764
+<v Barath R. Bangalore>Keep going.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/718-0
+00:09:33.604 --> 00:09:36.604
+<v Barath R. Bangalore>Additional notes, additional notes. OK,
+that's it, right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/719-0
+00:09:36.844 --> 00:09:37.644
+<v Prabudeva Udayasooriyan>Yes, that's it.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/727-0
+00:09:38.204 --> 00:09:39.564
+<v Barath R. Bangalore>Yeah, just mirror this.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/745-0
+00:09:38.764 --> 00:09:42.467
+<v Prabudeva Udayasooriyan>The depend on depend on the content,
+the page limit also will increase,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/745-1
+00:09:42.467 --> 00:09:45.964
+<v Prabudeva Udayasooriyan>like you just saying 3 pages,
+but sometimes one page also can come.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/741-0
+00:09:44.964 --> 00:09:45.444
+<v Barath R. Bangalore>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/746-0
+00:09:46.444 --> 00:09:47.804
+<v Barath R. Bangalore>Exactly, correct. Correct.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/748-0
+00:09:48.124 --> 00:09:48.444
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/758-0
+00:09:50.124 --> 00:09:52.684
+<v Barath R. Bangalore>So you mirror this exactly,
+go back to your thing, your portal.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/759-0
+00:09:55.564 --> 00:09:56.124
+<v Prabudeva Udayasooriyan>Open.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/762-0
+00:09:57.404 --> 00:09:57.964
+<v Barath R. Bangalore>Yeah, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/770-0
+00:10:00.604 --> 00:10:03.884
+<v Prabudeva Udayasooriyan>I think it is actually mirroring that.
+Let me confirm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/780-0
+00:10:06.084 --> 00:10:09.084
+<v Prabudeva Udayasooriyan>So upload a document.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/791-0
+00:10:08.204 --> 00:10:10.040
+<v Barath R. Bangalore>No,
+but you're missing a lot of the top</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/791-1
+00:10:10.040 --> 00:10:13.160
+<v Barath R. Bangalore>points, you know, in the top winter gala,
+all the details, address,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/791-2
+00:10:13.160 --> 00:10:14.124
+<v Barath R. Bangalore>everything's missing.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/804-0
+00:10:16.604 --> 00:10:19.222
+<v Prabudeva Udayasooriyan>This is from actually that event detail,
+right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/804-1
+00:10:19.222 --> 00:10:22.604
+<v Prabudeva Udayasooriyan>That all other details will come from the
+document right now.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/812-0
+00:10:24.204 --> 00:10:27.324
+<v Prabudeva Udayasooriyan>I, this one only for testing,
+and let me confirm about it.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/814-0
+00:10:34.764 --> 00:10:35.964
+<v Prabudeva Udayasooriyan>It's OK, Barath.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/821-0
+00:10:37.164 --> 00:10:40.204
+<v Prabudeva Udayasooriyan>I mean, uploading and analyzing.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/816-0
+00:10:37.684 --> 00:10:38.044
+<v Barath R. Bangalore>It.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/822-0
+00:10:40.964 --> 00:10:41.444
+<v Barath R. Bangalore>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/838-0
+00:10:42.204 --> 00:10:48.364
+<v Prabudeva Udayasooriyan>And, uh, for now, this kind of two option,
+once it is uploaded, this was the right.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/827-0
+00:10:42.764 --> 00:10:43.164
+<v Barath R. Bangalore>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/837-0
+00:10:47.924 --> 00:10:48.524
+<v Barath R. Bangalore>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/840-0
+00:10:49.964 --> 00:10:50.764
+<v Prabudeva Udayasooriyan>Onloading.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/841-0
+00:10:51.964 --> 00:10:52.284
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/842-0
+00:10:54.524 --> 00:10:54.844
+<v Barath R. Bangalore>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/843-0
+00:10:56.204 --> 00:10:56.684
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/858-0
+00:10:57.844 --> 00:11:02.328
+<v Prabudeva Udayasooriyan>So yeah, the source document will come,
+even if it is like a text that will also</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/858-1
+00:11:02.328 --> 00:11:03.324
+<v Prabudeva Udayasooriyan>will display here.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/859-0
+00:11:03.804 --> 00:11:04.364
+<v Barath R. Bangalore>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/867-0
+00:11:05.004 --> 00:11:08.684
+<v Prabudeva Udayasooriyan>And all this will be extracted,
+and this will be...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/870-0
+00:11:10.764 --> 00:11:11.724
+<v Prabudeva Udayasooriyan>Supposed to be.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/877-0
+00:11:14.524 --> 00:11:18.204
+<v Prabudeva Udayasooriyan>It is asking to review,
+but is supposed to check.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/904-0
+00:11:19.764 --> 00:11:23.195
+<v Barath R. Bangalore>Yeah, so the options are, so this,
+you know what I mean? Those,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/882-0
+00:11:19.964 --> 00:11:20.524
+<v Prabudeva Udayasooriyan>Bit.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/904-1
+00:11:23.195 --> 00:11:26.411
+<v Barath R. Bangalore>we only should see what the options
+chosen, I guess, right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/928-0
+00:11:25.564 --> 00:11:30.234
+<v Prabudeva Udayasooriyan>Yeah, yeah, yeah, yeah, yeah,
+I think I changed the API key now,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/904-2
+00:11:26.411 --> 00:11:27.644
+<v Barath R. Bangalore>Or a drop-down options.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/913-0
+00:11:30.204 --> 00:11:31.244
+<v Barath R. Bangalore>Right, and then nodes.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/928-1
+00:11:30.234 --> 00:11:35.478
+<v Prabudeva Udayasooriyan>but Kasun gaming, so because of that,
+it is not selecting the previously</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/928-2
+00:11:35.478 --> 00:11:36.124
+<v Prabudeva Udayasooriyan>selected.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/926-0
+00:11:36.764 --> 00:11:37.084
+<v Barath R. Bangalore>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/937-0
+00:11:37.084 --> 00:11:41.484
+<v Prabudeva Udayasooriyan>I need to check that also. I mean,
+it will extract and select automatically.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/938-0
+00:11:42.444 --> 00:11:42.844
+<v Barath R. Bangalore>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/948-0
+00:11:43.804 --> 00:11:46.844
+<v Prabudeva Udayasooriyan>And if anything new also,
+this will add in the notes also.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/994-0
+00:11:47.084 --> 00:11:50.003
+<v Barath R. Bangalore>No, no, no. So remember,
+like this is a good example.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/954-0
+00:11:48.844 --> 00:11:49.084
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/994-1
+00:11:50.003 --> 00:11:54.542
+<v Barath R. Bangalore>The customer may say dietary requirements
+for vegetarian meals to vegan, et cetera,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/960-0
+00:11:51.004 --> 00:11:51.404
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/994-2
+00:11:54.542 --> 00:11:56.921
+<v Barath R. Bangalore>right? Go up, scroll up.
+That's just notes.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/970-0
+00:11:55.044 --> 00:11:55.484
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/994-3
+00:11:56.921 --> 00:12:00.001
+<v Barath R. Bangalore>That should be in the notes section.
+Go up in the right,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/981-0
+00:11:57.964 --> 00:11:58.364
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/986-0
+00:11:59.804 --> 00:11:59.964
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/994-4
+00:12:00.001 --> 00:12:01.244
+<v Barath R. Bangalore>scroll up on the right.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/992-0
+00:12:02.524 --> 00:12:03.004
+<v Prabudeva Udayasooriyan>Right.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1028-0
+00:12:02.604 --> 00:12:07.934
+<v Barath R. Bangalore>On the right, right, the actual agenda,
+yeah. So meeting and meals, hot breakfast,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1001-0
+00:12:04.084 --> 00:12:04.524
+<v Prabudeva Udayasooriyan>I this.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1028-1
+00:12:07.934 --> 00:12:11.659
+<v Barath R. Bangalore>AM, breakfast and coffee,
+plated lunch service, PM. Okay,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1028-2
+00:12:11.659 --> 00:12:16.539
+<v Barath R. Bangalore>so when it says plated lunch service,
+I'm sure they have different kinds of</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1013-0
+00:12:12.524 --> 00:12:12.844
+<v Prabudeva Udayasooriyan>Hey.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1020-0
+00:12:15.564 --> 00:12:15.964
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1028-3
+00:12:16.539 --> 00:12:16.924
+<v Barath R. Bangalore>lunch.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1021-0
+00:12:17.524 --> 00:12:17.724
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1036-0
+00:12:18.524 --> 00:12:22.124
+<v Barath R. Bangalore>So based on the menu for that hotel,
+we should have an option to pick.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1038-0
+00:12:23.724 --> 00:12:24.364
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1059-0
+00:12:25.244 --> 00:12:28.363
+<v Barath R. Bangalore>And what we need to ask, I believe,
+for this,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1059-1
+00:12:28.363 --> 00:12:33.244
+<v Barath R. Bangalore>is this an example exact thing or no?
+On the right, did you make it up?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1066-0
+00:12:33.964 --> 00:12:36.844
+<v Prabudeva Udayasooriyan>This one, uh, Fouzaan, give me Fouzaan,
+where we get it?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1100-0
+00:12:37.244 --> 00:12:40.526
+<v Fouzaan Mohammed Hussain>Yeah, we made an example for that.
+It's not an actual one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1100-1
+00:12:40.526 --> 00:12:43.364
+<v Fouzaan Mohammed Hussain>It's just a testing one we made. Yeah,
+yeah, yeah,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1085-0
+00:12:41.004 --> 00:12:42.684
+<v Barath R. Bangalore>Do we have actual ones, the centers?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1100-2
+00:12:43.364 --> 00:12:46.924
+<v Fouzaan Mohammed Hussain>we have it in the conference service
+folder. Just pull that up.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1098-0
+00:12:46.364 --> 00:12:47.084
+<v Prabudeva Udayasooriyan>In this.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1099-0
+00:12:46.604 --> 00:12:47.964
+<v Barath R. Bangalore>Yeah, we should just use those then.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1102-0
+00:12:49.804 --> 00:12:51.004
+<v Prabudeva Udayasooriyan>In this, where?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1117-0
+00:12:51.164 --> 00:12:53.563
+<v Barath R. Bangalore>Yeah, uh-huh.
+But we should download all this though</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1117-1
+00:12:53.563 --> 00:12:55.644
+<v Barath R. Bangalore>because this is on their folder.
+We should...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1128-0
+00:12:56.124 --> 00:12:58.392
+<v Fouzaan Mohammed Hussain>No, no,
+we have it in on our folder as well.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1118-0
+00:12:56.604 --> 00:12:56.844
+<v Prabudeva Udayasooriyan>Up.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1128-1
+00:12:58.392 --> 00:13:00.004
+<v Fouzaan Mohammed Hussain>I uploaded it on our SharePoint.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1131-0
+00:13:00.244 --> 00:13:02.044
+<v Prabudeva Udayasooriyan>Yeah, then it will be, yeah, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1138-0
+00:13:07.564 --> 00:13:11.084
+<v Barath R. Bangalore>So let's look at these examples, right?
+I'll use this as an example.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1141-0
+00:13:12.924 --> 00:13:14.364
+<v Prabudeva Udayasooriyan>OK, Kasun.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1148-0
+00:13:16.044 --> 00:13:17.884
+<v Prabudeva Udayasooriyan>Cancel this one, cancel service.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1149-0
+00:13:16.124 --> 00:13:18.684
+<v Fouzaan Mohammed Hussain>Wait, but I'll share the link.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1163-0
+00:13:21.244 --> 00:13:25.084
+<v Prabudeva Udayasooriyan>Have the local downloadable,
+so should I open that for it?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1156-0
+00:13:21.524 --> 00:13:22.284
+<v Barath R. Bangalore>I think it might.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1167-0
+00:13:25.644 --> 00:13:27.084
+<v Barath R. Bangalore>Doesn't matter, whatever is fast for you.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1168-0
+00:13:27.484 --> 00:13:27.884
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1169-0
+00:13:32.204 --> 00:13:32.284
+<v Prabudeva Udayasooriyan>Oh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1170-0
+00:13:35.804 --> 00:13:36.124
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1172-0
+00:13:37.564 --> 00:13:38.684
+<v Prabudeva Udayasooriyan>You send this.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1177-0
+00:13:39.964 --> 00:13:41.404
+<v Barath R. Bangalore>Yeah, there's an open one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1176-0
+00:13:40.804 --> 00:13:41.484
+<v Prabudeva Udayasooriyan>And this.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1178-0
+00:13:44.484 --> 00:13:44.924
+<v Prabudeva Udayasooriyan>Right.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1198-0
+00:13:44.764 --> 00:13:47.634
+<v Barath R. Bangalore>No, this is just a design. No,
+this is just a table setup.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1198-1
+00:13:47.634 --> 00:13:51.040
+<v Barath R. Bangalore>Go back to the Word. No, yeah,
+go to the Word document, not this one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1191-0
+00:13:48.604 --> 00:13:48.924
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1198-2
+00:13:51.040 --> 00:13:51.964
+<v Barath R. Bangalore>This is the sample.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1203-0
+00:13:56.404 --> 00:13:58.604
+<v Barath R. Bangalore>No, the Word document. No, what is it?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1205-0
+00:13:59.644 --> 00:14:00.204
+<v Prabudeva Udayasooriyan>This one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1208-0
+00:14:01.644 --> 00:14:02.204
+<v Barath R. Bangalore>Yeah, that one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1213-0
+00:14:04.924 --> 00:14:06.764
+<v Barath R. Bangalore>Yeah, the link,
+we need to go to the link and get it.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1214-0
+00:14:12.524 --> 00:14:13.004
+<v Barath R. Bangalore>See.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1215-0
+00:14:13.964 --> 00:14:14.124
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1218-0
+00:14:14.924 --> 00:14:15.804
+<v Barath R. Bangalore>This is the example.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1219-0
+00:14:25.404 --> 00:14:25.644
+<v Prabudeva Udayasooriyan>Team.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1267-0
+00:14:25.684 --> 00:14:28.352
+<v Barath R. Bangalore>Do you know what I mean?
+So make a note of this.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1223-0
+00:14:27.404 --> 00:14:28.044
+<v Prabudeva Udayasooriyan>Yeah, yeah, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1267-1
+00:14:28.352 --> 00:14:32.980
+<v Barath R. Bangalore>So we have to have a question. Do we need,
+do we have a BEO by event in the sense of</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1267-2
+00:14:32.980 --> 00:14:36.193
+<v Barath R. Bangalore>breakfast? We should have a BEO for that.
+Lunch, you know,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1267-3
+00:14:36.193 --> 00:14:40.712
+<v Barath R. Bangalore>how does this break out for the itinerary,
+right? You can't have breakfast, lunch,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1247-0
+00:14:36.684 --> 00:14:36.844
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1254-0
+00:14:39.324 --> 00:14:39.724
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1267-4
+00:14:40.712 --> 00:14:41.964
+<v Barath R. Bangalore>dinner on the same BEO.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1271-0
+00:14:42.964 --> 00:14:46.164
+<v Barath R. Bangalore>I believe for each event we need to have
+a different BEO.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1280-0
+00:14:48.604 --> 00:14:51.644
+<v Prabudeva Udayasooriyan>Different video section, you mean Barath?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1278-0
+00:14:51.604 --> 00:14:52.284
+<v Barath R. Bangalore>No, no.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1298-0
+00:14:53.564 --> 00:14:57.230
+<v Barath R. Bangalore>It's a different event.
+So let me take a step back and try and</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1286-0
+00:14:55.324 --> 00:14:56.444
+<v Prabudeva Udayasooriyan>Different event.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1298-1
+00:14:57.230 --> 00:14:59.964
+<v Barath R. Bangalore>understand what they're trying to do here.
+OK.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1296-0
+00:14:59.884 --> 00:15:00.764
+<v Prabudeva Udayasooriyan>Okay, okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1315-0
+00:15:01.884 --> 00:15:06.764
+<v Barath R. Bangalore>If this is for the FNB person to know
+what to do for breakfast.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1314-0
+00:15:07.324 --> 00:15:07.724
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1326-0
+00:15:09.004 --> 00:15:11.515
+<v Barath R. Bangalore>They don't need to know what happened in
+the 9 o'clock.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1326-1
+00:15:11.515 --> 00:15:13.084
+<v Barath R. Bangalore>That's a different person doing it.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1327-0
+00:15:13.644 --> 00:15:14.044
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1342-0
+00:15:14.524 --> 00:15:19.546
+<v Barath R. Bangalore>It's a different setup. Each, each,
+each event, each of these are,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1342-1
+00:15:19.546 --> 00:15:21.644
+<v Barath R. Bangalore>so we have one master event.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1341-0
+00:15:22.044 --> 00:15:22.444
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1346-0
+00:15:22.924 --> 00:15:24.684
+<v Barath R. Bangalore>Then the sub-events under that.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1354-0
+00:15:26.804 --> 00:15:29.324
+<v Barath R. Bangalore>Scroll up here on the right, October.
+Is that the first one?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1355-0
+00:15:32.684 --> 00:15:33.164
+<v Barath R. Bangalore>Mob.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1358-0
+00:15:34.124 --> 00:15:35.324
+<v Barath R. Bangalore>Why is it like that?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1360-0
+00:15:36.124 --> 00:15:37.244
+<v Prabudeva Udayasooriyan>October 4th.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1361-0
+00:15:37.884 --> 00:15:38.524
+<v Barath R. Bangalore>Scroll up.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1363-0
+00:15:39.964 --> 00:15:41.004
+<v Prabudeva Udayasooriyan>October 3rd.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1370-0
+00:15:41.644 --> 00:15:43.564
+<v Barath R. Bangalore>No, go to the top, man. Start at the top.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1371-0
+00:15:43.284 --> 00:15:43.644
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1373-0
+00:15:46.044 --> 00:15:47.164
+<v Barath R. Bangalore>Okay, so.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1374-0
+00:15:47.484 --> 00:15:47.644
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1385-0
+00:15:48.844 --> 00:15:51.851
+<v Barath R. Bangalore>We'll have to understand, I think,
+so for example, you see Monday,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1385-1
+00:15:51.851 --> 00:15:52.524
+<v Barath R. Bangalore>September 30th.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1386-0
+00:15:52.964 --> 00:15:53.404
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1389-0
+00:15:53.644 --> 00:15:55.404
+<v Barath R. Bangalore>There may be a bill for that.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1396-0
+00:16:00.444 --> 00:16:03.404
+<v Barath R. Bangalore>So, think about this,
+Prabudeva and Fouzaan, right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1398-0
+00:16:02.924 --> 00:16:03.084
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1397-0
+00:16:03.724 --> 00:16:03.964
+<v Fouzaan Mohammed Hussain>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1416-0
+00:16:04.844 --> 00:16:09.437
+<v Barath R. Bangalore>Somebody in the hotel needs to know what
+do they need to do for the swag assembly?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1416-1
+00:16:09.437 --> 00:16:11.484
+<v Barath R. Bangalore>What does the customer want for that?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1427-0
+00:16:12.524 --> 00:16:16.079
+<v Barath R. Bangalore>Do they need a room? Do they need tables?
+Do they need, you know,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1427-1
+00:16:16.079 --> 00:16:17.964
+<v Barath R. Bangalore>what do they need to do that event?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1428-0
+00:16:17.764 --> 00:16:18.604
+<v Prabudeva Udayasooriyan>Wow.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1449-0
+00:16:19.084 --> 00:16:22.315
+<v Barath R. Bangalore>Then Tuesday, 10 to 11,
+what do they need to do? 4 o'clock hours,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1435-0
+00:16:21.084 --> 00:16:21.244
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1449-1
+00:16:22.315 --> 00:16:26.524
+<v Barath R. Bangalore>what do they need to do, right? 5 o'clock,
+what do they need to do, et cetera, right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1439-0
+00:16:22.764 --> 00:16:23.244
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1448-0
+00:16:26.924 --> 00:16:27.084
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1453-0
+00:16:27.484 --> 00:16:29.324
+<v Barath R. Bangalore>The 7 P.m. there's a mixer.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1457-0
+00:16:32.044 --> 00:16:33.324
+<v Barath R. Bangalore>So you see the setup there?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1459-0
+00:16:33.924 --> 00:16:34.284
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1464-0
+00:16:36.124 --> 00:16:38.284
+<v Barath R. Bangalore>Then, for four to five,
+they have to do something else.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1465-0
+00:16:39.524 --> 00:16:39.884
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1473-0
+00:16:40.524 --> 00:16:43.604
+<v Barath R. Bangalore>So,
+we need to understand how to break this</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1473-1
+00:16:43.604 --> 00:16:43.884
+<v Barath R. Bangalore>out.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1485-0
+00:16:45.324 --> 00:16:48.064
+<v Barath R. Bangalore>If you go to Wednesday, actually,
+it's a little bit more detail. You go up,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1479-0
+00:16:45.484 --> 00:16:45.964
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1485-1
+00:16:48.064 --> 00:16:48.604
+<v Barath R. Bangalore>go up, you see.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1486-0
+00:16:49.204 --> 00:16:49.484
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1507-0
+00:16:50.124 --> 00:16:55.086
+<v Barath R. Bangalore>So, you see, they have set up break,
+you know, for row twenty-three breakfast,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1491-0
+00:16:51.724 --> 00:16:51.964
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1507-1
+00:16:55.086 --> 00:16:57.724
+<v Barath R. Bangalore>existing set up break breakfast station 3.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1502-0
+00:16:55.244 --> 00:16:55.404
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1506-0
+00:16:58.284 --> 00:16:58.444
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1530-0
+00:16:59.644 --> 00:17:04.479
+<v Barath R. Bangalore>Then on the carriage house,
+carriage house setup time is nothing</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1530-1
+00:17:04.479 --> 00:17:08.123
+<v Barath R. Bangalore>there.
+Then in the carriage house you see 8 to 9</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1530-2
+00:17:08.123 --> 00:17:09.164
+<v Barath R. Bangalore>from 9 to 945.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1527-0
+00:17:09.644 --> 00:17:10.044
+<v Prabudeva Udayasooriyan>Baum.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1541-0
+00:17:10.604 --> 00:17:14.281
+<v Barath R. Bangalore>They have a setup on the right,
+you see the notes, A, B, F, and B,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1541-1
+00:17:14.281 --> 00:17:15.324
+<v Barath R. Bangalore>et cetera, details.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1544-0
+00:17:16.204 --> 00:17:16.684
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1550-0
+00:17:16.684 --> 00:17:19.844
+<v Barath R. Bangalore>So each of these has to be a BEO.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1551-0
+00:17:21.404 --> 00:17:22.124
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1573-0
+00:17:23.804 --> 00:17:26.208
+<v Barath R. Bangalore>Right?
+So that's the logic we need to have to</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1560-0
+00:17:24.604 --> 00:17:25.004
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1573-1
+00:17:26.208 --> 00:17:28.873
+<v Barath R. Bangalore>say, okay,
+how many events when this master event,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1573-2
+00:17:28.873 --> 00:17:30.284
+<v Barath R. Bangalore>how many events do we have?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1571-0
+00:17:28.924 --> 00:17:29.324
+<v Prabudeva Udayasooriyan>In.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1575-0
+00:17:31.244 --> 00:17:31.724
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1592-0
+00:17:32.084 --> 00:17:35.679
+<v Barath R. Bangalore>And look at all the details here,
+the tabs. There's banquet, meal choices,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1585-0
+00:17:34.084 --> 00:17:34.244
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1592-1
+00:17:35.679 --> 00:17:38.124
+<v Barath R. Bangalore>attendees, packages, seating,
+lot of details here.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1593-0
+00:17:38.604 --> 00:17:39.164
+<v Prabudeva Udayasooriyan>Yes.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1599-0
+00:17:41.804 --> 00:17:43.804
+<v Barath R. Bangalore>So we need to be able to extract all this.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1600-0
+00:17:44.284 --> 00:17:44.604
+<v Prabudeva Udayasooriyan>In.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1601-0
+00:17:46.484 --> 00:17:47.004
+<v Barath R. Bangalore>Right.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1602-0
+00:17:47.324 --> 00:17:47.564
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1606-0
+00:17:49.724 --> 00:17:52.364
+<v Barath R. Bangalore>Put it into a grid first.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1607-0
+00:17:51.964 --> 00:17:52.284
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1620-0
+00:17:53.564 --> 00:17:57.244
+<v Barath R. Bangalore>And that grid translates to each one
+translates to a BEO.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1621-0
+00:17:57.884 --> 00:17:58.444
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1625-0
+00:18:01.084 --> 00:18:03.004
+<v Barath R. Bangalore>So first step, let's gather everything.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1626-0
+00:18:03.404 --> 00:18:04.044
+<v Prabudeva Udayasooriyan>Okay, Barath.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1637-0
+00:18:06.444 --> 00:18:08.604
+<v Barath R. Bangalore>Not as simple as that.
+You should understand now, right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1663-0
+00:18:06.524 --> 00:18:12.532
+<v Prabudeva Udayasooriyan>So, yeah, yeah, I understand. Yeah, see,
+I understand. So then,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1663-1
+00:18:12.532 --> 00:18:19.949
+<v Prabudeva Udayasooriyan>if you are if we are displaying that in
+the video, that each one will be like,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1663-2
+00:18:19.949 --> 00:18:24.924
+<v Prabudeva Udayasooriyan>we can have a like a new start page in a
+PDF, right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1690-0
+00:18:26.444 --> 00:18:29.553
+<v Barath R. Bangalore>Correct, so no,
+so that's why I think I so this we need,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1665-0
+00:18:27.564 --> 00:18:28.044
+<v Prabudeva Udayasooriyan>Oh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1690-1
+00:18:29.553 --> 00:18:32.281
+<v Barath R. Bangalore>you know,
+on the left we need 3 columns where the</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1690-2
+00:18:32.281 --> 00:18:35.117
+<v Barath R. Bangalore>left column is, you know,
+all the different events.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1690-3
+00:18:35.117 --> 00:18:37.244
+<v Barath R. Bangalore>I think we had it in the older version.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1686-0
+00:18:35.844 --> 00:18:36.044
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1697-0
+00:18:38.204 --> 00:18:40.204
+<v Prabudeva Udayasooriyan>Yeah, I, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1710-0
+00:18:39.484 --> 00:18:43.352
+<v Fouzaan Mohammed Hussain>We can add a drop down over there on top
+of Winter Gala for that,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1712-0
+00:18:41.724 --> 00:18:45.657
+<v Prabudeva Udayasooriyan>Let me, uh,
+let me try to upload this and check for</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1710-1
+00:18:43.352 --> 00:18:44.524
+<v Fouzaan Mohammed Hussain>maybe selecting the.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1712-1
+00:18:45.657 --> 00:18:45.884
+<v Prabudeva Udayasooriyan>it.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1715-0
+00:18:48.604 --> 00:18:49.004
+<v Barath R. Bangalore>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1716-0
+00:18:49.004 --> 00:18:49.804
+<v Prabudeva Udayasooriyan>Give me a second.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1734-0
+00:18:55.724 --> 00:18:59.063
+<v Barath R. Bangalore>I think we have to run the bot to go and
+download all this stuff for all the</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1734-1
+00:18:59.063 --> 00:19:00.364
+<v Barath R. Bangalore>events. There's a link, right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1739-0
+00:18:59.404 --> 00:19:03.164
+<v Prabudeva Udayasooriyan>Yeah, I can. Oh, yeah, I can do that.
+Yeah, I will do that.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1772-0
+00:19:04.364 --> 00:19:07.675
+<v Barath R. Bangalore>So we have all the details,
+because also they talk about those emails,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1772-1
+00:19:07.675 --> 00:19:11.080
+<v Barath R. Bangalore>like 8 emails going back and forth.
+You know, you see that in the notes.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1757-0
+00:19:09.644 --> 00:19:10.044
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1772-2
+00:19:11.080 --> 00:19:14.018
+<v Barath R. Bangalore>That's what happened.
+So all those 80 emails have to be logged</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1762-0
+00:19:11.324 --> 00:19:11.724
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1772-3
+00:19:14.018 --> 00:19:14.484
+<v Barath R. Bangalore>somewhere.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1773-0
+00:19:15.324 --> 00:19:17.404
+<v Prabudeva Udayasooriyan>Yeah, that will be,
+I will show you that answer.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1776-0
+00:19:18.684 --> 00:19:19.884
+<v Prabudeva Udayasooriyan>Wait until that.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1784-0
+00:19:28.204 --> 00:19:29.484
+<v Prabudeva Udayasooriyan>No, it is not doing.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1801-0
+00:19:28.604 --> 00:19:31.828
+<v Barath R. Bangalore>Okay, listen man, I'm telling you,
+I'm going to take your mouse away.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1801-1
+00:19:31.828 --> 00:19:34.684
+<v Barath R. Bangalore>You're making me crazy again.
+I'm going to start throwing up.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1795-0
+00:19:32.724 --> 00:19:32.924
+<v Prabudeva Udayasooriyan>If.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1803-0
+00:19:35.564 --> 00:19:36.524
+<v Barath R. Bangalore>Stop moving around.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1815-0
+00:19:37.004 --> 00:19:40.044
+<v Prabudeva Udayasooriyan>Okay, so yeah, it is not extracting,
+but I will do that.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1811-0
+00:19:38.284 --> 00:19:38.844
+<v Barath R. Bangalore>So...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1864-0
+00:19:40.444 --> 00:19:43.900
+<v Barath R. Bangalore>That's fine, but on the left, right,
+I need to see that, you know,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1821-0
+00:19:41.404 --> 00:19:41.724
+<v Prabudeva Udayasooriyan>Baum.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1864-1
+00:19:43.900 --> 00:19:48.027
+<v Barath R. Bangalore>by day first, you know, so events by day,
+you know, September 30th, one bucket,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1832-0
+00:19:44.764 --> 00:19:44.924
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1838-0
+00:19:46.364 --> 00:19:46.924
+<v Prabudeva Udayasooriyan>Yes.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1864-2
+00:19:48.027 --> 00:19:51.948
+<v Barath R. Bangalore>then September and October for one,
+you know, the breakfast, lunch, dinner,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1864-3
+00:19:51.948 --> 00:19:55.404
+<v Barath R. Bangalore>all the different events, right?
+One by one, they can go and pick.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1858-0
+00:19:53.724 --> 00:19:54.524
+<v Prabudeva Udayasooriyan>Yes, yes.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1861-0
+00:19:55.884 --> 00:19:56.364
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1866-0
+00:19:56.604 --> 00:19:57.884
+<v Barath R. Bangalore>And on the right, they'll see.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1867-0
+00:19:58.324 --> 00:19:58.844
+<v Prabudeva Udayasooriyan>Nick.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1868-0
+00:20:00.444 --> 00:20:01.084
+<v Prabudeva Udayasooriyan>It's.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1869-0
+00:20:02.964 --> 00:20:03.124
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1876-0
+00:20:07.084 --> 00:20:08.956
+<v Barath R. Bangalore>Okay,
+there's still a bit of work to be done,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1874-0
+00:20:07.164 --> 00:20:07.884
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1876-1
+00:20:08.956 --> 00:20:09.404
+<v Barath R. Bangalore>right? Yes.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1877-0
+00:20:09.084 --> 00:20:09.484
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1879-0
+00:20:12.044 --> 00:20:12.444
+<v Barath R. Bangalore>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1883-0
+00:20:12.364 --> 00:20:15.964
+<v Prabudeva Udayasooriyan>And this is for the other side.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1884-0
+00:20:17.004 --> 00:20:17.564
+<v Barath R. Bangalore>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1890-0
+00:20:18.604 --> 00:20:21.964
+<v Prabudeva Udayasooriyan>We have table-wise option,
+calendar-wise view.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1892-0
+00:20:22.604 --> 00:20:23.084
+<v Barath R. Bangalore>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1894-0
+00:20:23.204 --> 00:20:24.884
+<v Prabudeva Udayasooriyan>Onboard with you as well.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1895-0
+00:20:25.484 --> 00:20:26.044
+<v Barath R. Bangalore>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1900-0
+00:20:26.444 --> 00:20:29.644
+<v Prabudeva Udayasooriyan>And we have the black and white, and...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1908-0
+00:20:30.674 --> 00:20:33.554
+<v Prabudeva Udayasooriyan>Vendhan, and this section also jobs also.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1924-0
+00:20:33.004 --> 00:20:34.951
+<v Barath R. Bangalore>What's on the right? Wait a minute,
+go on the right.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1924-1
+00:20:34.951 --> 00:20:37.964
+<v Barath R. Bangalore>What is the one I collapse on the right?
+What do you have? What was on the right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1930-0
+00:20:37.164 --> 00:20:39.644
+<v Prabudeva Udayasooriyan>This one, don't mind about that email.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1931-0
+00:20:39.084 --> 00:20:41.004
+<v Barath R. Bangalore>Yeah, no, no, on the right,
+what did you have on the right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1944-0
+00:20:40.924 --> 00:20:45.724
+<v Prabudeva Udayasooriyan>All right, right. This one, this one.
+It's just the recent activity</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1935-0
+00:20:43.564 --> 00:20:43.964
+<v Barath R. Bangalore>Oh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1944-1
+00:20:45.724 --> 00:20:48.124
+<v Prabudeva Udayasooriyan>notification, something like that.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1947-0
+00:20:50.524 --> 00:20:51.644
+<v Prabudeva Udayasooriyan>Expert report, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1954-0
+00:20:53.724 --> 00:20:56.604
+<v Prabudeva Udayasooriyan>This one just mock up I have to work on
+that also.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1955-0
+00:20:57.804 --> 00:20:57.964
+<v Barath R. Bangalore>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1962-0
+00:20:58.804 --> 00:21:03.884
+<v Prabudeva Udayasooriyan>And jobs means all the jobs in one place.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1975-0
+00:21:05.124 --> 00:21:07.324
+<v Barath R. Bangalore>No, I would not call it jobs,
+I would call it BEOs.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1971-0
+00:21:05.164 --> 00:21:05.964
+<v Prabudeva Udayasooriyan>It is not.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1977-0
+00:21:08.244 --> 00:21:08.684
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1985-0
+00:21:09.804 --> 00:21:15.164
+<v Prabudeva Udayasooriyan>So, in this, we can view all,
+and we can click one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1989-0
+00:21:16.244 --> 00:21:19.164
+<v Prabudeva Udayasooriyan>You can go to this view.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/1992-0
+00:21:21.324 --> 00:21:23.324
+<v Prabudeva Udayasooriyan>And, uh, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2001-0
+00:21:24.484 --> 00:21:28.684
+<v Prabudeva Udayasooriyan>If the view view and the email back and
+forth emails.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2005-0
+00:21:29.884 --> 00:21:31.644
+<v Prabudeva Udayasooriyan>Supposed to be right.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2008-0
+00:21:32.684 --> 00:21:34.124
+<v Prabudeva Udayasooriyan>And versions also.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2011-0
+00:21:35.404 --> 00:21:36.764
+<v Prabudeva Udayasooriyan>And activities.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2015-0
+00:21:37.724 --> 00:21:39.004
+<v Prabudeva Udayasooriyan>Let me go to another one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2023-0
+00:21:40.404 --> 00:21:44.183
+<v Barath R. Bangalore>But wait a minute, Prabudeva,
+we just need to think through this</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2023-1
+00:21:44.183 --> 00:21:44.764
+<v Barath R. Bangalore>because...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2022-0
+00:21:44.684 --> 00:21:44.844
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2030-0
+00:21:46.524 --> 00:21:49.244
+<v Barath R. Bangalore>The way I see it is,
+and correct me if I'm wrong.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2031-0
+00:21:49.404 --> 00:21:49.884
+<v Prabudeva Udayasooriyan>Mmh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2060-0
+00:21:51.244 --> 00:21:54.856
+<v Barath R. Bangalore>What the customer does or what the
+salesperson does,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2060-1
+00:21:54.856 --> 00:22:00.444
+<v Barath R. Bangalore>the only difference is the salesperson
+gets to approve or reject or make changes.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2046-0
+00:21:55.724 --> 00:21:56.124
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2068-0
+00:21:59.164 --> 00:22:02.764
+<v Prabudeva Udayasooriyan>Salesforce, salesperson or a C.S.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2066-0
+00:22:01.884 --> 00:22:03.964
+<v Barath R. Bangalore>Conference Service, I'm sorry,
+conference service person.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2071-0
+00:22:06.124 --> 00:22:07.324
+<v Prabudeva Udayasooriyan>Yeah, have to and reject.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2094-0
+00:22:08.404 --> 00:22:11.409
+<v Barath R. Bangalore>And then they have a master view,
+they can get, you know,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2094-1
+00:22:11.409 --> 00:22:13.689
+<v Barath R. Bangalore>because the customer only sees their
+event,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2089-0
+00:22:13.484 --> 00:22:13.964
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2094-2
+00:22:13.689 --> 00:22:16.124
+<v Barath R. Bangalore>the conference service can see all the
+events.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2093-0
+00:22:16.724 --> 00:22:16.924
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2130-0
+00:22:17.964 --> 00:22:20.939
+<v Barath R. Bangalore>And in there, remember,
+there'll also be multiple people in the</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2130-1
+00:22:20.939 --> 00:22:24.424
+<v Barath R. Bangalore>conference service. So they'll have to,
+we have to sort it by that person.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2130-2
+00:22:24.424 --> 00:22:26.888
+<v Barath R. Bangalore>If I go in,
+I should see only my events 1st and then</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2127-0
+00:22:26.044 --> 00:22:27.004
+<v Prabudeva Udayasooriyan>Yeah, yeah, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2130-3
+00:22:26.888 --> 00:22:27.724
+<v Barath R. Bangalore>your event second.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2129-0
+00:22:28.124 --> 00:22:28.764
+<v Prabudeva Udayasooriyan>Mmh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2132-0
+00:22:29.564 --> 00:22:30.044
+<v Barath R. Bangalore>Right.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2134-0
+00:22:30.284 --> 00:22:31.124
+<v Prabudeva Udayasooriyan>Yeah, I mean.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2136-0
+00:22:31.244 --> 00:22:32.764
+<v Barath R. Bangalore>So that.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2143-0
+00:22:34.644 --> 00:22:36.924
+<v Barath R. Bangalore>What else do they need to manage, I guess?
+Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2149-0
+00:22:40.684 --> 00:22:43.804
+<v Prabudeva Udayasooriyan>In the one event or in comp.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2162-0
+00:22:45.244 --> 00:22:49.346
+<v Barath R. Bangalore>For like this, I get it,
+but I think we need to merge this and the</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2162-1
+00:22:49.346 --> 00:22:51.244
+<v Barath R. Bangalore>other thing together, probably.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2166-0
+00:22:53.164 --> 00:22:54.364
+<v Prabudeva Udayasooriyan>That things mean, Barath?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2172-0
+00:22:55.244 --> 00:22:57.084
+<v Barath R. Bangalore>for the customer facing that you have,
+right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2178-0
+00:22:58.364 --> 00:23:02.924
+<v Barath R. Bangalore>We need to there this one, yeah,
+and this one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2174-0
+00:22:58.524 --> 00:22:59.084
+<v Prabudeva Udayasooriyan>That.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2179-0
+00:23:03.164 --> 00:23:03.404
+<v Prabudeva Udayasooriyan>Huh?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2182-0
+00:23:04.124 --> 00:23:05.164
+<v Barath R. Bangalore>Go to the Custom Service.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2184-0
+00:23:07.644 --> 00:23:08.604
+<v Barath R. Bangalore>So, here...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2185-0
+00:23:08.764 --> 00:23:09.164
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2231-0
+00:23:11.564 --> 00:23:15.369
+<v Barath R. Bangalore>We'll have the,
+we talked about the column on the left,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2231-1
+00:23:15.369 --> 00:23:18.494
+<v Barath R. Bangalore>right, where we should have the event,
+right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2203-0
+00:23:16.924 --> 00:23:17.444
+<v Prabudeva Udayasooriyan>Yeah, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2231-2
+00:23:18.494 --> 00:23:23.929
+<v Barath R. Bangalore>Because the guest may have only one event,
+one event, one BEO, and one meeting,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2217-0
+00:23:23.564 --> 00:23:23.724
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2231-3
+00:23:23.929 --> 00:23:28.684
+<v Barath R. Bangalore>and 10 BEOs, for example, right?
+Ten events in the thing, sub events.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2229-0
+00:23:29.164 --> 00:23:29.564
+<v Prabudeva Udayasooriyan>Yes.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2232-0
+00:23:32.124 --> 00:23:32.524
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2247-0
+00:23:33.244 --> 00:23:38.844
+<v Barath R. Bangalore>So I'm thinking the way we should do this
+is this is it's a like a hierarchy.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2246-0
+00:23:39.164 --> 00:23:39.564
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2254-0
+00:23:41.644 --> 00:23:44.684
+<v Barath R. Bangalore>The customer can only see the one,
+their event.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2255-0
+00:23:45.164 --> 00:23:45.564
+<v Prabudeva Udayasooriyan>What?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2268-0
+00:23:46.604 --> 00:23:51.244
+<v Barath R. Bangalore>in a grid format like the Kanban style or
+the table or whatever, right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2267-0
+00:23:51.644 --> 00:23:52.044
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2269-0
+00:23:53.164 --> 00:23:53.324
+<v Prabudeva Udayasooriyan>I...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2275-0
+00:23:54.444 --> 00:23:56.524
+<v Barath R. Bangalore>So this, so go back to the other one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2295-0
+00:23:59.164 --> 00:24:01.198
+<v Barath R. Bangalore>So, here,
+when they click on Alan's Wong</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2295-1
+00:24:01.198 --> 00:24:04.622
+<v Barath R. Bangalore>Wintercaller, for example, right,
+or at me, you know, click on this,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2295-2
+00:24:04.622 --> 00:24:05.564
+<v Barath R. Bangalore>for example, right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2292-0
+00:24:05.924 --> 00:24:06.204
+<v Prabudeva Udayasooriyan>Anees.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2303-0
+00:24:07.244 --> 00:24:10.764
+<v Barath R. Bangalore>This should take you to the what we are
+seeing on the customer side.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2306-0
+00:24:12.364 --> 00:24:13.524
+<v Prabudeva Udayasooriyan>It sounds tied, okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2316-0
+00:24:14.124 --> 00:24:17.004
+<v Barath R. Bangalore>You know, once you click there,
+go to the other tab.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2313-0
+00:24:15.084 --> 00:24:15.564
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2317-0
+00:24:16.524 --> 00:24:17.884
+<v Prabudeva Udayasooriyan>Ohh, ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2320-0
+00:24:19.604 --> 00:24:20.684
+<v Barath R. Bangalore>No, they should come here.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2322-0
+00:24:21.244 --> 00:24:22.044
+<v Prabudeva Udayasooriyan>Okay, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2324-0
+00:24:23.004 --> 00:24:23.804
+<v Barath R. Bangalore>And then...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2350-0
+00:24:25.084 --> 00:24:30.559
+<v Barath R. Bangalore>Or, as I talked earlier, right,
+all these tables on the left will be</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2342-0
+00:24:27.164 --> 00:24:30.324
+<v Prabudeva Udayasooriyan>Yeah, yeah, left, middle, right, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2350-1
+00:24:30.559 --> 00:24:34.844
+<v Barath R. Bangalore>similar to the B.O. exact replica,
+then on the right.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2344-0
+00:24:32.044 --> 00:24:32.524
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2352-0
+00:24:36.204 --> 00:24:37.244
+<v Barath R. Bangalore>Go back to the other one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2353-0
+00:24:37.804 --> 00:24:38.204
+<v Prabudeva Udayasooriyan>Mohamed.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2365-0
+00:24:38.684 --> 00:24:42.924
+<v Barath R. Bangalore>This right needs needs to be this;
+this needs to be on the customer side now.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2362-0
+00:24:41.084 --> 00:24:41.404
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2378-0
+00:24:47.804 --> 00:24:51.644
+<v Prabudeva Udayasooriyan>This need to be the customer, uh, CS.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2383-0
+00:24:50.764 --> 00:24:54.844
+<v Barath R. Bangalore>You know how in the right you have be
+your preview, emails, versions, activity.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2384-0
+00:24:55.324 --> 00:24:55.724
+<v Prabudeva Udayasooriyan>Oh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2400-0
+00:24:56.444 --> 00:25:00.639
+<v Barath R. Bangalore>That needs to go,
+this what do you call functions or</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2400-1
+00:25:00.639 --> 00:25:03.884
+<v Barath R. Bangalore>features need to be on the customer side.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2398-0
+00:25:02.524 --> 00:25:02.844
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2403-0
+00:25:06.044 --> 00:25:07.284
+<v Prabudeva Udayasooriyan>Okay, customer.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2407-0
+00:25:07.964 --> 00:25:09.324
+<v Barath R. Bangalore>Go to the customer portal.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2408-0
+00:25:10.204 --> 00:25:10.364
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2429-0
+00:25:11.004 --> 00:25:12.974
+<v Barath R. Bangalore>Ah,
+you see on the right here you have AI</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2413-0
+00:25:11.804 --> 00:25:12.044
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2429-1
+00:25:12.974 --> 00:25:15.835
+<v Barath R. Bangalore>upload, so you need to have AI upload,
+source, BEO, preview,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2420-0
+00:25:13.804 --> 00:25:14.284
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2429-2
+00:25:15.835 --> 00:25:17.804
+<v Barath R. Bangalore>plus the four others from the other thing.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2428-0
+00:25:18.284 --> 00:25:18.844
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2459-0
+00:25:19.484 --> 00:25:25.838
+<v Barath R. Bangalore>Just keep it all in the same, right?
+The only difference is going to be some</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2440-0
+00:25:22.124 --> 00:25:23.324
+<v Prabudeva Udayasooriyan>Mm mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2459-1
+00:25:25.838 --> 00:25:31.284
+<v Barath R. Bangalore>of the, they can go up,
+like the conference service can go up one</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2459-2
+00:25:31.284 --> 00:25:32.604
+<v Barath R. Bangalore>level from here.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2455-0
+00:25:33.484 --> 00:25:33.644
+<v Prabudeva Udayasooriyan>Ahh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2463-0
+00:25:34.604 --> 00:25:36.764
+<v Barath R. Bangalore>Then, to see them go back on one level.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2464-0
+00:25:37.244 --> 00:25:37.484
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2466-0
+00:25:38.604 --> 00:25:39.164
+<v Barath R. Bangalore>No, no.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2467-0
+00:25:39.404 --> 00:25:39.724
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2471-0
+00:25:41.164 --> 00:25:42.684
+<v Prabudeva Udayasooriyan>This is one level further.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2478-0
+00:25:43.724 --> 00:25:46.444
+<v Barath R. Bangalore>One go up up one level here to see all
+the events.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2479-0
+00:25:48.924 --> 00:25:49.164
+<v Prabudeva Udayasooriyan>Hmm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2482-0
+00:25:49.964 --> 00:25:51.004
+<v Barath R. Bangalore>Yeah, so...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2496-0
+00:25:53.004 --> 00:25:57.345
+<v Barath R. Bangalore>This preview can only,
+am I explaining properly or no?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2496-1
+00:25:57.345 --> 00:25:58.844
+<v Barath R. Bangalore>Are you getting it?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2498-0
+00:25:58.204 --> 00:26:00.444
+<v Prabudeva Udayasooriyan>Yeah, yeah, I get it, but I get it,
+I get it, but yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2506-0
+00:26:00.844 --> 00:26:03.819
+<v Barath R. Bangalore>So like this,
+only the conference service team should</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2506-1
+00:26:03.819 --> 00:26:04.204
+<v Barath R. Bangalore>see it.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2507-0
+00:26:04.604 --> 00:26:05.164
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2538-0
+00:26:06.044 --> 00:26:08.912
+<v Barath R. Bangalore>Once the, so in essence,
+you have this screen will go to the</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2538-1
+00:26:08.912 --> 00:26:11.264
+<v Barath R. Bangalore>another customer, right?
+We have this screen now,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2526-0
+00:26:10.324 --> 00:26:10.884
+<v Prabudeva Udayasooriyan>Customer.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2538-2
+00:26:11.264 --> 00:26:14.461
+<v Barath R. Bangalore>then the next one you, you know,
+go into the customer screen, yeah,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2538-3
+00:26:14.461 --> 00:26:14.884
+<v Barath R. Bangalore>go there.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2535-0
+00:26:14.844 --> 00:26:15.644
+<v Prabudeva Udayasooriyan>Yeah, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2541-0
+00:26:15.804 --> 00:26:17.564
+<v Barath R. Bangalore>When you click in, this is what you see.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2542-0
+00:26:17.964 --> 00:26:18.444
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2554-0
+00:26:19.244 --> 00:26:23.097
+<v Barath R. Bangalore>But the customer only starts with this,
+but on the left you'll see multiple</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2554-1
+00:26:23.097 --> 00:26:24.364
+<v Barath R. Bangalore>events for that customer.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2555-0
+00:26:24.764 --> 00:26:25.164
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2587-0
+00:26:26.284 --> 00:26:30.835
+<v Barath R. Bangalore>So we need to show,
+go back to the higher level on this. Yeah,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2587-1
+00:26:30.835 --> 00:26:36.180
+<v Barath R. Bangalore>here, see under Alice Wong Winter Gala,
+there's five events, for example,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2568-0
+00:26:32.604 --> 00:26:33.004
+<v Prabudeva Udayasooriyan>Ohh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2587-2
+00:26:36.180 --> 00:26:41.164
+<v Barath R. Bangalore>similar to the one you just saw.
+We just need to see how to show it.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2580-0
+00:26:37.924 --> 00:26:38.204
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2607-0
+00:26:43.644 --> 00:26:46.448
+<v Barath R. Bangalore>And I think the terms we need to use
+pending in review,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2607-1
+00:26:46.448 --> 00:26:49.752
+<v Barath R. Bangalore>I think it's not approved.
+It must be confirmed or something like</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2599-0
+00:26:48.364 --> 00:26:48.524
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2607-2
+00:26:49.752 --> 00:26:51.804
+<v Barath R. Bangalore>that. We need to ask what the stages are.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2606-0
+00:26:52.284 --> 00:26:52.764
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2610-0
+00:26:53.644 --> 00:26:54.364
+<v Barath R. Bangalore>We lost them.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2611-0
+00:26:54.844 --> 00:26:55.084
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2613-0
+00:26:57.004 --> 00:26:58.124
+<v Barath R. Bangalore>And.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2620-0
+00:26:59.564 --> 00:27:02.924
+<v Barath R. Bangalore>Then go in one of go into one of these.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2636-0
+00:27:07.884 --> 00:27:10.119
+<v Barath R. Bangalore>On the right you have the different tabs,
+right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2636-1
+00:27:10.119 --> 00:27:13.084
+<v Barath R. Bangalore>And then you have the approve or push to
+Delphi or print, right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2628-0
+00:27:10.444 --> 00:27:10.604
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2635-0
+00:27:13.244 --> 00:27:13.724
+<v Prabudeva Udayasooriyan>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2642-0
+00:27:13.964 --> 00:27:16.764
+<v Barath R. Bangalore>Those options need to go on to the other
+side.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2653-0
+00:27:17.924 --> 00:27:20.721
+<v Barath R. Bangalore>The same,
+so then you merge everything together,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2653-1
+00:27:20.721 --> 00:27:22.604
+<v Barath R. Bangalore>merge this all the features here.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2661-0
+00:27:23.764 --> 00:27:26.284
+<v Barath R. Bangalore>and the features in the customer side
+should be merged.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2662-0
+00:27:27.164 --> 00:27:27.564
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2691-0
+00:27:28.044 --> 00:27:32.099
+<v Barath R. Bangalore>And then the only difference between the
+customer and the conference services,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2691-1
+00:27:32.099 --> 00:27:35.795
+<v Barath R. Bangalore>the conference service has more approval
+rights to reject and all that.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2687-0
+00:27:34.284 --> 00:27:35.164
+<v Prabudeva Udayasooriyan>A production.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2691-2
+00:27:35.795 --> 00:27:36.924
+<v Barath R. Bangalore>They can only request.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2690-0
+00:27:37.404 --> 00:27:37.724
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2704-0
+00:27:38.284 --> 00:27:41.785
+<v Barath R. Bangalore>and accept the.
+So they also need to accept what the</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2696-0
+00:27:39.644 --> 00:27:39.804
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2704-1
+00:27:41.785 --> 00:27:43.964
+<v Barath R. Bangalore>changes conference services make.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2712-0
+00:27:46.764 --> 00:27:50.044
+<v Barath R. Bangalore>Say, for example,
+they want an omelette station.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2708-0
+00:27:47.164 --> 00:27:47.564
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2713-0
+00:27:50.524 --> 00:27:51.004
+<v Prabudeva Udayasooriyan>Mmh.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2716-0
+00:27:51.324 --> 00:27:52.364
+<v Barath R. Bangalore>Customer asked for it.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2719-0
+00:27:52.764 --> 00:27:53.324
+<v Prabudeva Udayasooriyan>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2731-0
+00:27:53.164 --> 00:27:56.046
+<v Barath R. Bangalore>So there's no on the station,
+say there's an egg station or something</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2731-1
+00:27:56.046 --> 00:27:57.404
+<v Barath R. Bangalore>like that. I'm just making it up.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2730-0
+00:27:58.124 --> 00:27:58.284
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2734-0
+00:27:59.164 --> 00:28:01.164
+<v Barath R. Bangalore>Conference Service will suggest that.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2735-0
+00:28:01.684 --> 00:28:01.884
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2737-0
+00:28:03.164 --> 00:28:03.964
+<v Barath R. Bangalore>Push it back.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2738-0
+00:28:04.684 --> 00:28:04.844
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2746-0
+00:28:05.644 --> 00:28:08.204
+<v Barath R. Bangalore>And the customer is to say, hey,
+do you accept this change?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2747-0
+00:28:09.244 --> 00:28:09.404
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2753-0
+00:28:10.404 --> 00:28:12.764
+<v Barath R. Bangalore>So we just need to think through how we
+do that.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2757-0
+00:28:13.164 --> 00:28:15.204
+<v Prabudeva Udayasooriyan>Okay, so in that Varada.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2766-0
+00:28:16.124 --> 00:28:22.684
+<v Prabudeva Udayasooriyan>Customer X only the X service he update
+the he edit the.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2768-0
+00:28:24.444 --> 00:28:25.244
+<v Prabudeva Udayasooriyan>The Thing.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2778-0
+00:28:26.284 --> 00:28:31.404
+<v Prabudeva Udayasooriyan>And we send an email notification to the
+customer.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2805-0
+00:28:32.364 --> 00:28:37.142
+<v Prabudeva Udayasooriyan>You can come to the portal again,
+you can check or approve from there or</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2805-1
+00:28:37.142 --> 00:28:40.022
+<v Prabudeva Udayasooriyan>else in the email also.
+I'm okay with that.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2800-0
+00:28:39.244 --> 00:28:40.724
+<v Barath R. Bangalore>Mhm, mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2805-2
+00:28:40.022 --> 00:28:42.444
+<v Prabudeva Udayasooriyan>And we move forward with that, right?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2804-0
+00:28:43.084 --> 00:28:43.644
+<v Barath R. Bangalore>Correct.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2806-0
+00:28:44.004 --> 00:28:44.364
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2866-0
+00:28:46.204 --> 00:28:50.131
+<v Barath R. Bangalore>So there's a lot of nuance in this detail.
+There's a lot of details here back and</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2811-0
+00:28:46.364 --> 00:28:46.844
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2823-0
+00:28:49.804 --> 00:28:50.044
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2866-1
+00:28:50.131 --> 00:28:52.381
+<v Barath R. Bangalore>forth.
+We need to see those 80 emails back and</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2866-2
+00:28:52.381 --> 00:28:55.829
+<v Barath R. Bangalore>forth as a thread, right? Emails.
+So think of it as a, so not versions.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2850-0
+00:28:52.604 --> 00:28:55.724
+<v Prabudeva Udayasooriyan>Yeah, yeah, that will versions, yeah,
+will come and email source.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2866-3
+00:28:55.829 --> 00:28:59.181
+<v Barath R. Bangalore>I would do emails and then have,
+you know how in Outlook you have the</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2855-0
+00:28:57.724 --> 00:28:57.884
+<v Prabudeva Udayasooriyan>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2866-4
+00:28:59.181 --> 00:28:59.564
+<v Barath R. Bangalore>threads.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2869-0
+00:29:00.644 --> 00:29:02.084
+<v Barath R. Bangalore>You can then latest.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2912-0
+00:29:00.924 --> 00:29:06.496
+<v Prabudeva Udayasooriyan>Yeah, email swing, Barath, yeah, email,
+but back and forth email will come over</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2912-1
+00:29:06.496 --> 00:29:11.163
+<v Prabudeva Udayasooriyan>here. The versions means,
+let's say he was asking right that the X</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2883-0
+00:29:06.764 --> 00:29:07.084
+<v Barath R. Bangalore>Aha.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2912-2
+00:29:11.163 --> 00:29:14.785
+<v Prabudeva Udayasooriyan>service is there and that update is
+happened right,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2912-3
+00:29:14.785 --> 00:29:18.964
+<v Prabudeva Udayasooriyan>so that versions who did the change back
+and forth changes.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2906-0
+00:29:15.004 --> 00:29:16.444
+<v Barath R. Bangalore>I see, I see. OK, yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2908-0
+00:29:17.644 --> 00:29:17.884
+<v Barath R. Bangalore>Yep.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2909-0
+00:29:19.644 --> 00:29:20.124
+<v Barath R. Bangalore>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2914-0
+00:29:21.244 --> 00:29:21.724
+<v Prabudeva Udayasooriyan>That one.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2916-0
+00:29:22.364 --> 00:29:22.684
+<v Barath R. Bangalore>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2918-0
+00:29:25.004 --> 00:29:25.324
+<v Barath R. Bangalore>Okay.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2922-0
+00:29:26.444 --> 00:29:27.884
+<v Barath R. Bangalore>You have to go to the SDR.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2939-0
+00:29:28.524 --> 00:29:33.127
+<v Prabudeva Udayasooriyan>OK, so I will work on that Barath,
+and I will do the changes,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2930-0
+00:29:31.804 --> 00:29:32.364
+<v Barath R. Bangalore>Mhm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2939-1
+00:29:33.127 --> 00:29:37.804
+<v Prabudeva Udayasooriyan>and also shows Monday we are solving and
+asking question or...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2942-0
+00:29:40.244 --> 00:29:40.844
+<v Prabudeva Udayasooriyan>What are you saying?</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2941-0
+00:29:40.284 --> 00:29:40.444
+<v Barath R. Bangalore>Uh...</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2959-0
+00:29:42.524 --> 00:29:44.551
+<v Barath R. Bangalore>Well,
+it all depends how much time you need to</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2959-1
+00:29:44.551 --> 00:29:48.173
+<v Barath R. Bangalore>be able to see it, because I want to see,
+I want to see what do I want to show them</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2955-0
+00:29:46.364 --> 00:29:46.524
+<v Prabudeva Udayasooriyan>It.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2959-2
+00:29:48.173 --> 00:29:48.604
+<v Barath R. Bangalore>on Monday.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2960-0
+00:29:49.284 --> 00:29:49.524
+<v Prabudeva Udayasooriyan>Yeah.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2984-0
+00:29:51.324 --> 00:29:54.316
+<v Prabudeva Udayasooriyan>So,
+tomorrow I can pull up something and</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2984-1
+00:29:54.316 --> 00:29:59.717
+<v Prabudeva Udayasooriyan>Monday, Barath, like night time,
+I will available for the engineering and</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2984-2
+00:29:59.717 --> 00:30:03.804
+<v Prabudeva Udayasooriyan>this meeting also, if I possible,
+I will can available.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2974-0
+00:30:00.884 --> 00:30:01.084
+<v Barath R. Bangalore>Mm.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2987-0
+00:30:04.924 --> 00:30:06.979
+<v Barath R. Bangalore>No, but the thing is,
+you have your New Year's right, Monday,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/2987-1
+00:30:06.979 --> 00:30:07.244
+<v Barath R. Bangalore>Tuesday.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/3008-0
+00:30:08.284 --> 00:30:10.715
+<v Prabudeva Udayasooriyan>Yes,
+but morning time I can do some work and</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/3008-1
+00:30:10.715 --> 00:30:14.172
+<v Prabudeva Udayasooriyan>night time or like a small time I can
+come for the engineering.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/3008-2
+00:30:14.172 --> 00:30:16.764
+<v Prabudeva Udayasooriyan>I should definitely I come for the
+engineering.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/3016-0
+00:30:17.564 --> 00:30:20.711
+<v Barath R. Bangalore>Okay, let's talk later.
+Let's go to the Oscar thing. Okay,</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/3014-0
+00:30:18.924 --> 00:30:20.404
+<v Prabudeva Udayasooriyan>OKOK.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/3016-1
+00:30:20.711 --> 00:30:21.244
+<v Barath R. Bangalore>thank you.</v>
+
+ec54ba93-6d00-4477-ac90-99dd2fa5f8a0/3017-0
+00:30:21.804 --> 00:30:22.284
+<v Prabudeva Udayasooriyan>Thank you.</v>

@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "event-hero",
+      "description": "Corporate gala dinner setup",
+      "imageUrl": "https://picsum.photos/seed/conf1/1200/600",
+      "imageHint": "event ballroom"
+    },
+    {
+      "id": "avatar-staff",
+      "description": "Event coordinator headshot",
+      "imageUrl": "https://picsum.photos/seed/staff1/100/100",
+      "imageHint": "professional avatar"
+    }
+  ]
+}
